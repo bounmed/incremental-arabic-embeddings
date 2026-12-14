@@ -1,0 +1,314 @@
+{
+ "library": "rivertext 0.0.2",
+ "torch": "2.15.0+cu132",
+ "threads": 1,
+ "seed": 42,
+ "model": "ICBOW",
+ "dim": 300,
+ "batch": 32,
+ "passes": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "max_tokens": 0,
+ "setup_seconds": 3.9,
+ "budget_seconds": 1000000.0,
+ "progress": [
+  {
+   "seconds": 30.0,
+   "lines": 103584,
+   "tokens": 1149670,
+   "tokens_per_second": 38320.7,
+   "vocabulary": 161944
+  },
+  {
+   "seconds": 60.0,
+   "lines": 209280,
+   "tokens": 2369805,
+   "tokens_per_second": 39491.2,
+   "vocabulary": 263665
+  },
+  {
+   "seconds": 90.0,
+   "lines": 275840,
+   "tokens": 3350540,
+   "tokens_per_second": 37220.8,
+   "vocabulary": 312262
+  },
+  {
+   "seconds": 120.0,
+   "lines": 353664,
+   "tokens": 4406689,
+   "tokens_per_second": 36717.7,
+   "vocabulary": 345496
+  },
+  {
+   "seconds": 150.0,
+   "lines": 477216,
+   "tokens": 5659031,
+   "tokens_per_second": 37723.7,
+   "vocabulary": 395299
+  },
+  {
+   "seconds": 180.0,
+   "lines": 525504,
+   "tokens": 6539938,
+   "tokens_per_second": 36329.9,
+   "vocabulary": 423641
+  },
+  {
+   "seconds": 210.0,
+   "lines": 568576,
+   "tokens": 7370414,
+   "tokens_per_second": 35095.4,
+   "vocabulary": 451951
+  },
+  {
+   "seconds": 240.0,
+   "lines": 641856,
+   "tokens": 8360642,
+   "tokens_per_second": 34832.2,
+   "vocabulary": 488281
+  },
+  {
+   "seconds": 270.0,
+   "lines": 807136,
+   "tokens": 9750890,
+   "tokens_per_second": 36114.2,
+   "vocabulary": 531316
+  },
+  {
+   "seconds": 300.0,
+   "lines": 927360,
+   "tokens": 10971716,
+   "tokens_per_second": 36571.7,
+   "vocabulary": 548244
+  },
+  {
+   "seconds": 330.0,
+   "lines": 1064416,
+   "tokens": 12258479,
+   "tokens_per_second": 37144.4,
+   "vocabulary": 565050
+  },
+  {
+   "seconds": 360.0,
+   "lines": 1153824,
+   "tokens": 13323021,
+   "tokens_per_second": 37008.4,
+   "vocabulary": 585148
+  },
+  {
+   "seconds": 390.0,
+   "lines": 1273760,
+   "tokens": 14516678,
+   "tokens_per_second": 37221.8,
+   "vocabulary": 626884
+  },
+  {
+   "seconds": 420.0,
+   "lines": 1411808,
+   "tokens": 15787513,
+   "tokens_per_second": 37589.2,
+   "vocabulary": 652589
+  },
+  {
+   "seconds": 450.0,
+   "lines": 1452879,
+   "tokens": 16514115,
+   "tokens_per_second": 36696.0,
+   "vocabulary": 672920
+  },
+  {
+   "seconds": 480.0,
+   "lines": 1478639,
+   "tokens": 17211880,
+   "tokens_per_second": 35857.9,
+   "vocabulary": 692442
+  },
+  {
+   "seconds": 510.0,
+   "lines": 1505007,
+   "tokens": 17951766,
+   "tokens_per_second": 35196.9,
+   "vocabulary": 711694
+  },
+  {
+   "seconds": 540.1,
+   "lines": 1531311,
+   "tokens": 18727814,
+   "tokens_per_second": 34676.4,
+   "vocabulary": 732140
+  },
+  {
+   "seconds": 570.1,
+   "lines": 1552783,
+   "tokens": 19500647,
+   "tokens_per_second": 34208.6,
+   "vocabulary": 749387
+  },
+  {
+   "seconds": 600.0,
+   "lines": 1568655,
+   "tokens": 20223832,
+   "tokens_per_second": 33705.6,
+   "vocabulary": 760911
+  },
+  {
+   "seconds": 630.0,
+   "lines": 1592047,
+   "tokens": 20959940,
+   "tokens_per_second": 33269.6,
+   "vocabulary": 772396
+  },
+  {
+   "seconds": 660.0,
+   "lines": 1616297,
+   "tokens": 21677326,
+   "tokens_per_second": 32842.2,
+   "vocabulary": 782475
+  },
+  {
+   "seconds": 690.0,
+   "lines": 1652553,
+   "tokens": 22479031,
+   "tokens_per_second": 32577.3,
+   "vocabulary": 793123
+  },
+  {
+   "seconds": 720.1,
+   "lines": 1680905,
+   "tokens": 23264997,
+   "tokens_per_second": 32310.1,
+   "vocabulary": 805325
+  },
+  {
+   "seconds": 750.0,
+   "lines": 1706473,
+   "tokens": 24025865,
+   "tokens_per_second": 32034.0,
+   "vocabulary": 817421
+  },
+  {
+   "seconds": 780.0,
+   "lines": 1727529,
+   "tokens": 24790032,
+   "tokens_per_second": 31781.3,
+   "vocabulary": 828178
+  },
+  {
+   "seconds": 810.1,
+   "lines": 1743273,
+   "tokens": 25513559,
+   "tokens_per_second": 31495.4,
+   "vocabulary": 834868
+  },
+  {
+   "seconds": 840.0,
+   "lines": 1766889,
+   "tokens": 26243186,
+   "tokens_per_second": 31241.7,
+   "vocabulary": 841609
+  },
+  {
+   "seconds": 870.0,
+   "lines": 1791235,
+   "tokens": 26961408,
+   "tokens_per_second": 30989.2,
+   "vocabulary": 847531
+  },
+  {
+   "seconds": 900.0,
+   "lines": 1827939,
+   "tokens": 27766425,
+   "tokens_per_second": 30851.2,
+   "vocabulary": 856077
+  },
+  {
+   "seconds": 930.0,
+   "lines": 1856163,
+   "tokens": 28550155,
+   "tokens_per_second": 30698.5,
+   "vocabulary": 865553
+  },
+  {
+   "seconds": 960.0,
+   "lines": 1881251,
+   "tokens": 29305168,
+   "tokens_per_second": 30525.1,
+   "vocabulary": 875067
+  },
+  {
+   "seconds": 990.1,
+   "lines": 1902147,
+   "tokens": 30066880,
+   "tokens_per_second": 30368.7,
+   "vocabulary": 883632
+  },
+  {
+   "seconds": 1020.1,
+   "lines": 1917763,
+   "tokens": 30782982,
+   "tokens_per_second": 30177.2,
+   "vocabulary": 888393
+  },
+  {
+   "seconds": 1050.0,
+   "lines": 1941859,
+   "tokens": 31514757,
+   "tokens_per_second": 30014.0,
+   "vocabulary": 893571
+  }
+ ],
+ "checkpoints": [
+  {
+   "after": "build/lexicon.noshakl.txt",
+   "prefix": "models_rev/rivertext/icbow.s42.oA.idle3.v1",
+   "types_saved": 200000,
+   "vocabulary": 656494,
+   "types_with_count_10": 114515,
+   "seconds": 425.7,
+   "tokens": 16000007,
+   "lines": 1435791
+  },
+  {
+   "after": "build_rev/stream_interleaved_1.txt",
+   "prefix": "models_rev/rivertext/icbow.s42.oA.idle3.v2",
+   "types_saved": 200000,
+   "vocabulary": 780171,
+   "types_with_count_10": 140978,
+   "seconds": 651.4,
+   "tokens": 21468271,
+   "lines": 1609993
+  },
+  {
+   "after": "build_rev/stream_interleaved_2.txt",
+   "prefix": "models_rev/rivertext/icbow.s42.oA.idle3.v3",
+   "types_saved": 200000,
+   "vocabulary": 846003,
+   "types_with_count_10": 158350,
+   "seconds": 860.8,
+   "tokens": 26731431,
+   "lines": 1784195
+  },
+  {
+   "after": "build_rev/stream_interleaved_3.txt",
+   "prefix": "models_rev/rivertext/icbow.s42.oA.idle3.v4",
+   "types_saved": 200000,
+   "vocabulary": 896616,
+   "types_with_count_10": 172927,
+   "seconds": 1070.3,
+   "tokens": 31987486,
+   "lines": 1958397
+  }
+ ],
+ "train_seconds": 1070.3,
+ "lines": 1958397,
+ "tokens": 31987486,
+ "tokens_per_second": 29886.0,
+ "vocabulary": 896616,
+ "finished_all_corpora": true,
+ "empty_batches": 969
+}

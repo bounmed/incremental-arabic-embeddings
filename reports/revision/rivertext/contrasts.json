@@ -1,0 +1,136 @@
+{
+ "schema": "arabemb/rivertext-contrasts/1",
+ "end_minus_base": {
+  "cbow one pass, seed 42": {
+   "classification_labr": {
+    "a": 0.6747,
+    "b": 0.7065,
+    "difference": 0.0318,
+    "ci95": [
+     0.0181,
+     0.0452
+    ],
+    "share_of_draws_above_zero": 1.0,
+    "draws": 2000,
+    "documents": 4000
+   },
+   "classification_openiti": {
+    "a": 0.5244,
+    "b": 0.5179,
+    "difference": -0.0065,
+    "ci95": [
+     -0.0355,
+     0.0251
+    ],
+    "share_of_draws_above_zero": 0.336,
+    "draws": 2000,
+    "documents": 408
+   }
+  },
+  "cbow one pass, seed 1": {
+   "classification_labr": {
+    "a": 0.6807,
+    "b": 0.7067,
+    "difference": 0.026,
+    "ci95": [
+     0.0127,
+     0.0387
+    ],
+    "share_of_draws_above_zero": 1.0,
+    "draws": 2000,
+    "documents": 4000
+   },
+   "classification_openiti": {
+    "a": 0.531,
+    "b": 0.524,
+    "difference": -0.007,
+    "ci95": [
+     -0.0349,
+     0.0207
+    ],
+    "share_of_draws_above_zero": 0.309,
+    "draws": 2000,
+    "documents": 408
+   }
+  },
+  "cbow passes 5-3-3-3, seed 42": {
+   "classification_labr": {
+    "a": 0.6945,
+    "b": 0.71,
+    "difference": 0.0155,
+    "ci95": [
+     0.0025,
+     0.0283
+    ],
+    "share_of_draws_above_zero": 0.991,
+    "draws": 2000,
+    "documents": 4000
+   },
+   "classification_openiti": {
+    "a": 0.5437,
+    "b": 0.5196,
+    "difference": -0.0241,
+    "ci95": [
+     -0.0546,
+     0.0025
+    ],
+    "share_of_draws_above_zero": 0.043,
+    "draws": 2000,
+    "documents": 408
+   }
+  },
+  "skip-gram one pass, seed 42": {
+   "classification_labr": {
+    "a": 0.6802,
+    "b": 0.6825,
+    "difference": 0.0023,
+    "ci95": [
+     -0.011,
+     0.0157
+    ],
+    "share_of_draws_above_zero": 0.62,
+    "draws": 2000,
+    "documents": 4000
+   },
+   "classification_openiti": {
+    "a": 0.5382,
+    "b": 0.4987,
+    "difference": -0.0395,
+    "ci95": [
+     -0.0737,
+     -0.007
+    ],
+    "share_of_draws_above_zero": 0.008,
+    "draws": 2000,
+    "documents": 408
+   }
+  }
+ },
+ "against_gensim_labr": {
+  "rivertext minus gensim per-increment chain, seed 42": {
+   "a": 0.6856,
+   "b": 0.7065,
+   "difference": 0.0209,
+   "ci95": [
+    0.0083,
+    0.0338
+   ],
+   "share_of_draws_above_zero": 0.9985,
+   "draws": 2000,
+   "documents": 4000
+  },
+  "rivertext minus gensim retrained": {
+   "a": 0.7126,
+   "b": 0.7065,
+   "difference": -0.0062,
+   "ci95": [
+    -0.0184,
+    0.0061
+   ],
+   "share_of_draws_above_zero": 0.1665,
+   "draws": 2000,
+   "documents": 4000
+  }
+ },
+ "reference_top5000_absent_from_base_model": 344
+}

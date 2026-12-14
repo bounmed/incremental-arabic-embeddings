@@ -1,0 +1,9 @@
+{
+  "_comment": "Paths are relative to `root`, resolved relative to THIS file. Note data/corpora/dictionaries.txt is a lexicon and is deliberately NOT part of the news composition.",
+  "root": "../..",
+  "sources": [
+    {"name": "osac",       "genre": "news", "license": "OSAC, research use", "paths": ["data/corpora/osac-uft8.txt"]},
+    {"name": "bbc_arabic", "genre": "news", "license": "OSAC, research use", "paths": ["data/corpora/bbc-arabic-utf8.txt"]},
+    {"name": "cnn_arabic", "genre": "news", "license": "OSAC, research use", "paths": ["data/corpora/cnn-arabic-utf8.txt"]}
+  ]
+}

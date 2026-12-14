@@ -1,0 +1,20 @@
+{
+  "_comment": "Paths are relative to `root`, which is resolved relative to THIS file. From code/arabemb/configs/, '../..' is code/.",
+  "root": "../..",
+  "sources": [
+    {
+      "name": "aldictionaries",
+      "genre": "lexicon",
+      "license": "verify-before-release",
+      "paths": ["dictionaries data/aldictionaries.txt"]
+    },
+    {
+      "name": "maajim",
+      "genre": "lexicon",
+      "license": "verify-before-release",
+      "optional": true,
+      "_comment": "data/maajims/ holds 47 .mdb (MS Access) files, not text. Run scripts/extract_mdb.sh to produce data/maajims_txt/, then this source resolves.",
+      "paths": ["data/maajims_txt/*.txt"]
+    }
+  ]
+}

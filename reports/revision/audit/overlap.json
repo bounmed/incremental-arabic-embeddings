@@ -1,0 +1,50 @@
+{
+  "documents": 4000,
+  "sample_sha256": "db403f17627d22cffa3537fd6adbdb663ea5dbebb9efa576d275184bff33bc53",
+  "ngram": 8,
+  "distinct_ngrams": 251771,
+  "corpora": {
+    "build/lexicon.noshakl.txt": {
+      "lines": 1435791,
+      "documents_found_whole_as_a_line": 0,
+      "documents_sharing_a_8gram": 16,
+      "share_of_documents_sharing_a_8gram": 0.004,
+      "shared_ngram_occurrences": 294,
+      "examples": [
+        "فقال له رسول الله صلى الله عليه وسلم",
+        "كما بسطت على من كان قبلكم فتنافسوها كما",
+        "سيدنا محمد رسول الله صلى الله عليه وسلم",
+        "والجبال فأبين أن يحملنها وأشفقن منها وحملها الإنسان",
+        "إن الله مبتليكم بنهر فمن شرب منه فليس"
+      ]
+    },
+    "build/mixed.noshakl.txt": {
+      "lines": 807596,
+      "documents_found_whole_as_a_line": 0,
+      "documents_sharing_a_8gram": 26,
+      "share_of_documents_sharing_a_8gram": 0.0065,
+      "shared_ngram_occurrences": 1656,
+      "examples": [
+        "وعد الله الذين آمنوا وعملوا الصالحات منهم مغفرة",
+        "مع رسول الله صلى الله عليه و سلم",
+        "أن تبسط عليكم الدنيا كما بسطت على من",
+        "فقال له رسول الله صلى الله عليه وسلم",
+        "من ترك شيئا لله عوضه الله خيرا منه"
+      ]
+    },
+    "build/news.noshakl.txt": {
+      "lines": 522606,
+      "documents_found_whole_as_a_line": 0,
+      "documents_sharing_a_8gram": 30,
+      "share_of_documents_sharing_a_8gram": 0.0075,
+      "shared_ngram_occurrences": 1179,
+      "examples": [
+        "ومن يبتغ غير الإسلام دينا فلن يقبل منه",
+        "سنريهم آياتنا في الآفاق وفي أنفسهم حتى يتبين",
+        "قل هل يستوي الذين يعلمون والذين لا يعلمون",
+        "ما يلفظ من قول إلا لديه رقيب عتيد",
+        "و السلام عليكم و رحمة الله و بركاته"
+      ]
+    }
+  }
+}

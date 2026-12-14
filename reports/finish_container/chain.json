@@ -1,0 +1,315 @@
+{
+  "per_increment": {
+    "v2": {
+      "vocabulary": 130836,
+      "update": {
+        "corpus": "build/increment_1.txt",
+        "corpus_sha256": "0d3413763f440eeff4da9c872ad98d410585990a9816682161c680bd54911bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 70.65,
+        "new_words": 16321,
+        "threshold": "increment",
+        "replay": false,
+        "overhead_seconds": 4.06
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 16321,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9938619337375126,
+        "aligned_cosine_p05": 0.9712106681126065,
+        "neighbourhood_jaccard@10_mean": 0.8215379774508259,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      }
+    },
+    "v3": {
+      "vocabulary": 133602,
+      "update": {
+        "corpus": "build/increment_2.txt",
+        "corpus_sha256": "872a517d7af4bcd8544264df55d8b4c5a3aa7a895e546d5a7f132d585f816ace",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 79.07,
+        "new_words": 2766,
+        "threshold": "increment",
+        "replay": false,
+        "overhead_seconds": 4.41
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 2766,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9977497706309295,
+        "aligned_cosine_p05": 0.9911010573819637,
+        "neighbourhood_jaccard@10_mean": 0.8662132439455968,
+        "neighbourhood_jaccard@10_p05": 0.6666666666666666
+      }
+    },
+    "v4": {
+      "vocabulary": 135224,
+      "update": {
+        "corpus": "build/increment_3.txt",
+        "corpus_sha256": "78b3ac07952e23983efada2b774cac8b6a3e59c6ed83a204778c0b3fa74d3bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 74.32,
+        "new_words": 1622,
+        "threshold": "increment",
+        "replay": false,
+        "overhead_seconds": 3.16
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 1622,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9983740039371504,
+        "aligned_cosine_p05": 0.9940095629907317,
+        "neighbourhood_jaccard@10_mean": 0.8838426739926739,
+        "neighbourhood_jaccard@10_p05": 0.6666666666666666
+      }
+    }
+  },
+  "cumulative": {
+    "v2": {
+      "vocabulary": 140978,
+      "update": {
+        "corpus": "build/increment_1.txt",
+        "corpus_sha256": "0d3413763f440eeff4da9c872ad98d410585990a9816682161c680bd54911bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 74.18,
+        "new_words": 26463,
+        "threshold": "cumulative",
+        "replay": false,
+        "pending_source": "bootstrapped from history",
+        "min_count": 10,
+        "admitted": 26463,
+        "admitted_by_increment_alone": 16321,
+        "admitted_only_by_cumulative_count": 10142,
+        "pending_types_after": 639193,
+        "overhead_seconds": 10.25
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 26463,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9934328621059029,
+        "aligned_cosine_p05": 0.968672759828461,
+        "neighbourhood_jaccard@10_mean": 0.8181152401262308,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      }
+    },
+    "v3": {
+      "vocabulary": 158350,
+      "update": {
+        "corpus": "build/increment_2.txt",
+        "corpus_sha256": "872a517d7af4bcd8544264df55d8b4c5a3aa7a895e546d5a7f132d585f816ace",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 80.15,
+        "new_words": 17372,
+        "threshold": "cumulative",
+        "replay": false,
+        "pending_source": "sidecar",
+        "min_count": 10,
+        "admitted": 17372,
+        "admitted_by_increment_alone": 1754,
+        "admitted_only_by_cumulative_count": 15618,
+        "pending_types_after": 687653,
+        "overhead_seconds": 5.15
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 17372,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9976869939987875,
+        "aligned_cosine_p05": 0.9910609506766277,
+        "neighbourhood_jaccard@10_mean": 0.8626159412482942,
+        "neighbourhood_jaccard@10_p05": 0.5384615384615384
+      }
+    },
+    "v4": {
+      "vocabulary": 172927,
+      "update": {
+        "corpus": "build/increment_3.txt",
+        "corpus_sha256": "78b3ac07952e23983efada2b774cac8b6a3e59c6ed83a204778c0b3fa74d3bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 80.55,
+        "new_words": 14577,
+        "threshold": "cumulative",
+        "replay": false,
+        "pending_source": "sidecar",
+        "min_count": 10,
+        "admitted": 14577,
+        "admitted_by_increment_alone": 219,
+        "admitted_only_by_cumulative_count": 14358,
+        "pending_types_after": 723689,
+        "overhead_seconds": 4.17
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 14577,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9984285802296581,
+        "aligned_cosine_p05": 0.9945419311058797,
+        "neighbourhood_jaccard@10_mean": 0.8800681984681985,
+        "neighbourhood_jaccard@10_p05": 0.6666666666666666
+      }
+    }
+  },
+  "cumulative_replay": {
+    "v2": {
+      "vocabulary": 140978,
+      "update": {
+        "corpus": "build/increment_1.txt",
+        "corpus_sha256": "0d3413763f440eeff4da9c872ad98d410585990a9816682161c680bd54911bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 96.37,
+        "new_words": 26463,
+        "threshold": "cumulative",
+        "replay": true,
+        "pending_source": "bootstrapped from history",
+        "min_count": 10,
+        "admitted": 26463,
+        "admitted_by_increment_alone": 16321,
+        "admitted_only_by_cumulative_count": 10142,
+        "pending_types_after": 639193,
+        "replay_words": 20730,
+        "replay_sentences": 90273,
+        "replay_tokens": 2044089,
+        "overhead_seconds": 14.03
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 26463,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9931753648000037,
+        "aligned_cosine_p05": 0.9705293907082684,
+        "neighbourhood_jaccard@10_mean": 0.8072138571954361,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      }
+    },
+    "v3": {
+      "vocabulary": 158350,
+      "update": {
+        "corpus": "build/increment_2.txt",
+        "corpus_sha256": "872a517d7af4bcd8544264df55d8b4c5a3aa7a895e546d5a7f132d585f816ace",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 118.74,
+        "new_words": 17372,
+        "threshold": "cumulative",
+        "replay": true,
+        "pending_source": "sidecar",
+        "min_count": 10,
+        "admitted": 17372,
+        "admitted_by_increment_alone": 1754,
+        "admitted_only_by_cumulative_count": 15618,
+        "pending_types_after": 687653,
+        "replay_words": 17355,
+        "replay_sentences": 94219,
+        "replay_tokens": 3563909,
+        "overhead_seconds": 7.52
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 17372,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9957901092602337,
+        "aligned_cosine_p05": 0.9843473026668278,
+        "neighbourhood_jaccard@10_mean": 0.8223238255208843,
+        "neighbourhood_jaccard@10_p05": 0.5384615384615384
+      }
+    },
+    "v4": {
+      "vocabulary": 172927,
+      "update": {
+        "corpus": "build/increment_3.txt",
+        "corpus_sha256": "78b3ac07952e23983efada2b774cac8b6a3e59c6ed83a204778c0b3fa74d3bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 131.14,
+        "new_words": 14577,
+        "threshold": "cumulative",
+        "replay": true,
+        "pending_source": "sidecar",
+        "min_count": 10,
+        "admitted": 14577,
+        "admitted_by_increment_alone": 219,
+        "admitted_only_by_cumulative_count": 14358,
+        "pending_types_after": 723689,
+        "replay_words": 14575,
+        "replay_sentences": 92463,
+        "replay_tokens": 3999475,
+        "overhead_seconds": 9.69
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 14577,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9970338538426134,
+        "aligned_cosine_p05": 0.9906261039691913,
+        "neighbourhood_jaccard@10_mean": 0.8462283637930698,
+        "neighbourhood_jaccard@10_p05": 0.5384615384615384
+      }
+    }
+  },
+  "control_no_new_text": {
+    "v2": {
+      "vocabulary": 114515,
+      "update": {
+        "corpus": "build/control_base_third.txt",
+        "corpus_sha256": "d23a8d8545dd8e5a83a30612322248eba4270ba741799a3105c22732bc17fffd",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 60.98,
+        "new_words": 0,
+        "threshold": "increment",
+        "replay": false,
+        "overhead_seconds": 3.71
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9989428457741829,
+        "aligned_cosine_p05": 0.9980878925447261,
+        "neighbourhood_jaccard@10_mean": 0.9241141525141525,
+        "neighbourhood_jaccard@10_p05": 0.8181818181818182
+      }
+    }
+  }
+}

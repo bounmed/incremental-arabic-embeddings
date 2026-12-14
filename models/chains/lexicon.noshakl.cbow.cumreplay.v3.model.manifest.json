@@ -1,0 +1,82 @@
+{
+  "schema": "arabemb/model-manifest/1",
+  "version": 3,
+  "parent": "models/chains/lexicon.noshakl.cbow.cumreplay.v2.model",
+  "model_file": "models/chains/lexicon.noshakl.cbow.cumreplay.v3.model",
+  "train_config": {
+    "architecture": "cbow",
+    "vector_size": 300,
+    "window": 5,
+    "min_count": 10,
+    "negative": 10,
+    "hs": 0,
+    "sample": 0.0001,
+    "ns_exponent": 0.75,
+    "alpha": 0.025,
+    "min_alpha": 0.0001,
+    "epochs": 5,
+    "min_n": 2,
+    "max_n": 5,
+    "workers": 1,
+    "seed": 42,
+    "max_final_vocab": null
+  },
+  "deterministic": true,
+  "corpus": {
+    "path": "build/lexicon.noshakl.txt",
+    "sha256": "909ddc22af226e250f3eb9eeeda2f431c7c3a43bd5e30b9f76fe9d8daf8523ed",
+    "limit_sentences": null
+  },
+  "vocabulary": {
+    "size": 158350
+  },
+  "environment": {
+    "gensim": "4.4.0",
+    "numpy": "2.4.4",
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-30-generic-x86_64-with-glibc2.39"
+  },
+  "elapsed_seconds": 350.24,
+  "resumed_from_checkpoint": false,
+  "epochs_completed_before_resume": 0,
+  "parent_version": 2,
+  "version_root": "models/chains/lexicon.noshakl.cbow.cumreplay.model",
+  "update": {
+    "corpus": "build/increment_2.txt",
+    "corpus_sha256": "872a517d7af4bcd8544264df55d8b4c5a3aa7a895e546d5a7f132d585f816ace",
+    "epochs": 3,
+    "start_alpha": 0.005,
+    "end_alpha": 0.0001,
+    "freeze_vocabulary": false,
+    "limit_sentences": null,
+    "elapsed_seconds": 70.64,
+    "new_words": 17372,
+    "threshold": "cumulative",
+    "replay": true,
+    "pending_source": "sidecar",
+    "min_count": 10,
+    "admitted": 17372,
+    "admitted_by_increment_alone": 1754,
+    "admitted_only_by_cumulative_count": 15618,
+    "pending_types_after": 687653,
+    "replay_words": 17355,
+    "replay_sentences": 94219,
+    "replay_tokens": 3563909,
+    "overhead_seconds": 4.9
+  },
+  "history": [
+    "build/lexicon.noshakl.txt",
+    "build/increment_1.txt",
+    "build/increment_2.txt"
+  ],
+  "drift": {
+    "shared_vocabulary": 5000,
+    "new_words": 17372,
+    "removed_words": 0,
+    "aligned_cosine_mean": 0.9957900932331064,
+    "aligned_cosine_p05": 0.984347531810798,
+    "neighbourhood_jaccard@10_mean": 0.8223238255208843,
+    "neighbourhood_jaccard@10_p05": 0.5384615384615384,
+    "stability_interpretation": "jaccard near 1.0 = the update preserved the semantic topology; values below ~0.5 indicate the increment overwrote existing structure"
+  }
+}

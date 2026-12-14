@@ -1,0 +1,303 @@
+{
+  "per_increment": {
+    "v2": {
+      "vocabulary": 130836,
+      "update": {
+        "corpus": "build/increment_1.txt",
+        "corpus_sha256": "0d3413763f440eeff4da9c872ad98d410585990a9816682161c680bd54911bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 75.58
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 16321,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9938619322465325,
+        "aligned_cosine_p05": 0.9712104672481583,
+        "neighbourhood_jaccard@10_mean": 0.8215379774508259,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      }
+    },
+    "v3": {
+      "vocabulary": 133602,
+      "update": {
+        "corpus": "build/increment_2.txt",
+        "corpus_sha256": "872a517d7af4bcd8544264df55d8b4c5a3aa7a895e546d5a7f132d585f816ace",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 74.49
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 2766,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9977497723157747,
+        "aligned_cosine_p05": 0.9911011665649581,
+        "neighbourhood_jaccard@10_mean": 0.8662132439455968,
+        "neighbourhood_jaccard@10_p05": 0.6666666666666666
+      }
+    },
+    "v4": {
+      "vocabulary": 135224,
+      "update": {
+        "corpus": "build/increment_3.txt",
+        "corpus_sha256": "78b3ac07952e23983efada2b774cac8b6a3e59c6ed83a204778c0b3fa74d3bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 89.91
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 1622,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9983740070025798,
+        "aligned_cosine_p05": 0.9940095255430624,
+        "neighbourhood_jaccard@10_mean": 0.8838426739926739,
+        "neighbourhood_jaccard@10_p05": 0.6666666666666666
+      }
+    }
+  },
+  "cumulative": {
+    "v2": {
+      "vocabulary": 140978,
+      "update": {
+        "corpus": "build/increment_1.txt",
+        "corpus_sha256": "0d3413763f440eeff4da9c872ad98d410585990a9816682161c680bd54911bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 41.65,
+        "new_words": 26463,
+        "threshold": "cumulative",
+        "replay": false,
+        "pending_source": "bootstrapped from history",
+        "min_count": 10,
+        "admitted": 26463,
+        "admitted_by_increment_alone": 16321,
+        "admitted_only_by_cumulative_count": 10142,
+        "pending_types_after": 639193,
+        "overhead_seconds": 5.78
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 26463,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9934328580017684,
+        "aligned_cosine_p05": 0.9686726210795408,
+        "neighbourhood_jaccard@10_mean": 0.8181152401262308,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      }
+    },
+    "v3": {
+      "vocabulary": 158350,
+      "update": {
+        "corpus": "build/increment_2.txt",
+        "corpus_sha256": "872a517d7af4bcd8544264df55d8b4c5a3aa7a895e546d5a7f132d585f816ace",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 42.94,
+        "new_words": 17372,
+        "threshold": "cumulative",
+        "replay": false,
+        "pending_source": "sidecar",
+        "min_count": 10,
+        "admitted": 17372,
+        "admitted_by_increment_alone": 1754,
+        "admitted_only_by_cumulative_count": 15618,
+        "pending_types_after": 687653,
+        "overhead_seconds": 2.46
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 17372,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.997686993713438,
+        "aligned_cosine_p05": 0.9910610393763989,
+        "neighbourhood_jaccard@10_mean": 0.8626159412482942,
+        "neighbourhood_jaccard@10_p05": 0.5384615384615384
+      }
+    },
+    "v4": {
+      "vocabulary": 172927,
+      "update": {
+        "corpus": "build/increment_3.txt",
+        "corpus_sha256": "78b3ac07952e23983efada2b774cac8b6a3e59c6ed83a204778c0b3fa74d3bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 43.43,
+        "new_words": 14577,
+        "threshold": "cumulative",
+        "replay": false,
+        "pending_source": "sidecar",
+        "min_count": 10,
+        "admitted": 14577,
+        "admitted_by_increment_alone": 219,
+        "admitted_only_by_cumulative_count": 14358,
+        "pending_types_after": 723689,
+        "overhead_seconds": 2.7
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 14577,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9984285897993009,
+        "aligned_cosine_p05": 0.9945417715833461,
+        "neighbourhood_jaccard@10_mean": 0.8800985014985016,
+        "neighbourhood_jaccard@10_p05": 0.6666666666666666
+      }
+    }
+  },
+  "cumulative_replay": {
+    "v2": {
+      "vocabulary": 140978,
+      "update": {
+        "corpus": "build/increment_1.txt",
+        "corpus_sha256": "0d3413763f440eeff4da9c872ad98d410585990a9816682161c680bd54911bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 58.24,
+        "new_words": 26463,
+        "threshold": "cumulative",
+        "replay": true,
+        "pending_source": "bootstrapped from history",
+        "min_count": 10,
+        "admitted": 26463,
+        "admitted_by_increment_alone": 16321,
+        "admitted_only_by_cumulative_count": 10142,
+        "pending_types_after": 639193,
+        "replay_words": 20730,
+        "replay_sentences": 90273,
+        "replay_tokens": 2044089,
+        "overhead_seconds": 7.39
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 26463,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9931753710075105,
+        "aligned_cosine_p05": 0.9705293054176057,
+        "neighbourhood_jaccard@10_mean": 0.8072138571954361,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      }
+    },
+    "v3": {
+      "vocabulary": 158350,
+      "update": {
+        "corpus": "build/increment_2.txt",
+        "corpus_sha256": "872a517d7af4bcd8544264df55d8b4c5a3aa7a895e546d5a7f132d585f816ace",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 70.64,
+        "new_words": 17372,
+        "threshold": "cumulative",
+        "replay": true,
+        "pending_source": "sidecar",
+        "min_count": 10,
+        "admitted": 17372,
+        "admitted_by_increment_alone": 1754,
+        "admitted_only_by_cumulative_count": 15618,
+        "pending_types_after": 687653,
+        "replay_words": 17355,
+        "replay_sentences": 94219,
+        "replay_tokens": 3563909,
+        "overhead_seconds": 4.9
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 17372,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9957900932331064,
+        "aligned_cosine_p05": 0.984347531810798,
+        "neighbourhood_jaccard@10_mean": 0.8223238255208843,
+        "neighbourhood_jaccard@10_p05": 0.5384615384615384
+      }
+    },
+    "v4": {
+      "vocabulary": 172927,
+      "update": {
+        "corpus": "build/increment_3.txt",
+        "corpus_sha256": "78b3ac07952e23983efada2b774cac8b6a3e59c6ed83a204778c0b3fa74d3bb6",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 75.09,
+        "new_words": 14577,
+        "threshold": "cumulative",
+        "replay": true,
+        "pending_source": "sidecar",
+        "min_count": 10,
+        "admitted": 14577,
+        "admitted_by_increment_alone": 219,
+        "admitted_only_by_cumulative_count": 14358,
+        "pending_types_after": 723689,
+        "replay_words": 14575,
+        "replay_sentences": 92463,
+        "replay_tokens": 3999475,
+        "overhead_seconds": 5.45
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 14577,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9970338547680895,
+        "aligned_cosine_p05": 0.9906255760420489,
+        "neighbourhood_jaccard@10_mean": 0.8461980607627667,
+        "neighbourhood_jaccard@10_p05": 0.5384615384615384
+      }
+    }
+  },
+  "control_no_new_text": {
+    "v2": {
+      "vocabulary": 114515,
+      "update": {
+        "corpus": "build/control_base_third.txt",
+        "corpus_sha256": "d23a8d8545dd8e5a83a30612322248eba4270ba741799a3105c22732bc17fffd",
+        "epochs": 3,
+        "start_alpha": 0.005,
+        "end_alpha": 0.0001,
+        "freeze_vocabulary": false,
+        "limit_sentences": null,
+        "elapsed_seconds": 36.34,
+        "new_words": 0,
+        "threshold": "increment",
+        "replay": false,
+        "overhead_seconds": 1.87
+      },
+      "drift": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9989428465649404,
+        "aligned_cosine_p05": 0.9980878546344958,
+        "neighbourhood_jaccard@10_mean": 0.9241141525141525,
+        "neighbourhood_jaccard@10_p05": 0.8181818181818182
+      }
+    }
+  }
+}

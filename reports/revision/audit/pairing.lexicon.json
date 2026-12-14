@@ -1,0 +1,27 @@
+{
+  "a": "build_rev/lexicon.noshakl.txt",
+  "b": "build_rev/lexicon.shakl.txt",
+  "lines": 1435791,
+  "tokens_a": 16000007,
+  "tokens_b": 16000590,
+  "token_difference": 583,
+  "lines_where_b_without_diacritics_differs_from_a": 0,
+  "strictly_paired": true,
+  "lines_with_different_token_count": 553,
+  "tokens_of_b_made_only_of_diacritics": 583,
+  "lines_carrying_any_diacritic": 1050074,
+  "share_of_lines_carrying_any_diacritic": 0.7314,
+  "tokens_of_b_carrying_a_diacritic": 6231328,
+  "share_of_tokens_of_b_carrying_a_diacritic": 0.3894,
+  "mismatch_examples": [],
+  "independent_build_of_b": {
+    "path": "build/lexicon.shakl.txt",
+    "lines": 1467325,
+    "tokens": 16000007,
+    "lines_also_in_paired_b": 1393842,
+    "lines_only_in_independent_build": 73483,
+    "lines_only_in_paired_b": 41949,
+    "share_of_independent_tokens_also_in_paired_b": 0.9781,
+    "share_of_paired_lines_also_in_independent_build": 0.9708
+  }
+}

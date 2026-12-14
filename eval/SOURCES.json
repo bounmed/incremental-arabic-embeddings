@@ -1,0 +1,51 @@
+{
+  "classification_labr": {
+    "dir": "eval/classification_labr",
+    "url": "https://raw.githubusercontent.com/mohamedadaly/LABR/master/data/reviews.tsv",
+    "source_sha256": "a72f1b8ece766c918dfdb3c31c2a2da4f408dd2f69a24aef5187c85f313edb04",
+    "documents": {
+      "pos": 2000,
+      "neg": 2000
+    },
+    "labels": "pos = rating 4-5, neg = rating 1-2, rating 3 dropped",
+    "sample_seed": 42
+  },
+  "analogy_allahim_questions_words": {
+    "file": "eval/analogy_allahim_questions_words.txt",
+    "url": "https://github.com/AzzahAllahim/ArabicWordEmbedding.git@0ee9b7e3486c7fcba04a6a7ec582a4a53a2579e9:Analogy Test/questions-words.txt",
+    "sha256": "9e74523880346c305f2cee7d9899b9ace5e0941f2f3035b1304ca6fe2bfb7086",
+    "questions": 10134
+  },
+  "allahim_repository": {
+    "commit": "0ee9b7e3486c7fcba04a6a7ec582a4a53a2579e9",
+    "files": [
+      "Analogy Test/Analogy Test.py",
+      "Analogy Test/Analogy results-Fasttext models.png",
+      "Analogy Test/Analogy results-Word2Vec models.png",
+      "Analogy Test/questions-words.txt",
+      "README.md",
+      "Sentiment Analysis/EmbeddingArabicSent/negative lexicon.cvs",
+      "Sentiment Analysis/EmbeddingArabicSent/positive lexicon.cvs",
+      "Sentiment Analysis/Fasttext Models sentiment results.png",
+      "Sentiment Analysis/Word-level sentiment analysis.py",
+      "Sentiment Analysis/Word2vec Models sentiment results.png",
+      "Similarity Test/ArabicSynonymPairs.txt",
+      "Similarity Test/Similarity Test.py"
+    ],
+    "recognised": [
+      "Analogy Test/questions-words.txt",
+      "Similarity Test/ArabicSynonymPairs.txt"
+    ]
+  },
+  "_fetched_at": "2026-11-18T19:34:14+00:00",
+  "_failed": {
+    "multisimlex": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+  },
+  "synonyms_allahim_arabicsynonympairs": {
+    "file": "eval/synonyms_allahim_arabicsynonympairs.tsv",
+    "url": "https://github.com/AzzahAllahim/ArabicWordEmbedding.git@0ee9b7e3486c7fcba04a6a7ec582a4a53a2579e9:Similarity Test/ArabicSynonymPairs.txt",
+    "sha256": "1032ef5669b02c409556d02f3941d8f181b08e15481b3f065e7fdf030c478c36",
+    "pairs": 68,
+    "duplicates_dropped": 2
+  }
+}

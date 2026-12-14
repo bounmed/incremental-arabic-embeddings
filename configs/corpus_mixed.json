@@ -1,0 +1,15 @@
+{
+  "_comment": "Paths are relative to `root`, resolved relative to THIS file.",
+  "root": "../..",
+  "sources": [
+    {"name": "aldictionaries", "genre": "lexicon",   "license": "verify-before-release", "paths": ["dictionaries data/aldictionaries.txt"]},
+    {"name": "maajim",         "genre": "lexicon",   "license": "verify-before-release", "optional": true,
+     "_comment": "requires scripts/extract_mdb.sh first; see corpus_lexicon.json",
+     "paths": ["data/maajims_txt/*.txt"]},
+    {"name": "books",          "genre": "books",     "license": "verify-before-release", "paths": ["data/maktabatalfeker/*.txt"]},
+    {"name": "quran",          "genre": "religious", "license": "public domain",         "paths": ["data/corpora/quran-simple-clean.txt"]},
+    {"name": "osac",           "genre": "news",      "license": "OSAC, research use",    "paths": ["data/corpora/osac-uft8.txt"]},
+    {"name": "bbc_arabic",     "genre": "news",      "license": "OSAC, research use",    "paths": ["data/corpora/bbc-arabic-utf8.txt"]},
+    {"name": "cnn_arabic",     "genre": "news",      "license": "OSAC, research use",    "paths": ["data/corpora/cnn-arabic-utf8.txt"]}
+  ]
+}

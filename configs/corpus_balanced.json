@@ -1,0 +1,18 @@
+{
+  "_comment": "Equal thirds of lexicon / books / news. Build with --budget-mode weight. Proportional allocation on this collection yields 91% books, which makes a 'mixed' corpus indistinguishable from the books corpus.",
+  "root": "../..",
+  "sources": [
+    {"name": "aldictionaries", "genre": "lexicon", "weight": 0.1667, "license": "verify-before-release",
+     "paths": ["dictionaries data/aldictionaries.txt"]},
+    {"name": "maajim",         "genre": "lexicon", "weight": 0.1667, "license": "verify-before-release",
+     "paths": ["data/maajims_txt/*.txt"]},
+    {"name": "books",          "genre": "books",   "weight": 0.3333, "license": "verify-before-release",
+     "paths": ["data/maktabatalfeker/*.txt"]},
+    {"name": "osac",           "genre": "news",    "weight": 0.2500, "license": "OSAC, research use",
+     "paths": ["data/corpora/osac-uft8.txt"]},
+    {"name": "bbc_arabic",     "genre": "news",    "weight": 0.0417, "license": "OSAC, research use",
+     "paths": ["data/corpora/bbc-arabic-utf8.txt"]},
+    {"name": "cnn_arabic",     "genre": "news",    "weight": 0.0417, "license": "OSAC, research use",
+     "paths": ["data/corpora/cnn-arabic-utf8.txt"]}
+  ]
+}

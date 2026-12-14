@@ -1,0 +1,27 @@
+{
+  "a": "build_rev/mixed.noshakl.txt",
+  "b": "build_rev/mixed.shakl.txt",
+  "lines": 807596,
+  "tokens_a": 16000080,
+  "tokens_b": 16000403,
+  "token_difference": 323,
+  "lines_where_b_without_diacritics_differs_from_a": 0,
+  "strictly_paired": true,
+  "lines_with_different_token_count": 284,
+  "tokens_of_b_made_only_of_diacritics": 323,
+  "lines_carrying_any_diacritic": 422198,
+  "share_of_lines_carrying_any_diacritic": 0.5228,
+  "tokens_of_b_carrying_a_diacritic": 3661624,
+  "share_of_tokens_of_b_carrying_a_diacritic": 0.2288,
+  "mismatch_examples": [],
+  "independent_build_of_b": {
+    "path": "build/mixed.shakl.txt",
+    "lines": 810764,
+    "tokens": 16000162,
+    "lines_also_in_paired_b": 802579,
+    "lines_only_in_independent_build": 8185,
+    "lines_only_in_paired_b": 5017,
+    "share_of_independent_tokens_also_in_paired_b": 0.9959,
+    "share_of_paired_lines_also_in_independent_build": 0.9938
+  }
+}

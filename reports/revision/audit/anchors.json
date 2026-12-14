@@ -1,0 +1,93 @@
+{
+  "base": "models/lexicon.noshakl.cbow.model.kv",
+  "n": 5000,
+  "anchor_list": "reports/revision/audit/anchors.txt",
+  "anchor_list_sha256": "1ac5d9751c47218db8b85e8d1239eb27c7c0296fa635a6bdd124e32c67ba1c3c",
+  "all_models_use_the_same_anchors": true,
+  "models": {
+    "models/chains/lexicon.noshakl.cbow.control.v2.model.kv": {
+      "vocabulary": 114515,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/chains/lexicon.noshakl.cbow.cumreplay.v2.model.kv": {
+      "vocabulary": 140978,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/chains/lexicon.noshakl.cbow.cumreplay.v3.model.kv": {
+      "vocabulary": 158350,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/chains/lexicon.noshakl.cbow.cumreplay.v4.model.kv": {
+      "vocabulary": 172927,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/chains/lexicon.noshakl.cbow.cum.v2.model.kv": {
+      "vocabulary": 140978,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/chains/lexicon.noshakl.cbow.cum.v3.model.kv": {
+      "vocabulary": 158350,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/chains/lexicon.noshakl.cbow.cum.v4.model.kv": {
+      "vocabulary": 172927,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/lexicon.noshakl.cbow.v2.model.kv": {
+      "vocabulary": 130836,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/lexicon.noshakl.cbow.v3.model.kv": {
+      "vocabulary": 133602,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/lexicon.noshakl.cbow.v4.model.kv": {
+      "vocabulary": 135224,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/seeds/lexicon.noshakl.cbow.seed1.model.kv": {
+      "vocabulary": 114515,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/seeds/lexicon.noshakl.cbow.seed2.model.kv": {
+      "vocabulary": 114515,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/seeds/lexicon.noshakl.cbow.seed3.model.kv": {
+      "vocabulary": 114515,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    },
+    "models/seeds/lexicon.noshakl.cbow.seed4.model.kv": {
+      "vocabulary": 114515,
+      "anchors_present": 5000,
+      "anchors_first_in_shared_order": true,
+      "same_leading_positions": true
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "lexicon.noshakl.txt": {
+    "sentences": 1435791,
+    "tokens": 16000007,
+    "types": 656494,
+    "hapax_types": 249773,
+    "hapax_share": 0.3805,
+    "type_token_ratio": 0.041031,
+    "types_min_count_10": 114515
+  },
+  "lexicon.shakl.txt": {
+    "sentences": 1467325,
+    "tokens": 16000007,
+    "types": 1995802,
+    "hapax_types": 1198217,
+    "hapax_share": 0.6004,
+    "type_token_ratio": 0.124738,
+    "types_min_count_10": 127188
+  },
+  "lexicon_plus_news.noshakl.txt": {
+    "sentences": 1958397,
+    "tokens": 31987486,
+    "types": 896616,
+    "hapax_types": 349936,
+    "hapax_share": 0.3903,
+    "type_token_ratio": 0.02803,
+    "types_min_count_10": 172927
+  },
+  "mixed.noshakl.txt": {
+    "sentences": 807596,
+    "tokens": 16000080,
+    "types": 545818,
+    "hapax_types": 257156,
+    "hapax_share": 0.4711,
+    "type_token_ratio": 0.034113,
+    "types_min_count_10": 87513
+  },
+  "mixed.shakl.txt": {
+    "sentences": 810764,
+    "tokens": 16000162,
+    "types": 1037155,
+    "hapax_types": 602593,
+    "hapax_share": 0.581,
+    "type_token_ratio": 0.064822,
+    "types_min_count_10": 108164
+  },
+  "news.noshakl.txt": {
+    "sentences": 522606,
+    "tokens": 15987479,
+    "types": 435466,
+    "hapax_types": 185104,
+    "hapax_share": 0.4251,
+    "type_token_ratio": 0.027238,
+    "types_min_count_10": 86451
+  },
+  "news.shakl.txt": {
+    "sentences": 522754,
+    "tokens": 15987567,
+    "types": 540208,
+    "hapax_types": 257956,
+    "hapax_share": 0.4775,
+    "type_token_ratio": 0.033789,
+    "types_min_count_10": 88739
+  }
+}

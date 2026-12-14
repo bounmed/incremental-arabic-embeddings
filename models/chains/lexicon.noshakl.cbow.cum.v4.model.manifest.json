@@ -1,0 +1,80 @@
+{
+  "schema": "arabemb/model-manifest/1",
+  "version": 4,
+  "parent": "models/chains/lexicon.noshakl.cbow.cum.v3.model",
+  "model_file": "models/chains/lexicon.noshakl.cbow.cum.v4.model",
+  "train_config": {
+    "architecture": "cbow",
+    "vector_size": 300,
+    "window": 5,
+    "min_count": 10,
+    "negative": 10,
+    "hs": 0,
+    "sample": 0.0001,
+    "ns_exponent": 0.75,
+    "alpha": 0.025,
+    "min_alpha": 0.0001,
+    "epochs": 5,
+    "min_n": 2,
+    "max_n": 5,
+    "workers": 1,
+    "seed": 42,
+    "max_final_vocab": null
+  },
+  "deterministic": true,
+  "corpus": {
+    "path": "build/lexicon.noshakl.txt",
+    "sha256": "909ddc22af226e250f3eb9eeeda2f431c7c3a43bd5e30b9f76fe9d8daf8523ed",
+    "limit_sentences": null
+  },
+  "vocabulary": {
+    "size": 172927
+  },
+  "environment": {
+    "gensim": "4.4.0",
+    "numpy": "2.4.4",
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-30-generic-x86_64-with-glibc2.39"
+  },
+  "elapsed_seconds": 350.24,
+  "resumed_from_checkpoint": false,
+  "epochs_completed_before_resume": 0,
+  "parent_version": 3,
+  "version_root": "models/chains/lexicon.noshakl.cbow.cum.model",
+  "update": {
+    "corpus": "build/increment_3.txt",
+    "corpus_sha256": "78b3ac07952e23983efada2b774cac8b6a3e59c6ed83a204778c0b3fa74d3bb6",
+    "epochs": 3,
+    "start_alpha": 0.005,
+    "end_alpha": 0.0001,
+    "freeze_vocabulary": false,
+    "limit_sentences": null,
+    "elapsed_seconds": 43.43,
+    "new_words": 14577,
+    "threshold": "cumulative",
+    "replay": false,
+    "pending_source": "sidecar",
+    "min_count": 10,
+    "admitted": 14577,
+    "admitted_by_increment_alone": 219,
+    "admitted_only_by_cumulative_count": 14358,
+    "pending_types_after": 723689,
+    "overhead_seconds": 2.7
+  },
+  "history": [
+    "build/lexicon.noshakl.txt",
+    "build/increment_1.txt",
+    "build/increment_2.txt",
+    "build/increment_3.txt"
+  ],
+  "drift": {
+    "shared_vocabulary": 5000,
+    "new_words": 14577,
+    "removed_words": 0,
+    "aligned_cosine_mean": 0.9984285897993009,
+    "aligned_cosine_p05": 0.9945417715833461,
+    "neighbourhood_jaccard@10_mean": 0.8800985014985016,
+    "neighbourhood_jaccard@10_p05": 0.6666666666666666,
+    "stability_interpretation": "jaccard near 1.0 = the update preserved the semantic topology; values below ~0.5 indicate the increment overwrote existing structure"
+  }
+}

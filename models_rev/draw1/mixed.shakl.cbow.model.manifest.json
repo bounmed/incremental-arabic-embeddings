@@ -1,0 +1,44 @@
+{
+  "schema": "arabemb/model-manifest/1",
+  "version": 1,
+  "parent": null,
+  "model_file": "models_rev/draw1/mixed.shakl.cbow.model",
+  "train_config": {
+    "architecture": "cbow",
+    "vector_size": 300,
+    "window": 5,
+    "min_count": 10,
+    "negative": 10,
+    "hs": 0,
+    "sample": 0.0001,
+    "ns_exponent": 0.75,
+    "alpha": 0.025,
+    "min_alpha": 0.0001,
+    "epochs": 5,
+    "min_n": 2,
+    "max_n": 5,
+    "workers": 1,
+    "seed": 1,
+    "max_final_vocab": null
+  },
+  "deterministic": true,
+  "corpus": {
+    "path": "build_rev/draw1/mixed.shakl.txt",
+    "sha256": "78ef24e07c0e8844544fa41748c11df07d1a39864ceadc7f9ae581329fd95f41",
+    "limit_sentences": null
+  },
+  "vocabulary": {
+    "size": 115768,
+    "total_train_tokens": 16002794
+  },
+  "environment": {
+    "gensim": "4.4.0",
+    "numpy": "2.4.4",
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+  },
+  "elapsed_seconds": 816.57,
+  "vocab_scan_seconds": 22.45,
+  "resumed_from_checkpoint": false,
+  "epochs_completed_before_resume": 0
+}

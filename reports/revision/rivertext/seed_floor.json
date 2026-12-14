@@ -1,0 +1,10 @@
+{
+ "schema": "arabemb/rivertext-seed-floor/1",
+ "a": "models_rev/rivertext/icbow.s42.oA.v1",
+ "b": "models_rev/rivertext/icbow.s1.base.v1",
+ "anchors": 5000,
+ "jaccard@10": 0.1335,
+ "aligned_cosine": 0.3696,
+ "vocabulary_a": 114515,
+ "vocabulary_b": 114515
+}

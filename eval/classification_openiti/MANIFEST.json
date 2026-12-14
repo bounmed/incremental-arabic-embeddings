@@ -1,0 +1,4153 @@
+{
+ "task": "genre of a 200-token passage, one passage per book",
+ "archive": "OpenITI_data_2025-1-9.zip",
+ "archive_bytes": 5936029637,
+ "label_source": "#META# 021.BookSUBJ of the text header (subject given by the source library)",
+ "genre_rules": {
+  "hadith": "حديث",
+  "fiqh": "فقه|الفتاوى",
+  "tafsir": "تفسير|التفاسير|علوم القرآن",
+  "history": "تاريخ|تواريخ|التراجم|الطبقات|السيرة|سيرة|البلدان",
+  "adab": "الأدب|البلاغة|الشعر|دواوين",
+  "creed": "العقيدة|العقائد"
+ },
+ "excluded_subjects": "معاجم|المعاجم|النحو|الصرف|اللغة|لغة|متنوعة|بحوث|كتب ابن|مخطوطات|فهارس",
+ "seed": 42,
+ "tokens_per_passage": 200,
+ "min_book_tokens": 5000,
+ "per_class": 68,
+ "normaliser": {
+  "nfkc": true,
+  "strip_tags": true,
+  "strip_controls": true,
+  "remove_tatweel": true,
+  "remove_diacritics": true,
+  "remove_punctuation": true,
+  "remove_digits": true,
+  "remove_latin": true,
+  "collapse_repeats": true,
+  "normalize_alef": false,
+  "normalize_yeh": false,
+  "normalize_teh_marbuta": false,
+  "min_arabic_ratio": 0.5
+ },
+ "funnel": {
+  "versions": 13368,
+  "other_version_of_a_kept_book": 2831,
+  "no_single_genre": 7086,
+  "book_too_short": 629,
+  "passage_in_training_pool": 1974
+ },
+ "books_available_after_filter": {
+  "adab": 68,
+  "creed": 103,
+  "fiqh": 257,
+  "hadith": 190,
+  "history": 125,
+  "tafsir": 105
+ },
+ "overlap": {
+  "ngram": 8,
+  "threshold": 0.05,
+  "training_files": 6356,
+  "training_bytes": 5303681737,
+  "candidates": {
+   "n": 2822,
+   "median": 0.2073,
+   "p90": 0.829,
+   "p99": 0.9689,
+   "max": 1.0,
+   "zero": 454
+  },
+  "kept_sample": {
+   "n": 408,
+   "median": 0.0,
+   "p90": 0.0363,
+   "p99": 0.0466,
+   "max": 0.0466,
+   "zero": 208
+  }
+ },
+ "documents": [
+  {
+   "file": "adab/00000.txt",
+   "genre": "adab",
+   "book": "0093IbnAbiRabica.Diwan",
+   "version": "0093IbnAbiRabica.Diwan.JK007556-ara1",
+   "subject": "أموي دواوين الشعر العربي",
+   "book_tokens": 37188,
+   "start_token": 4587,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "adab/00001.txt",
+   "genre": "adab",
+   "book": "0125NabighaShaybani.Diwan",
+   "version": "0125NabighaShaybani.Diwan.JK007548-ara1",
+   "subject": "أموي دواوين الشعر العربي",
+   "book_tokens": 10934,
+   "start_token": 5650,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00002.txt",
+   "genre": "adab",
+   "book": "0130CurwaIbnUdhayna.Diwan",
+   "version": "0130CurwaIbnUdhayna.Diwan.JK007554-ara1",
+   "subject": "أموي دواوين الشعر العربي",
+   "book_tokens": 6829,
+   "start_token": 1989,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "adab/00003.txt",
+   "genre": "adab",
+   "book": "0192IbnAhnaf.Diwan",
+   "version": "0192IbnAhnaf.Diwan.JK007582-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 15447,
+   "start_token": 7771,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "adab/00004.txt",
+   "genre": "adab",
+   "book": "0198AbuNuwasShacir.Diwan",
+   "version": "0198AbuNuwasShacir.Diwan.JK007586-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 8729,
+   "start_token": 2588,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00005.txt",
+   "genre": "adab",
+   "book": "0245MuhammadIbnHabib.Muhabbar",
+   "version": "0245MuhammadIbnHabib.Muhabbar.JK011200-ara1",
+   "subject": "البلاغة والفصاحة كتب الأدب",
+   "book_tokens": 87931,
+   "start_token": 72835,
+   "overlap_8gram_share": 0.0105
+  },
+  {
+   "file": "adab/00006.txt",
+   "genre": "adab",
+   "book": "0283IbnRumi.Diwan",
+   "version": "0283IbnRumi.Diwan.JK007589-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 360276,
+   "start_token": 117185,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00007.txt",
+   "genre": "adab",
+   "book": "0296IbnMuctazz.Diwan",
+   "version": "0296IbnMuctazz.Diwan.JK007592-ara1.completed",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 45300,
+   "start_token": 32004,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "adab/00008.txt",
+   "genre": "adab",
+   "book": "0321IbnDuraydAzdi.Diwan",
+   "version": "0321IbnDuraydAzdi.Diwan.JK007595-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 8573,
+   "start_token": 3881,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "adab/00009.txt",
+   "genre": "adab",
+   "book": "0330BahithIbnMarzuban.Alfaz",
+   "version": "0330BahithIbnMarzuban.Alfaz.JK000939-ara1",
+   "subject": "البلاغة والفصاحة كتب الأدب",
+   "book_tokens": 21577,
+   "start_token": 17240,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00010.txt",
+   "genre": "adab",
+   "book": "0339AbuNasrFarabi.AlfazMustacmalaFiMantiq",
+   "version": "0339AbuNasrFarabi.AlfazMustacmalaFiMantiq.JK010713-ara1.completed",
+   "subject": "الإصلاح اللغوي كتب الأدب",
+   "book_tokens": 14902,
+   "start_token": 6629,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00011.txt",
+   "genre": "adab",
+   "book": "0339AbuNasrFarabi.FiCibara",
+   "version": "0339AbuNasrFarabi.FiCibara.JK010717-ara1.completed",
+   "subject": "الإصلاح اللغوي كتب الأدب",
+   "book_tokens": 7771,
+   "start_token": 4351,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00012.txt",
+   "genre": "adab",
+   "book": "0356AbuCaliQali.Nawadir",
+   "version": "0356AbuCaliQali.Nawadir.JK000919BK3-ara1",
+   "subject": "البلاغة والفصاحة كتب الأدب",
+   "book_tokens": 17592,
+   "start_token": 7103,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "adab/00013.txt",
+   "genre": "adab",
+   "book": "0360KushajimShacir.Diwan",
+   "version": "0360KushajimShacir.Diwan.JK007626-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 26258,
+   "start_token": 22794,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "adab/00014.txt",
+   "genre": "adab",
+   "book": "0362IbnHaniAndalusi.Diwan",
+   "version": "0362IbnHaniAndalusi.Diwan.JK007572-ara1.completed",
+   "subject": "أندلسي دواوين الشعر العربي",
+   "book_tokens": 34483,
+   "start_token": 25586,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "adab/00015.txt",
+   "genre": "adab",
+   "book": "0362SariRaffa.Diwan",
+   "version": "0362SariRaffa.Diwan.JK007606-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 65910,
+   "start_token": 40091,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "adab/00016.txt",
+   "genre": "adab",
+   "book": "0392IbnJinniMawsili.Carud",
+   "version": "0392IbnJinniMawsili.Carud.JK000956-ara1",
+   "subject": "العروض وصناعة الكتابة كتب الأدب",
+   "book_tokens": 5464,
+   "start_token": 2352,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "adab/00017.txt",
+   "genre": "adab",
+   "book": "0398BadicZamanHamadhani.Diwan",
+   "version": "0398BadicZamanHamadhani.Diwan.JK007612-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 13287,
+   "start_token": 7783,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00018.txt",
+   "genre": "adab",
+   "book": "0406SharifRadi.Diwan",
+   "version": "0406SharifRadi.Diwan.JK007608-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 147545,
+   "start_token": 96193,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00019.txt",
+   "genre": "adab",
+   "book": "0416CaliIbnMuhammadTihami.Diwan",
+   "version": "0416CaliIbnMuhammadTihami.Diwan.JK007623-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 25495,
+   "start_token": 17613,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "adab/00020.txt",
+   "genre": "adab",
+   "book": "0421IbnDarrajQastali.Diwan",
+   "version": "0421IbnDarrajQastali.Diwan.JK007566-ara1",
+   "subject": "أندلسي دواوين الشعر العربي",
+   "book_tokens": 58792,
+   "start_token": 36344,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00021.txt",
+   "genre": "adab",
+   "book": "0421IbnMuhammadMarzuqi.SharhDiwanHamasa",
+   "version": "0421IbnMuhammadMarzuqi.SharhDiwanHamasa.JK010521-ara1",
+   "subject": "كتب الأدب من عيون الشعر العربي وكتبه",
+   "book_tokens": 320162,
+   "start_token": 223650,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "adab/00022.txt",
+   "genre": "adab",
+   "book": "0426IbnShuhaydAshjaci.Diwan",
+   "version": "0426IbnShuhaydAshjaci.Diwan.JK007570-ara1",
+   "subject": "أندلسي دواوين الشعر العربي",
+   "book_tokens": 8024,
+   "start_token": 1511,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "adab/00023.txt",
+   "genre": "adab",
+   "book": "0428IbnSina.ShifaMantiq",
+   "version": "0428IbnSina.ShifaMantiq.JK010704-ara1.completed",
+   "subject": "الإصلاح اللغوي كتب الأدب",
+   "book_tokens": 442858,
+   "start_token": 220653,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00024.txt",
+   "genre": "adab",
+   "book": "0428MihyarDaylami.Diwan",
+   "version": "0428MihyarDaylami.Diwan.JK007630-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 208271,
+   "start_token": 28350,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00025.txt",
+   "genre": "adab",
+   "book": "0436AbuFadlMikali.Diwan",
+   "version": "0436AbuFadlMikali.Diwan.JK007581-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 5730,
+   "start_token": 4922,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "adab/00026.txt",
+   "genre": "adab",
+   "book": "0449AbuCalaMacarri.Diwan",
+   "version": "0449AbuCalaMacarri.Diwan.JK007580-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 107449,
+   "start_token": 12351,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "adab/00027.txt",
+   "genre": "adab",
+   "book": "0458IbnSidaMursi.SharhMushkil",
+   "version": "0458IbnSidaMursi.SharhMushkil.JK010775-ara1",
+   "subject": "كتب الأدب من عيون الشعر العربي وكتبه",
+   "book_tokens": 62016,
+   "start_token": 21371,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "adab/00028.txt",
+   "genre": "adab",
+   "book": "0460AbuIshaqIlbiri.Diwan",
+   "version": "0460AbuIshaqIlbiri.Diwan.JK007563-ara1",
+   "subject": "أندلسي دواوين الشعر العربي",
+   "book_tokens": 7050,
+   "start_token": 3021,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "adab/00029.txt",
+   "genre": "adab",
+   "book": "0463IbnZaydun.Diwan",
+   "version": "0463IbnZaydun.Diwan.JK007568-ara1",
+   "subject": "أندلسي دواوين الشعر العربي",
+   "book_tokens": 22256,
+   "start_token": 6299,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "adab/00030.txt",
+   "genre": "adab",
+   "book": "0466IbnSinanKhafaji.Diwan",
+   "version": "0466IbnSinanKhafaji.Diwan.JK007620-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 23456,
+   "start_token": 11176,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00031.txt",
+   "genre": "adab",
+   "book": "0467IbnHasanBakharzi.Diwan",
+   "version": "0467IbnHasanBakharzi.Diwan.JK007600-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 11187,
+   "start_token": 1777,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00032.txt",
+   "genre": "adab",
+   "book": "0471CabdQahirJurjani.AsrarBalagha",
+   "version": "0471CabdQahirJurjani.AsrarBalagha.JK006906-ara1",
+   "subject": "البلاغة والفصاحة كتب الأدب",
+   "book_tokens": 72185,
+   "start_token": 45578,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "adab/00033.txt",
+   "genre": "adab",
+   "book": "0473IbnHayyus.Diwan",
+   "version": "0473IbnHayyus.Diwan.JK007594-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 68789,
+   "start_token": 60240,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "adab/00034.txt",
+   "genre": "adab",
+   "book": "0507AbiwardiShacir.Diwan",
+   "version": "0507AbiwardiShacir.Diwan.JK007598-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 59927,
+   "start_token": 35927,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00035.txt",
+   "genre": "adab",
+   "book": "0527IbnHamdis.Diwan",
+   "version": "0527IbnHamdis.Diwan.JK007576-ara1",
+   "subject": "أندلسي دواوين الشعر العربي",
+   "book_tokens": 58380,
+   "start_token": 35679,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00036.txt",
+   "genre": "adab",
+   "book": "0528IbnZaqqaqBalansi.Diwan",
+   "version": "0528IbnZaqqaqBalansi.Diwan.JK007564-ara1",
+   "subject": "أندلسي دواوين الشعر العربي",
+   "book_tokens": 8906,
+   "start_token": 2435,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00037.txt",
+   "genre": "adab",
+   "book": "0533IbnKhafajaShacir.Diwan",
+   "version": "0533IbnKhafajaShacir.Diwan.JK007565-ara1",
+   "subject": "أندلسي دواوين الشعر العربي",
+   "book_tokens": 7382,
+   "start_token": 5422,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "adab/00038.txt",
+   "genre": "adab",
+   "book": "0567CarqalaKalbi.Diwan",
+   "version": "0567CarqalaKalbi.Diwan.JK007621-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 8913,
+   "start_token": 2083,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "adab/00039.txt",
+   "genre": "adab",
+   "book": "0572RusafiBalansi.Diwan",
+   "version": "0572RusafiBalansi.Diwan.JK007575-ara1",
+   "subject": "أندلسي دواوين الشعر العربي",
+   "book_tokens": 5351,
+   "start_token": 3147,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "adab/00040.txt",
+   "genre": "adab",
+   "book": "0583SibtIbnTacawidhiShacir.Diwan",
+   "version": "0583SibtIbnTacawidhiShacir.Diwan.JK007618-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 35043,
+   "start_token": 13178,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00041.txt",
+   "genre": "adab",
+   "book": "0584IbnMunqidhShayzari.Diwan",
+   "version": "0584IbnMunqidhShayzari.Diwan.JK007587-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 36691,
+   "start_token": 30867,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "adab/00042.txt",
+   "genre": "adab",
+   "book": "0597IbnJawzi.BustanWacizin",
+   "version": "0597IbnJawzi.BustanWacizin.JK000999-ara1",
+   "subject": "الطرائف والقصص كتب الأدب متفرقات",
+   "book_tokens": 83841,
+   "start_token": 48876,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "adab/00043.txt",
+   "genre": "adab",
+   "book": "0597IbnJawzi.Manthur",
+   "version": "0597IbnJawzi.Manthur.JK010180-ara1",
+   "subject": "الطرائف والقصص كتب الأدب",
+   "book_tokens": 6052,
+   "start_token": 3022,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "adab/00044.txt",
+   "genre": "adab",
+   "book": "0597IbnJawzi.SaydKhatir",
+   "version": "0597IbnJawzi.SaydKhatir.JK010547-ara1",
+   "subject": "الطرائف والقصص كتب الأدب",
+   "book_tokens": 101562,
+   "start_token": 79735,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "adab/00045.txt",
+   "genre": "adab",
+   "book": "0608IbnSanaMulk.DarTiraz",
+   "version": "0608IbnSanaMulk.DarTiraz.JK010570-ara1",
+   "subject": "أخرى كتب الأدب",
+   "book_tokens": 10610,
+   "start_token": 6012,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00046.txt",
+   "genre": "adab",
+   "book": "0630IbnCunayn.Diwan",
+   "version": "0630IbnCunayn.Diwan.JK007597-ara1.mARkdown",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 18018,
+   "start_token": 4910,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00047.txt",
+   "genre": "adab",
+   "book": "0638IbnCarabi.Diwan",
+   "version": "0638IbnCarabi.Diwan.JK007629-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 91548,
+   "start_token": 52218,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00048.txt",
+   "genre": "adab",
+   "book": "0672NasirDinTusi.TajridMantiq",
+   "version": "0672NasirDinTusi.TajridMantiq.JK010709-ara1",
+   "subject": "الإصلاح اللغوي كتب الأدب",
+   "book_tokens": 12503,
+   "start_token": 10365,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00049.txt",
+   "genre": "adab",
+   "book": "0688ShabZarif.Diwan",
+   "version": "0688ShabZarif.Diwan.JK007607-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 24596,
+   "start_token": 15591,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "adab/00050.txt",
+   "genre": "adab",
+   "book": "0696SharafDinBusiri.Diwan",
+   "version": "0696SharafDinBusiri.Diwan.JK007603-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 26651,
+   "start_token": 13294,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00051.txt",
+   "genre": "adab",
+   "book": "0750SafiDinHilli.Diwan",
+   "version": "0750SafiDinHilli.Diwan.JK007639-ara1",
+   "subject": "دواوين الشعر العربي عثماني",
+   "book_tokens": 83316,
+   "start_token": 21897,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00052.txt",
+   "genre": "adab",
+   "book": "0768IbnNubataShacir.Diwan",
+   "version": "0768IbnNubataShacir.Diwan.JK007636-ara1",
+   "subject": "دواوين الشعر العربي عثماني",
+   "book_tokens": 138055,
+   "start_token": 69301,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00053.txt",
+   "genre": "adab",
+   "book": "0830BuraciYamaniShacir.Diwan",
+   "version": "0830BuraciYamaniShacir.Diwan.JK007602-ara1",
+   "subject": "دواوين الشعر العربي عباسي",
+   "book_tokens": 36812,
+   "start_token": 11563,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00054.txt",
+   "genre": "adab",
+   "book": "0854IbnCarabshah.FakihatKhulafa",
+   "version": "0854IbnCarabshah.FakihatKhulafa.JK010770-ara1",
+   "subject": "الطرائف والقصص كتب الأدب",
+   "book_tokens": 112523,
+   "start_token": 59400,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00055.txt",
+   "genre": "adab",
+   "book": "0894CabdRahmanSaffuri.NuzhatMajalis",
+   "version": "0894CabdRahmanSaffuri.NuzhatMajalis.JK009236-ara1",
+   "subject": "الطرائف والقصص كتب الأدب",
+   "book_tokens": 220088,
+   "start_token": 170707,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "adab/00056.txt",
+   "genre": "adab",
+   "book": "1079HabalShacir.Diwan",
+   "version": "1079HabalShacir.Diwan.JK007637-ara1",
+   "subject": "دواوين الشعر العربي عثماني",
+   "book_tokens": 34917,
+   "start_token": 20173,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00057.txt",
+   "genre": "adab",
+   "book": "1087IbnMactuqShacir.Diwan",
+   "version": "1087IbnMactuqShacir.Diwan.JK007634-ara1",
+   "subject": "دواوين الشعر العربي عثماني",
+   "book_tokens": 34164,
+   "start_token": 4691,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00058.txt",
+   "genre": "adab",
+   "book": "1111MuhammadAminMuhibbi.DhaylNafahatRayhana",
+   "version": "1111MuhammadAminMuhibbi.DhaylNafahatRayhana.JK009360-ara1",
+   "subject": "أخرى كتب الأدب",
+   "book_tokens": 58149,
+   "start_token": 50905,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00059.txt",
+   "genre": "adab",
+   "book": "1111MuhammadAminMuhibbi.NafahatRayhana",
+   "version": "1111MuhammadAminMuhibbi.NafahatRayhana.JK009296-ara1",
+   "subject": "أخرى كتب الأدب",
+   "book_tokens": 379221,
+   "start_token": 51892,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00060.txt",
+   "genre": "adab",
+   "book": "1119IbnMacsum.Diwan",
+   "version": "1119IbnMacsum.Diwan.JK007635-ara1",
+   "subject": "دواوين الشعر العربي عثماني",
+   "book_tokens": 39194,
+   "start_token": 9506,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00061.txt",
+   "genre": "adab",
+   "book": "1137FadilHindi.SharhCayniyya",
+   "version": "1137FadilHindi.SharhCayniyya.Shia004664-ara1",
+   "subject": "دواوين",
+   "book_tokens": 97646,
+   "start_token": 63552,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00062.txt",
+   "genre": "adab",
+   "book": "1143CabdGhaniNabulusi.Diwan",
+   "version": "1143CabdGhaniNabulusi.Diwan.JK007641-ara1",
+   "subject": "دواوين الشعر العربي عثماني",
+   "book_tokens": 118503,
+   "start_token": 104357,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00063.txt",
+   "genre": "adab",
+   "book": "1285IbnMushrifShacir.Diwan",
+   "version": "1285IbnMushrifShacir.Diwan.JK007633-ara1",
+   "subject": "دواوين الشعر العربي عثماني",
+   "book_tokens": 33886,
+   "start_token": 24807,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00064.txt",
+   "genre": "adab",
+   "book": "1290CabdGhaffarAkhras.Diwan",
+   "version": "1290CabdGhaffarAkhras.Diwan.JK007640-ara1",
+   "subject": "دواوين الشعر العربي عثماني",
+   "book_tokens": 108467,
+   "start_token": 41818,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "adab/00065.txt",
+   "genre": "adab",
+   "book": "1292MuhammadNassarCiraqi.DiwanNassariyyat",
+   "version": "1292MuhammadNassarCiraqi.DiwanNassariyyat.Shia004661-ara1",
+   "subject": "دواوين",
+   "book_tokens": 8894,
+   "start_token": 1857,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00066.txt",
+   "genre": "adab",
+   "book": "1328AbuHudaSayyadi.Diwan",
+   "version": "1328AbuHudaSayyadi.Diwan.JK007631-ara1",
+   "subject": "دواوين الشعر العربي عثماني",
+   "book_tokens": 30739,
+   "start_token": 25118,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "adab/00067.txt",
+   "genre": "adab",
+   "book": "1364MacrufRusafi.Diwan",
+   "version": "1364MacrufRusafi.Diwan.JK007642-ara1",
+   "subject": "دواوين الشعر العربي عثماني",
+   "book_tokens": 24052,
+   "start_token": 17033,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00000.txt",
+   "genre": "creed",
+   "book": "0240IbnYahyaKinani.Hida",
+   "version": "0240IbnYahyaKinani.Hida.JK012049-ara1",
+   "subject": "كتب العقائد والملل مواضيع عقدية",
+   "book_tokens": 7718,
+   "start_token": 5893,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "creed/00001.txt",
+   "genre": "creed",
+   "book": "0243IbnYahyaCadani.Iman",
+   "version": "0243IbnYahyaCadani.Iman.JK000321-ara1",
+   "subject": "الأجزاء الموضوعية كتب العقائد المسندة كتب العقائد والملل",
+   "book_tokens": 6988,
+   "start_token": 702,
+   "overlap_8gram_share": 0.0317
+  },
+  {
+   "file": "creed/00002.txt",
+   "genre": "creed",
+   "book": "0301AbuBakrFaryabi.Qadar",
+   "version": "0301AbuBakrFaryabi.Qadar.JK001214-ara1",
+   "subject": "الأجزاء الموضوعية كتب العقائد المسندة كتب العقائد والملل",
+   "book_tokens": 30919,
+   "start_token": 18073,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "creed/00003.txt",
+   "genre": "creed",
+   "book": "0324Ashcari.Ibana",
+   "version": "0324Ashcari.Ibana.JK000342-ara1",
+   "subject": "الكتب الجامعة في العقائد الكتب الجامعة لمسائل العقيدة كتب العقائد والملل",
+   "book_tokens": 24545,
+   "start_token": 9337,
+   "overlap_8gram_share": 0.0312
+  },
+  {
+   "file": "creed/00004.txt",
+   "genre": "creed",
+   "book": "0324Ashcari.MaqalatIslamiyyin",
+   "version": "0324Ashcari.MaqalatIslamiyyin.JK000336-ara1",
+   "subject": "الفرق والملل كتب العقائد والملل",
+   "book_tokens": 93301,
+   "start_token": 42036,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00005.txt",
+   "genre": "creed",
+   "book": "0324Ashcari.RisalaIlaAhlThughr",
+   "version": "0324Ashcari.RisalaIlaAhlThughr.JK001256-ara1",
+   "subject": "الكتب الجامعة في العقائد الكتب الجامعة لمسائل العقيدة كتب العقائد والملل",
+   "book_tokens": 9445,
+   "start_token": 6407,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00006.txt",
+   "genre": "creed",
+   "book": "0329Barbahari.SharhSunna",
+   "version": "0329Barbahari.SharhSunna.JK000752-ara1",
+   "subject": "كتب العقائد المسندة كتب العقائد والملل مواضيع عقدية",
+   "book_tokens": 6917,
+   "start_token": 1576,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "creed/00007.txt",
+   "genre": "creed",
+   "book": "0333AbuMansurMaturidi.Tawhid",
+   "version": "0333AbuMansurMaturidi.Tawhid.JK000339-ara1",
+   "subject": "الكتب الجامعة في العقائد الكتب الجامعة لمسائل العقيدة كتب العقائد والملل",
+   "book_tokens": 101717,
+   "start_token": 62398,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00008.txt",
+   "genre": "creed",
+   "book": "0378IbnSalihQahtani.QasidaNuniyya",
+   "version": "0378IbnSalihQahtani.QasidaNuniyya.JK001201-ara1",
+   "subject": "الكتب الجامعة في العقائد الكتب الجامعة لمسائل العقيدة كتب العقائد والملل",
+   "book_tokens": 6123,
+   "start_token": 2404,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00009.txt",
+   "genre": "creed",
+   "book": "0384IbnCimranMarzubani.AkhbarSayyidHimyari",
+   "version": "0384IbnCimranMarzubani.AkhbarSayyidHimyari.Shia003993-ara1.completed",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 5670,
+   "start_token": 4219,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00010.txt",
+   "genre": "creed",
+   "book": "0403AbuBakrBaqillani.Insaf",
+   "version": "0403AbuBakrBaqillani.Insaf.JK009220-ara1",
+   "subject": "كتب العقائد والملل مواضيع عقدية",
+   "book_tokens": 44051,
+   "start_token": 32032,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "creed/00011.txt",
+   "genre": "creed",
+   "book": "0413ShaykhMufid.MasailCasharFiGhayba",
+   "version": "0413ShaykhMufid.MasailCasharFiGhayba.Shia003995-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 7867,
+   "start_token": 1620,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "creed/00012.txt",
+   "genre": "creed",
+   "book": "0429IbnTahirBaghdadi.FarqBaynaFiraq",
+   "version": "0429IbnTahirBaghdadi.FarqBaynaFiraq.JK000334-ara1",
+   "subject": "الفرق والملل كتب العقائد والملل",
+   "book_tokens": 63709,
+   "start_token": 11980,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "creed/00013.txt",
+   "genre": "creed",
+   "book": "0440AbuRayhanBiruni.TahqiqMaLilHind",
+   "version": "0440AbuRayhanBiruni.TahqiqMaLilHind.JK010648-ara1",
+   "subject": "الفرق والملل كتب العقائد والملل",
+   "book_tokens": 109862,
+   "start_token": 81222,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00014.txt",
+   "genre": "creed",
+   "book": "0444IbnSacidSijzi.RisalaFiRadd",
+   "version": "0444IbnSacidSijzi.RisalaFiRadd.Shamela0011213-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 13611,
+   "start_token": 3434,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00015.txt",
+   "genre": "creed",
+   "book": "0449AbuFathKarajiki.DalilNass",
+   "version": "0449AbuFathKarajiki.DalilNass.Shia004002-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 11147,
+   "start_token": 6696,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00016.txt",
+   "genre": "creed",
+   "book": "0456IbnHazm.RaddCalaKindi",
+   "version": "0456IbnHazm.RaddCalaKindi.JK009346-ara1.mARkdown",
+   "subject": "كتب الردود كتب العقائد والملل",
+   "book_tokens": 10970,
+   "start_token": 5968,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "creed/00017.txt",
+   "genre": "creed",
+   "book": "0456IbnHazm.RisalaFiRaddCalaIbnNaghrila",
+   "version": "0456IbnHazm.RisalaFiRaddCalaIbnNaghrila.JK009353-ara1.mARkdown",
+   "subject": "كتب الردود كتب العقائد والملل",
+   "book_tokens": 8178,
+   "start_token": 5638,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "creed/00018.txt",
+   "genre": "creed",
+   "book": "0471IbnMuhammadIsfaraini.TabsirFiDin",
+   "version": "0471IbnMuhammadIsfaraini.TabsirFiDin.JK001248-ara1",
+   "subject": "الكتب الجامعة في العقائد الكتب الجامعة لمسائل العقيدة كتب العقائد والملل",
+   "book_tokens": 40717,
+   "start_token": 24871,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "creed/00019.txt",
+   "genre": "creed",
+   "book": "0505Ghazali.Iqtisad",
+   "version": "0505Ghazali.Iqtisad.JK009219-ara1",
+   "subject": "كتب العقائد والملل مواضيع عقدية",
+   "book_tokens": 43135,
+   "start_token": 36974,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00020.txt",
+   "genre": "creed",
+   "book": "0548Shahrastani.NihayatAqdam",
+   "version": "0548Shahrastani.NihayatAqdam.JK009331-ara1",
+   "subject": "كتب العقائد والملل مواضيع عقدية",
+   "book_tokens": 98092,
+   "start_token": 59617,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00021.txt",
+   "genre": "creed",
+   "book": "0606FakhrDinRazi.AsasTaqdis",
+   "version": "0606FakhrDinRazi.AsasTaqdis.JK001259-ara1",
+   "subject": "الكتب الجامعة في العقائد الكتب الجامعة لمسائل العقيدة كتب العقائد والملل",
+   "book_tokens": 37664,
+   "start_token": 24067,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "creed/00022.txt",
+   "genre": "creed",
+   "book": "0614IbnAhmadIbnKhumayrSabti.TanzihAnbiya",
+   "version": "0614IbnAhmadIbnKhumayrSabti.TanzihAnbiya.JK001264-ara1",
+   "subject": "كتب العقائد والملل مواضيع عقدية مواضيع عقدية محددة",
+   "book_tokens": 25022,
+   "start_token": 18644,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00023.txt",
+   "genre": "creed",
+   "book": "0631SayfDinAmidi.GhayatMaram",
+   "version": "0631SayfDinAmidi.GhayatMaram.JK000324-ara1",
+   "subject": "الكتب الجامعة في العقائد الكتب الجامعة لمسائل العقيدة كتب العقائد والملل",
+   "book_tokens": 79082,
+   "start_token": 13915,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00024.txt",
+   "genre": "creed",
+   "book": "0664IbnTawus.BinaMaqalaFatimiyya",
+   "version": "0664IbnTawus.BinaMaqalaFatimiyya.Shia004007-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 48612,
+   "start_token": 40993,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00025.txt",
+   "genre": "creed",
+   "book": "0668IbnHusaynJacfariHashimi.Takhjil",
+   "version": "0668IbnHusaynJacfariHashimi.Takhjil.Shamela0012002-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 108944,
+   "start_token": 22082,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00026.txt",
+   "genre": "creed",
+   "book": "0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin",
+   "version": "0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin.Shia004008-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 34723,
+   "start_token": 21874,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00027.txt",
+   "genre": "creed",
+   "book": "0683IbnMansurIbnKammuna.JadidFiHikma",
+   "version": "0683IbnMansurIbnKammuna.JadidFiHikma.JK007008-ara1",
+   "subject": "كتب العقائد والملل مواضيع عقدية",
+   "book_tokens": 86585,
+   "start_token": 64902,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00028.txt",
+   "genre": "creed",
+   "book": "0699IbnMaythamBahrani.NajatFiQiyama",
+   "version": "0699IbnMaythamBahrani.NajatFiQiyama.Shia004009-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 29659,
+   "start_token": 4688,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00029.txt",
+   "genre": "creed",
+   "book": "0716NajmDinTufi.Intisarat",
+   "version": "0716NajmDinTufi.Intisarat.Shamela0037713-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 55289,
+   "start_token": 25740,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "creed/00030.txt",
+   "genre": "creed",
+   "book": "0726CallamaHilli.KashfMurad",
+   "version": "0726CallamaHilli.KashfMurad.Shia004016-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 105697,
+   "start_token": 28556,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00031.txt",
+   "genre": "creed",
+   "book": "0726CallamaHilli.NahjHaqq",
+   "version": "0726CallamaHilli.NahjHaqq.Shia004020-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 82181,
+   "start_token": 58052,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00032.txt",
+   "genre": "creed",
+   "book": "0733IbnJamacaBadrDinHamawi.IdahDalil",
+   "version": "0733IbnJamacaBadrDinHamawi.IdahDalil.JK001419-ara1",
+   "subject": "كتب الردود كتب العقائد والملل",
+   "book_tokens": 17612,
+   "start_token": 3629,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "creed/00033.txt",
+   "genre": "creed",
+   "book": "0751IbnQayyimJawziyya.RuhFiKalam",
+   "version": "0751IbnQayyimJawziyya.RuhFiKalam.JK000056-ara1",
+   "subject": "كتب العقائد والملل مجموعة ابن القيم مواضيع عقدية مواضيع عقدية محددة",
+   "book_tokens": 93595,
+   "start_token": 66736,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "creed/00034.txt",
+   "genre": "creed",
+   "book": "0800CabdHaqqMaghribiSabti.HusamMamdud",
+   "version": "0800CabdHaqqMaghribiSabti.HusamMamdud.Shamela0037541-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 6990,
+   "start_token": 1135,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "creed/00035.txt",
+   "genre": "creed",
+   "book": "0800IbnAbiHasanDaylami.AclamDin",
+   "version": "0800IbnAbiHasanDaylami.AclamDin.Shia004021-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 96452,
+   "start_token": 61609,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "creed/00036.txt",
+   "genre": "creed",
+   "book": "0813RajabIbnMuhammadBursi.MashariqAnwar",
+   "version": "0813RajabIbnMuhammadBursi.MashariqAnwar.Shia004023-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 93493,
+   "start_token": 48821,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "creed/00037.txt",
+   "genre": "creed",
+   "book": "0840IbnWazirYamani.CawasimWaQawasim",
+   "version": "0840IbnWazirYamani.CawasimWaQawasim.Shamela0029677-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 619825,
+   "start_token": 453791,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "creed/00038.txt",
+   "genre": "creed",
+   "book": "0900MuflihIbnRashid.IlzamNawasib",
+   "version": "0900MuflihIbnRashid.IlzamNawasib.Shia004024-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 13762,
+   "start_token": 3889,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "creed/00039.txt",
+   "genre": "creed",
+   "book": "0956IbnMuhammadHalabiHanafi.NicmatDharica",
+   "version": "0956IbnMuhammadHalabiHanafi.NicmatDharica.JK001017-ara1",
+   "subject": "كتب الردود كتب العقائد والملل",
+   "book_tokens": 32763,
+   "start_token": 6337,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00040.txt",
+   "genre": "creed",
+   "book": "0965ShahidThani.HaqaiqIman",
+   "version": "0965ShahidThani.HaqaiqIman.Shia004025-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 42911,
+   "start_token": 14396,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00041.txt",
+   "genre": "creed",
+   "book": "1014MullaCaliQari.ShammCawarid",
+   "version": "1014MullaCaliQari.ShammCawarid.Shamela0037559-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 13477,
+   "start_token": 4457,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "creed/00042.txt",
+   "genre": "creed",
+   "book": "1019NurAllahTustari.IhqaqHaqq",
+   "version": "1019NurAllahTustari.IhqaqHaqq.Shia004026-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 302834,
+   "start_token": 160665,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00043.txt",
+   "genre": "creed",
+   "book": "1071IbnFaqihFussaBacliDimashqi.CaynWaAthar",
+   "version": "1071IbnFaqihFussaBacliDimashqi.CaynWaAthar.JK000923-ara1",
+   "subject": "الكتب الجامعة في العقائد الكتب الجامعة لمسائل العقيدة كتب العقائد والملل",
+   "book_tokens": 8511,
+   "start_token": 7035,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "creed/00044.txt",
+   "genre": "creed",
+   "book": "1096YahyaShawi.TuhafRabbaniyya",
+   "version": "1096YahyaShawi.TuhafRabbaniyya.Shamela0036572-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 16128,
+   "start_token": 11656,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "creed/00045.txt",
+   "genre": "creed",
+   "book": "1100ZiyadahIbnYahyaRasi.BahthSarih",
+   "version": "1100ZiyadahIbnYahyaRasi.BahthSarih.Shamela0007565-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 23521,
+   "start_token": 13374,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00046.txt",
+   "genre": "creed",
+   "book": "1104IbnHasanHurrCamili.Ithnacashariyya",
+   "version": "1104IbnHasanHurrCamili.Ithnacashariyya.Shia004028-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 45759,
+   "start_token": 24222,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "creed/00047.txt",
+   "genre": "creed",
+   "book": "1107QadiSacidQummi.FawaidRadawiyya",
+   "version": "1107QadiSacidQummi.FawaidRadawiyya.Shia004006BK1-ara1.completed",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 11254,
+   "start_token": 7949,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00048.txt",
+   "genre": "creed",
+   "book": "1124IbnCabdFattahTunukabuni.SafinatNajat",
+   "version": "1124IbnCabdFattahTunukabuni.SafinatNajat.Shia004038-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 96135,
+   "start_token": 34619,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "creed/00049.txt",
+   "genre": "creed",
+   "book": "1173IbnHusaynKhwajuiMazandarani.JamicShatat",
+   "version": "1173IbnHusaynKhwajuiMazandarani.JamicShatat.Shia004039-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 61174,
+   "start_token": 30812,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00050.txt",
+   "genre": "creed",
+   "book": "1182IbnIsmacilSancani.TathirIctiqad",
+   "version": "1182IbnIsmacilSancani.TathirIctiqad.JK011796-ara1",
+   "subject": "كتب العقائد والملل مواضيع عقدية",
+   "book_tokens": 6865,
+   "start_token": 3131,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "creed/00051.txt",
+   "genre": "creed",
+   "book": "1209MuhammadMahdiNaraqi.JamicSacadat",
+   "version": "1209MuhammadMahdiNaraqi.JamicSacadat.Shia004042Vols-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 255500,
+   "start_token": 38857,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "creed/00052.txt",
+   "genre": "creed",
+   "book": "1211KazimUzri.DiwanUzri",
+   "version": "1211KazimUzri.DiwanUzri.Shia004045-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 48795,
+   "start_token": 39681,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "creed/00053.txt",
+   "genre": "creed",
+   "book": "1228IbnSulaymanHalabiRihawi.NukhbatLaali",
+   "version": "1228IbnSulaymanHalabiRihawi.NukhbatLaali.Shia004047-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 52786,
+   "start_token": 24102,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00054.txt",
+   "genre": "creed",
+   "book": "1255Shawkani.SawarimHidad",
+   "version": "1255Shawkani.SawarimHidad.JK001245-ara1",
+   "subject": "الفرق والملل كتب العقائد والملل",
+   "book_tokens": 8499,
+   "start_token": 3557,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00055.txt",
+   "genre": "creed",
+   "book": "1261IbrahimKilbasiIsbahani.MinhajHidaya",
+   "version": "1261IbrahimKilbasiIsbahani.MinhajHidaya.Shia004049-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 316172,
+   "start_token": 99057,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "creed/00056.txt",
+   "genre": "creed",
+   "book": "1299IbnSibghatAllahFasihDinHaydari.NukatShanica",
+   "version": "1299IbnSibghatAllahFasihDinHaydari.NukatShanica.Shamela0036081-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 6710,
+   "start_token": 2466,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "creed/00057.txt",
+   "genre": "creed",
+   "book": "1308IbnKhalilHindiCuthmani.IzharHaqq",
+   "version": "1308IbnKhalilHindiCuthmani.IzharHaqq.Shamela0022721-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 195854,
+   "start_token": 40059,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "creed/00058.txt",
+   "genre": "creed",
+   "book": "1320NuriTabarsi.NafsRahman",
+   "version": "1320NuriTabarsi.NafsRahman.Shia004050-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 137057,
+   "start_token": 80600,
+   "overlap_8gram_share": 0.0212
+  },
+  {
+   "file": "creed/00059.txt",
+   "genre": "creed",
+   "book": "1323CabbasNajlJacfarKashifGhita.RisalaFiImama",
+   "version": "1323CabbasNajlJacfarKashifGhita.RisalaFiImama.Shia004052-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 31487,
+   "start_token": 4971,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00060.txt",
+   "genre": "creed",
+   "book": "1333CaliHairiYazdi.IlzamNasib",
+   "version": "1333CaliHairiYazdi.IlzamNasib.Shia004053Vols-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 236709,
+   "start_token": 165532,
+   "overlap_8gram_share": 0.0181
+  },
+  {
+   "file": "creed/00061.txt",
+   "genre": "creed",
+   "book": "1334NajmDinTabasi.Rajca",
+   "version": "1334NajmDinTabasi.Rajca.Shia004055-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 5606,
+   "start_token": 4427,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00062.txt",
+   "genre": "creed",
+   "book": "1342MahmudShukriAlusi.MukhtasarTuhfaIthnaCashariyya",
+   "version": "1342MahmudShukriAlusi.MukhtasarTuhfaIthnaCashariyya.Shamela0036091-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 89658,
+   "start_token": 79384,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "creed/00063.txt",
+   "genre": "creed",
+   "book": "1356MustafaSadiqRafici.TahtaRayatQuran",
+   "version": "1356MustafaSadiqRafici.TahtaRayatQuran.Shamela0021784-ara1",
+   "subject": "العقيدة",
+   "book_tokens": 91176,
+   "start_token": 40661,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00064.txt",
+   "genre": "creed",
+   "book": "1371MuhsinAminCamili.TalkhisAkhbarShucaraShica",
+   "version": "1371MuhsinAminCamili.TalkhisAkhbarShucaraShica.Shia003994-ara1.completed",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 14019,
+   "start_token": 8592,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "creed/00065.txt",
+   "genre": "creed",
+   "book": "1409RuhAllahKhumayni.TacliqaCalaFawaidRadawiyya",
+   "version": "1409RuhAllahKhumayni.TacliqaCalaFawaidRadawiyya.Shia004006BK2-ara1.completed",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 9476,
+   "start_token": 5793,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "creed/00066.txt",
+   "genre": "creed",
+   "book": "1411HasanCaliQabanji.SharhRisalatHuquq",
+   "version": "1411HasanCaliQabanji.SharhRisalatHuquq.Shia003986-ara1",
+   "subject": "من مصادر العقائد عند الشيعة الإمامية",
+   "book_tokens": 121058,
+   "start_token": 108470,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "creed/00067.txt",
+   "genre": "creed",
+   "book": "1450CabdKarimKhudayr.SharhKitabTawhid",
+   "version": "1450CabdKarimKhudayr.SharhKitabTawhid.Shamela0021709-ara1",
+   "subject": "العقيدة مرقم آليا",
+   "book_tokens": 100379,
+   "start_token": 59473,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00000.txt",
+   "genre": "fiqh",
+   "book": "0122ZaydIbnCali.Musnad",
+   "version": "0122ZaydIbnCali.Musnad.Shia000811-ara1",
+   "subject": "فقه المذهب الزيدي",
+   "book_tokens": 101080,
+   "start_token": 87344,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "fiqh/00001.txt",
+   "genre": "fiqh",
+   "book": "0189MuhammadShaybani.Athar",
+   "version": "0189MuhammadShaybani.Athar.JK011277-ara1",
+   "subject": "الفقه الحنفي كتب الفقه الإسلامي",
+   "book_tokens": 14350,
+   "start_token": 12269,
+   "overlap_8gram_share": 0.0106
+  },
+  {
+   "file": "fiqh/00002.txt",
+   "genre": "fiqh",
+   "book": "0241IbnHanbal.MasailRiwayatCabdAllah",
+   "version": "0241IbnHanbal.MasailRiwayatCabdAllah.JK001182-ara1",
+   "subject": "الفقه الحنبلي كتب الفقه الإسلامي",
+   "book_tokens": 70657,
+   "start_token": 20100,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "fiqh/00003.txt",
+   "genre": "fiqh",
+   "book": "0256Bukhari.QuratCaynanyn",
+   "version": "0256Bukhari.QuratCaynanyn.JK000472-ara1",
+   "subject": "الأجزاء الموضوعية كتب الفقه الإسلامي مسائل فقهية مسائل فقهية وأصولية",
+   "book_tokens": 6812,
+   "start_token": 1205,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "fiqh/00004.txt",
+   "genre": "fiqh",
+   "book": "0310Tabari.IkhtilafFuqaha",
+   "version": "0310Tabari.IkhtilafFuqaha.Shamela0007492-ara1",
+   "subject": "فقه عام",
+   "book_tokens": 59947,
+   "start_token": 23326,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00005.txt",
+   "genre": "fiqh",
+   "book": "0319IbnMundhirNaysaburi.IshrafCalaMadhahib",
+   "version": "0319IbnMundhirNaysaburi.IshrafCalaMadhahib.Shamela0119492-ara1",
+   "subject": "فقه عام",
+   "book_tokens": 386897,
+   "start_token": 43758,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00006.txt",
+   "genre": "fiqh",
+   "book": "0386IbnAbiZaydQayrawani.NawadirWaZiyadat",
+   "version": "0386IbnAbiZaydQayrawani.NawadirWaZiyadat.Shamela0096257-ara1",
+   "subject": "فقه مالكي",
+   "book_tokens": 1684149,
+   "start_token": 1023211,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00007.txt",
+   "genre": "fiqh",
+   "book": "0413ShaykhMufid.Muqnica",
+   "version": "0413ShaykhMufid.Muqnica.Shia000011-ara1",
+   "subject": "فقه الشيعة الى القرن الثامن",
+   "book_tokens": 177602,
+   "start_token": 108777,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00008.txt",
+   "genre": "fiqh",
+   "book": "0422QadiCabdWahhabThaclabi.TalqinFiFiqh",
+   "version": "0422QadiCabdWahhabThaclabi.TalqinFiFiqh.JK000120-ara1",
+   "subject": "الفقه المالكي كتب الفقه الإسلامي",
+   "book_tokens": 44746,
+   "start_token": 25596,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "fiqh/00009.txt",
+   "genre": "fiqh",
+   "book": "0460ShaykhTusi.MisbahMutahajjad",
+   "version": "0460ShaykhTusi.MisbahMutahajjad.Shia000042-ara1",
+   "subject": "فقه الشيعة الى القرن الثامن",
+   "book_tokens": 165583,
+   "start_token": 128005,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00010.txt",
+   "genre": "fiqh",
+   "book": "0463IbnCabdBarr.IstidhkarJamic",
+   "version": "0463IbnCabdBarr.IstidhkarJamic.JK001503-ara1",
+   "subject": "الفقه المالكي كتب الفقه الإسلامي كتب المصنفات والآثار",
+   "book_tokens": 1131885,
+   "start_token": 287170,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "fiqh/00011.txt",
+   "genre": "fiqh",
+   "book": "0463IbnCabdBarr.KafiFiFiqh",
+   "version": "0463IbnCabdBarr.KafiFiFiqh.JK000881-ara1",
+   "subject": "الفقه المالكي كتب الفقه الإسلامي",
+   "book_tokens": 197437,
+   "start_token": 100381,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00012.txt",
+   "genre": "fiqh",
+   "book": "0481IbnBarrajTarabulusi.Muhadhdhib",
+   "version": "0481IbnBarrajTarabulusi.Muhadhdhib.Shia000043Vols-ara1",
+   "subject": "فقه الشيعة الى القرن الثامن",
+   "book_tokens": 302790,
+   "start_token": 60667,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00013.txt",
+   "genre": "fiqh",
+   "book": "0558IbnAbiKhayrCimraniYamani.BayanFiMadhhabShafici",
+   "version": "0558IbnAbiKhayrCimraniYamani.BayanFiMadhhabShafici.Shamela0021721-ara1",
+   "subject": "فقه شافعي",
+   "book_tokens": 1392738,
+   "start_token": 741950,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00014.txt",
+   "genre": "fiqh",
+   "book": "0595IbnRushdHafid.BidayatMujtahid",
+   "version": "0595IbnRushdHafid.BidayatMujtahid.Shamela0021739-ara1",
+   "subject": "فقه مالكي",
+   "book_tokens": 308981,
+   "start_token": 193660,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "fiqh/00015.txt",
+   "genre": "fiqh",
+   "book": "0597IbnJawzi.NuzhatAcyun",
+   "version": "0597IbnJawzi.NuzhatAcyun.JK007134-ara1",
+   "subject": "الكتب الجامعة لأصول الفقه كان في أصول الفقه برقم كتب أصول الفقه الإسلامي",
+   "book_tokens": 57595,
+   "start_token": 29735,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "fiqh/00016.txt",
+   "genre": "fiqh",
+   "book": "0598IbnIdrisHilli.Sarair",
+   "version": "0598IbnIdrisHilli.Sarair.Shia000049Vols-ara1",
+   "subject": "فقه الشيعة الى القرن الثامن",
+   "book_tokens": 459393,
+   "start_token": 291479,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00017.txt",
+   "genre": "fiqh",
+   "book": "0600IbnHasabAbuMajdHalabi.IsharatSabq",
+   "version": "0600IbnHasabAbuMajdHalabi.IsharatSabq.Shia000052-ara1",
+   "subject": "فقه الشيعة الى القرن الثامن",
+   "book_tokens": 24507,
+   "start_token": 14935,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00018.txt",
+   "genre": "fiqh",
+   "book": "0676IbnHasanMuhaqqiqHilli.MuctabarFiSharhMukhtasar",
+   "version": "0676IbnHasanMuhaqqiqHilli.MuctabarFiSharhMukhtasar.Shia000055Vols-ara1",
+   "subject": "فقه الشيعة الى القرن الثامن",
+   "book_tokens": 283776,
+   "start_token": 175618,
+   "overlap_8gram_share": 0.0105
+  },
+  {
+   "file": "fiqh/00019.txt",
+   "genre": "fiqh",
+   "book": "0684ShihabDinQarafi.Umniyya",
+   "version": "0684ShihabDinQarafi.Umniyya.JK001208-ara1",
+   "subject": "كتب الفقه الإسلامي مسائل فقهية مسائل فقهية وأصولية",
+   "book_tokens": 11232,
+   "start_token": 5504,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "fiqh/00020.txt",
+   "genre": "fiqh",
+   "book": "0726CallamaHilli.IrshadAdhhan",
+   "version": "0726CallamaHilli.IrshadAdhhan.Shia000066Vols-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 144984,
+   "start_token": 115076,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "fiqh/00021.txt",
+   "genre": "fiqh",
+   "book": "0743FakhrDinZaylaci.TabyinHaqaiq",
+   "version": "0743FakhrDinZaylaci.TabyinHaqaiq.JK005200-ara1",
+   "subject": "الفقه الحنفي كتب الفقه الإسلامي",
+   "book_tokens": 898386,
+   "start_token": 748290,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "fiqh/00022.txt",
+   "genre": "fiqh",
+   "book": "0759AbuCabdAllahMaqqari.Qawacid",
+   "version": "0759AbuCabdAllahMaqqari.Qawacid.Kraken210316165200-ara1.completed",
+   "subject": "أصول الفقه والقواعد الفقهية",
+   "book_tokens": 25186,
+   "start_token": 13321,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "fiqh/00023.txt",
+   "genre": "fiqh",
+   "book": "0786ShahidAwwal.Alfiyya",
+   "version": "0786ShahidAwwal.Alfiyya.Shia000115-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 12580,
+   "start_token": 4436,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00024.txt",
+   "genre": "fiqh",
+   "book": "0794BadrDinZarkashi.BahrMuhit",
+   "version": "0794BadrDinZarkashi.BahrMuhit.JK007060-ara1",
+   "subject": "أصول الفقه الكتب الجامعة لأصول الفقه كتب أصول الفقه الإسلامي",
+   "book_tokens": 663023,
+   "start_token": 570237,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "fiqh/00025.txt",
+   "genre": "fiqh",
+   "book": "0877IbnMiftah.SharhAzhar",
+   "version": "0877IbnMiftah.SharhAzhar.Shia000814VolsBK2-ara1",
+   "subject": "فقه المذهب الزيدي",
+   "book_tokens": 380728,
+   "start_token": 222914,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00026.txt",
+   "genre": "fiqh",
+   "book": "0897IbnYusufCabdariGharnati.TajWaIklilLiMukhtasarKhalil",
+   "version": "0897IbnYusufCabdariGharnati.TajWaIklilLiMukhtasarKhalil.JK000289-ara1",
+   "subject": "الفقه المالكي كتب الفقه الإسلامي",
+   "book_tokens": 698393,
+   "start_token": 103797,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "fiqh/00027.txt",
+   "genre": "fiqh",
+   "book": "0940IbnHusaynMuhaqqiqThaniKaraki.Kharajiyyat",
+   "version": "0940IbnHusaynMuhaqqiqThaniKaraki.Kharajiyyat.Shia000133-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 10836,
+   "start_token": 6369,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00028.txt",
+   "genre": "fiqh",
+   "book": "0957ShihabDinRamli.HashiyatKanzRaghibin",
+   "version": "0957ShihabDinRamli.HashiyatKanzRaghibin.JK007142-ara1",
+   "subject": "الفقه الشافعي كتب الفقه الإسلامي",
+   "book_tokens": 243393,
+   "start_token": 68545,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00029.txt",
+   "genre": "fiqh",
+   "book": "0965ShahidThani.Rasail",
+   "version": "0965ShahidThani.Rasail.Shia000151-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 97295,
+   "start_token": 13447,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00030.txt",
+   "genre": "fiqh",
+   "book": "0974IbnHajarHaytami.TuhfatMuhtaj",
+   "version": "0974IbnHajarHaytami.TuhfatMuhtaj.Shamela0009059BK1-ara1",
+   "subject": "فقه شافعي",
+   "book_tokens": 1028178,
+   "start_token": 538627,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "fiqh/00031.txt",
+   "genre": "fiqh",
+   "book": "0977KhatibShirbini.MughniMuhtaj",
+   "version": "0977KhatibShirbini.MughniMuhtaj.JK000888-ara1",
+   "subject": "الفقه الشافعي كتب الفقه الإسلامي",
+   "book_tokens": 1178124,
+   "start_token": 331745,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00032.txt",
+   "genre": "fiqh",
+   "book": "0992IbnQasimCibadi.HashiyaCalaGhurarBahiyya",
+   "version": "0992IbnQasimCibadi.HashiyaCalaGhurarBahiyya.Shamela0021848BK2-ara1",
+   "subject": "فقه شافعي",
+   "book_tokens": 439672,
+   "start_token": 99637,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00033.txt",
+   "genre": "fiqh",
+   "book": "0992IbnQasimCibadi.HashiyaCalaTuhfatMuhtaj",
+   "version": "0992IbnQasimCibadi.HashiyaCalaTuhfatMuhtaj.Shamela0009059BK3-ara1",
+   "subject": "فقه شافعي",
+   "book_tokens": 698023,
+   "start_token": 404419,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00034.txt",
+   "genre": "fiqh",
+   "book": "0993IbnFalahShaybani.RisalaFiKharaj",
+   "version": "0993IbnFalahShaybani.RisalaFiKharaj.Shia000179-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 5453,
+   "start_token": 2525,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00035.txt",
+   "genre": "fiqh",
+   "book": "1023MuhammadAminAstarabadi.FawaidMadaniyya",
+   "version": "1023MuhammadAminAstarabadi.FawaidMadaniyya.Shia002759BK1-ara1",
+   "subject": "أصول الفقه عند الشيعة",
+   "book_tokens": 116309,
+   "start_token": 63173,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00036.txt",
+   "genre": "fiqh",
+   "book": "1031BahaDinCamili.ZubdatUsul",
+   "version": "1031BahaDinCamili.ZubdatUsul.Shia002756-ara1",
+   "subject": "أصول الفقه عند الشيعة",
+   "book_tokens": 7883,
+   "start_token": 3092,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00037.txt",
+   "genre": "fiqh",
+   "book": "1071FadilTuniKhurasani.Wafiya",
+   "version": "1071FadilTuniKhurasani.Wafiya.Shia002757-ara1",
+   "subject": "أصول الفقه عند الشيعة",
+   "book_tokens": 45940,
+   "start_token": 28554,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00038.txt",
+   "genre": "fiqh",
+   "book": "1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil",
+   "version": "1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.JK005201-ara1",
+   "subject": "الفقه المالكي كتب الفقه الإسلامي",
+   "book_tokens": 907537,
+   "start_token": 622711,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00039.txt",
+   "genre": "fiqh",
+   "book": "1125IbnGhanimAzhariNafrawi.FawakihDawani",
+   "version": "1125IbnGhanimAzhariNafrawi.FawakihDawani.JK000238-ara1",
+   "subject": "الفقه المالكي كتب الفقه الإسلامي",
+   "book_tokens": 511193,
+   "start_token": 61047,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "fiqh/00040.txt",
+   "genre": "fiqh",
+   "book": "1137FadilHindi.KashfLitham",
+   "version": "1137FadilHindi.KashfLitham.Shia000220Vols-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 1154356,
+   "start_token": 329230,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00041.txt",
+   "genre": "fiqh",
+   "book": "1138IbnHusaynQadiriTawari.TakmilatBahrRaiq",
+   "version": "1138IbnHusaynQadiriTawari.TakmilatBahrRaiq.JK000189BK2-ara1",
+   "subject": "الفقه الحنفي كتب الفقه الإسلامي",
+   "book_tokens": 414071,
+   "start_token": 74060,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "fiqh/00042.txt",
+   "genre": "fiqh",
+   "book": "1170IbnMuhammadMahalliMisri.MazidNicma",
+   "version": "1170IbnMuhammadMahalliMisri.MazidNicma.Shamela0011577-ara1",
+   "subject": "فقه عام",
+   "book_tokens": 16043,
+   "start_token": 10213,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00043.txt",
+   "genre": "fiqh",
+   "book": "1189CaliCadawi.HashiyatCadawi",
+   "version": "1189CaliCadawi.HashiyatCadawi.JK000198-ara1",
+   "subject": "الفقه المالكي كتب الفقه الإسلامي",
+   "book_tokens": 477698,
+   "start_token": 304147,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00044.txt",
+   "genre": "fiqh",
+   "book": "1192IbnCabdAllahBacliHanbali.KashfMukhaddarat",
+   "version": "1192IbnCabdAllahBacliHanbali.KashfMukhaddarat.JK007127-ara1",
+   "subject": "الفقه الحنبلي كتب الفقه الإسلامي",
+   "book_tokens": 151446,
+   "start_token": 60862,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00045.txt",
+   "genre": "fiqh",
+   "book": "1205WahidBihbahani.HashiyatMajmacFaidaWaBurhan",
+   "version": "1205WahidBihbahani.HashiyatMajmacFaidaWaBurhan.Shia000260-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 132983,
+   "start_token": 63065,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00046.txt",
+   "genre": "fiqh",
+   "book": "1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid",
+   "version": "1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid.JK000208-ara1",
+   "subject": "الفقه الشافعي كتب الفقه الإسلامي",
+   "book_tokens": 1417567,
+   "start_token": 1132458,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00047.txt",
+   "genre": "fiqh",
+   "book": "1221IbnMuhammadBujayrimiMisri.TuhfatHabib",
+   "version": "1221IbnMuhammadBujayrimiMisri.TuhfatHabib.JK009248-ara1",
+   "subject": "الفقه الشافعي كتب الفقه الإسلامي",
+   "book_tokens": 946059,
+   "start_token": 200033,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00048.txt",
+   "genre": "fiqh",
+   "book": "1231MirzaAbuQasimQummi.ManahijAhkam",
+   "version": "1231MirzaAbuQasimQummi.ManahijAhkam.Shia000296-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 164938,
+   "start_token": 77368,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00049.txt",
+   "genre": "fiqh",
+   "book": "1231SayyidCaliTabatabai.RiyadMasail",
+   "version": "1231SayyidCaliTabatabai.RiyadMasail.Shia000277Vols-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 1280965,
+   "start_token": 902664,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00050.txt",
+   "genre": "fiqh",
+   "book": "1244AhmadNaraqi.MustanadShica",
+   "version": "1244AhmadNaraqi.MustanadShica.Shia000298Vols-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 1306934,
+   "start_token": 1050024,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00051.txt",
+   "genre": "fiqh",
+   "book": "1281MurtadaAnsari.AhkamKhalaFiSalat",
+   "version": "1281MurtadaAnsari.AhkamKhalaFiSalat.Shia000361-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 59734,
+   "start_token": 46012,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00052.txt",
+   "genre": "fiqh",
+   "book": "1281MurtadaAnsari.Khums",
+   "version": "1281MurtadaAnsari.Khums.Shia000366-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 50439,
+   "start_token": 33072,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00053.txt",
+   "genre": "fiqh",
+   "book": "1281MurtadaAnsari.Makasib",
+   "version": "1281MurtadaAnsari.Makasib.Shia000376Vols-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 322648,
+   "start_token": 167341,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00054.txt",
+   "genre": "fiqh",
+   "book": "1281MurtadaAnsari.QadaWaShahadat",
+   "version": "1281MurtadaAnsari.QadaWaShahadat.Shia000363-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 44193,
+   "start_token": 10103,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00055.txt",
+   "genre": "fiqh",
+   "book": "1281MurtadaAnsari.Salat",
+   "version": "1281MurtadaAnsari.Salat.Shia000368Vols-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 223197,
+   "start_token": 197760,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00056.txt",
+   "genre": "fiqh",
+   "book": "1281MurtadaAnsari.Sawm",
+   "version": "1281MurtadaAnsari.Sawm.Shia000371-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 42565,
+   "start_token": 10507,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00057.txt",
+   "genre": "fiqh",
+   "book": "1281MurtadaAnsari.Taqiyya",
+   "version": "1281MurtadaAnsari.Taqiyya.Shia000362-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 5415,
+   "start_token": 1692,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00058.txt",
+   "genre": "fiqh",
+   "book": "1281MurtadaAnsari.Zakat",
+   "version": "1281MurtadaAnsari.Zakat.Shia000367-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 71566,
+   "start_token": 28363,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00059.txt",
+   "genre": "fiqh",
+   "book": "1299MuhammadCulayshMaliki.MinahJalil",
+   "version": "1299MuhammadCulayshMaliki.MinahJalil.JK007132-ara1",
+   "subject": "الفقه المالكي كتب الفقه الإسلامي",
+   "book_tokens": 1406736,
+   "start_token": 1143493,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00060.txt",
+   "genre": "fiqh",
+   "book": "1319MuhammadHasanAshtiyani.Qada",
+   "version": "1319MuhammadHasanAshtiyani.Qada.Shia000388-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 268383,
+   "start_token": 154981,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00061.txt",
+   "genre": "fiqh",
+   "book": "1329MuhammadKazimAkhundKhurasani.HashiyatMakasib",
+   "version": "1329MuhammadKazimAkhundKhurasani.HashiyatMakasib.Shia000400-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 73632,
+   "start_token": 54763,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00062.txt",
+   "genre": "fiqh",
+   "book": "1329MuhammadKazimAkhundKhurasani.LamacatNayyira",
+   "version": "1329MuhammadKazimAkhundKhurasani.LamacatNayyira.Shia000399-ara1",
+   "subject": "فقه الشيعة من القرن الثامن",
+   "book_tokens": 49252,
+   "start_token": 30873,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00063.txt",
+   "genre": "fiqh",
+   "book": "1390MuhsinTabatabai.DalilNasik",
+   "version": "1390MuhsinTabatabai.DalilNasik.Shia000715-ara1",
+   "subject": "فقه الشيعة فتاوى المراجع",
+   "book_tokens": 79985,
+   "start_token": 28897,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00064.txt",
+   "genre": "fiqh",
+   "book": "1400MuhammadBaqirSadr.FatawaWadiha",
+   "version": "1400MuhammadBaqirSadr.FatawaWadiha.Shia000716-ara1",
+   "subject": "فقه الشيعة فتاوى المراجع",
+   "book_tokens": 117864,
+   "start_token": 51338,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00065.txt",
+   "genre": "fiqh",
+   "book": "1418MuhammadRuhani.ManasikHajj",
+   "version": "1418MuhammadRuhani.ManasikHajj.Shia000741-ara1",
+   "subject": "فقه الشيعة فتاوى المراجع",
+   "book_tokens": 32269,
+   "start_token": 15715,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "fiqh/00066.txt",
+   "genre": "fiqh",
+   "book": "1424YacqubBaHusayn.QawacidFiqhiyya",
+   "version": "1424YacqubBaHusayn.QawacidFiqhiyya.Kraken210323052149-ara1.completed",
+   "subject": "أصول الفقه والقواعد الفقهية",
+   "book_tokens": 77761,
+   "start_token": 44632,
+   "overlap_8gram_share": 0.0163
+  },
+  {
+   "file": "fiqh/00067.txt",
+   "genre": "fiqh",
+   "book": "1450CabdKarimKhudayr.SharhBulughMaram",
+   "version": "1450CabdKarimKhudayr.SharhBulughMaram.Shamela0022644-ara1",
+   "subject": "فقه عام مرقم آليا",
+   "book_tokens": 794269,
+   "start_token": 468528,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "hadith/00000.txt",
+   "genre": "hadith",
+   "book": "0085SulaymIbnQaysHilali.KitabSulaym",
+   "version": "0085SulaymIbnQaysHilali.KitabSulaym.Shia001265-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 58762,
+   "start_token": 21123,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "hadith/00001.txt",
+   "genre": "hadith",
+   "book": "0145MufaddalIbnCumarJucfi.Tawhid",
+   "version": "0145MufaddalIbnCumarJucfi.Tawhid.Shia001267-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 27252,
+   "start_token": 13874,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00002.txt",
+   "genre": "hadith",
+   "book": "0211CabdRazzaqSancani.AmaliFiAthar",
+   "version": "0211CabdRazzaqSancani.AmaliFiAthar.JK000687-ara1",
+   "subject": "أجزاء حديثية الأمالي والمجالس كتب الحديث النبوي الشريف وتراجم الرواة",
+   "book_tokens": 11223,
+   "start_token": 4605,
+   "overlap_8gram_share": 0.0368
+  },
+  {
+   "file": "hadith/00003.txt",
+   "genre": "hadith",
+   "book": "0220AbuJacfarIskafi.MicyarWaMuwazana",
+   "version": "0220AbuJacfarIskafi.MicyarWaMuwazana.Shia001900-ara1",
+   "subject": "مصادر الحديث السنية القسم العام",
+   "book_tokens": 46379,
+   "start_token": 32714,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "hadith/00004.txt",
+   "genre": "hadith",
+   "book": "0241IbnHanbal.SualatAbiDawudLiIbnHanbal",
+   "version": "0241IbnHanbal.SualatAbiDawudLiIbnHanbal.JK000709-ara1",
+   "subject": "السؤالات كتب الحديث النبوي الشريف وتراجم الرواة",
+   "book_tokens": 12768,
+   "start_token": 3922,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00005.txt",
+   "genre": "hadith",
+   "book": "0249Azraqi.AkhbarMakka",
+   "version": "0249Azraqi.AkhbarMakka.Shamela0009621-ara1",
+   "subject": "متون الحديث",
+   "book_tokens": 134561,
+   "start_token": 23778,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00006.txt",
+   "genre": "hadith",
+   "book": "0272IbnIshaqFakihi.AkhbarMakka",
+   "version": "0272IbnIshaqFakihi.AkhbarMakka.Shamela0022579-ara1.mARkdown",
+   "subject": "متون الحديث",
+   "book_tokens": 258406,
+   "start_token": 89540,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00007.txt",
+   "genre": "hadith",
+   "book": "0300IbnSacidKufi.Zuhd",
+   "version": "0300IbnSacidKufi.Zuhd.Shia001272-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 19097,
+   "start_token": 6260,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "hadith/00008.txt",
+   "genre": "hadith",
+   "book": "0301Bardiji.Kabair",
+   "version": "0301Bardiji.Kabair.Shamela0004151-ara1",
+   "subject": "الأجزاء الحديثية",
+   "book_tokens": 11479,
+   "start_token": 1299,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "hadith/00009.txt",
+   "genre": "hadith",
+   "book": "0309IbnMarzuban.DhammThuqala",
+   "version": "0309IbnMarzuban.DhammThuqala.Shamela0006769-ara1.completed",
+   "subject": "الأجزاء الحديثية",
+   "book_tokens": 6375,
+   "start_token": 3115,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "hadith/00010.txt",
+   "genre": "hadith",
+   "book": "0310Tabari.TabsirFiMacalimDin",
+   "version": "0310Tabari.TabsirFiMacalimDin.Shamela0026464-ara1.completed",
+   "subject": "الأجزاء الحديثية",
+   "book_tokens": 10612,
+   "start_token": 3607,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00011.txt",
+   "genre": "hadith",
+   "book": "0320HakimTirmidhi.NawadirUsul",
+   "version": "0320HakimTirmidhi.NawadirUsul.JK001332-ara1",
+   "subject": "الضعيفة كتب الأحاديث الضعيفة والموضوعة مجموعات ومنتخبات وزوائد حديثية",
+   "book_tokens": 220698,
+   "start_token": 61142,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "hadith/00012.txt",
+   "genre": "hadith",
+   "book": "0337IbnIshaqZajjaji.MajalisCulama",
+   "version": "0337IbnIshaqZajjaji.MajalisCulama.Shamela0026676-ara1",
+   "subject": "الأجزاء الحديثية",
+   "book_tokens": 35270,
+   "start_token": 12225,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00013.txt",
+   "genre": "hadith",
+   "book": "0341AbuNasrBukhari.SirrSilsilaCalawiyya",
+   "version": "0341AbuNasrBukhari.SirrSilsilaCalawiyya.Shia002012-ara1",
+   "subject": "مصادر الحديث السنية القسم العام",
+   "book_tokens": 20421,
+   "start_token": 3936,
+   "overlap_8gram_share": 0.0159
+  },
+  {
+   "file": "hadith/00014.txt",
+   "genre": "hadith",
+   "book": "0344IbnSammak.Fawaid",
+   "version": "0344IbnSammak.Fawaid.Shamela0029940Vols-ara1",
+   "subject": "أجزاء حديثية أخرى كتب الحديث النبوي الشريف وتراجم الرواة",
+   "book_tokens": 18769,
+   "start_token": 16613,
+   "overlap_8gram_share": 0.026
+  },
+  {
+   "file": "hadith/00015.txt",
+   "genre": "hadith",
+   "book": "0360AbuBakrAjurri.ArbacunaHadithan",
+   "version": "0360AbuBakrAjurri.ArbacunaHadithan.Shamela0008204-ara1",
+   "subject": "الأجزاء الحديثية",
+   "book_tokens": 11899,
+   "start_token": 3274,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "hadith/00016.txt",
+   "genre": "hadith",
+   "book": "0400IbnJarirTabariSaghir.Mustarshid",
+   "version": "0400IbnJarirTabariSaghir.Mustarshid.Shia001285-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 135757,
+   "start_token": 47674,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "hadith/00017.txt",
+   "genre": "hadith",
+   "book": "0413ShaykhMufid.Ashraf",
+   "version": "0413ShaykhMufid.Ashraf.Shia001296-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 5024,
+   "start_token": 607,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00018.txt",
+   "genre": "hadith",
+   "book": "0413ShaykhMufid.AwailMaqalat",
+   "version": "0413ShaykhMufid.AwailMaqalat.Shia001292-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 17816,
+   "start_token": 6892,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00019.txt",
+   "genre": "hadith",
+   "book": "0413ShaykhMufid.FusulCashara",
+   "version": "0413ShaykhMufid.FusulCashara.Shia001302-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 7785,
+   "start_token": 6326,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00020.txt",
+   "genre": "hadith",
+   "book": "0413ShaykhMufid.Iclam",
+   "version": "0413ShaykhMufid.Iclam.Shia001297-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 10451,
+   "start_token": 4294,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00021.txt",
+   "genre": "hadith",
+   "book": "0413ShaykhMufid.Ikhtisas",
+   "version": "0413ShaykhMufid.Ikhtisas.Shia001300-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 96031,
+   "start_token": 35598,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "hadith/00022.txt",
+   "genre": "hadith",
+   "book": "0413ShaykhMufid.MasailCukbariyya",
+   "version": "0413ShaykhMufid.MasailCukbariyya.Shia001307-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 19120,
+   "start_token": 13334,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "hadith/00023.txt",
+   "genre": "hadith",
+   "book": "0413ShaykhMufid.RasailFiGhayba",
+   "version": "0413ShaykhMufid.RasailFiGhayba.Shia001313Vols-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 6710,
+   "start_token": 5035,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00024.txt",
+   "genre": "hadith",
+   "book": "0449AbuFathKarajiki.Tacajjub",
+   "version": "0449AbuFathKarajiki.Tacajjub.Shia001331-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 21721,
+   "start_token": 17826,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00025.txt",
+   "genre": "hadith",
+   "book": "0460ShaykhTusi.Ghayba",
+   "version": "0460ShaykhTusi.Ghayba.Shia001335-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 126739,
+   "start_token": 47348,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00026.txt",
+   "genre": "hadith",
+   "book": "0460ShaykhTusi.IkhtiyarMacrifatRijal",
+   "version": "0460ShaykhTusi.IkhtiyarMacrifatRijal.Shia002932VolsBK1-ara1.mARkdown",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 116845,
+   "start_token": 93611,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00027.txt",
+   "genre": "hadith",
+   "book": "0521IbnMuhammadBatalyawsi.MushkilatMuwatta",
+   "version": "0521IbnMuhammadBatalyawsi.MushkilatMuwatta.JK009183-ara1",
+   "subject": "كتب مصطح الحديث مسائل في المصطلح",
+   "book_tokens": 16424,
+   "start_token": 7088,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "hadith/00028.txt",
+   "genre": "hadith",
+   "book": "0588IbnShahrAshub.ManaqibAlAbiTalib",
+   "version": "0588IbnShahrAshub.ManaqibAlAbiTalib.Shia001349Vols-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 420061,
+   "start_token": 162654,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00029.txt",
+   "genre": "hadith",
+   "book": "0600CabdGhaniMaqdisi.HadithIfk",
+   "version": "0600CabdGhaniMaqdisi.HadithIfk.Shamela0026747-ara1",
+   "subject": "الأجزاء الحديثية",
+   "book_tokens": 5797,
+   "start_token": 4974,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "hadith/00030.txt",
+   "genre": "hadith",
+   "book": "0610MuhammadIbnMashhadi.Mazar",
+   "version": "0610MuhammadIbnMashhadi.Mazar.Shia001357-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 94370,
+   "start_token": 62953,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00031.txt",
+   "genre": "hadith",
+   "book": "0643IbnSalahShahrazuri.MuqaddimatCulumHadith",
+   "version": "0643IbnSalahShahrazuri.MuqaddimatCulumHadith.JK000537-ara1.completed",
+   "subject": "الكتب الجامعة لمصطلحات الحديث كتب مصطح الحديث",
+   "book_tokens": 57251,
+   "start_token": 33313,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "hadith/00032.txt",
+   "genre": "hadith",
+   "book": "0645IbnNimaHilli.DhawabNudar",
+   "version": "0645IbnNimaHilli.DhawabNudar.Shia001358-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 12387,
+   "start_token": 2279,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "hadith/00033.txt",
+   "genre": "hadith",
+   "book": "0660ShadhanIbnJibrailQummi.Rawda",
+   "version": "0660ShadhanIbnJibrailQummi.Rawda.Shia001360-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 39897,
+   "start_token": 23564,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "hadith/00034.txt",
+   "genre": "hadith",
+   "book": "0664IbnTawus.SacdSucud",
+   "version": "0664IbnTawus.SacdSucud.Shia001373-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 88057,
+   "start_token": 63329,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00035.txt",
+   "genre": "hadith",
+   "book": "0665AbuShama.SharhHadithMuqtafa",
+   "version": "0665AbuShama.SharhHadithMuqtafa.JK009395-ara1",
+   "subject": "كتب الحديث النبوي الشريف وتراجم الرواة مجموعات ومنتخبات حديثية",
+   "book_tokens": 25784,
+   "start_token": 7579,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00036.txt",
+   "genre": "hadith",
+   "book": "0702IbnDaqiqCidQushayri.Iqtirah",
+   "version": "0702IbnDaqiqCidQushayri.Iqtirah.JK000780-ara1",
+   "subject": "الكتب الجامعة لمصطلحات الحديث كتب مصطح الحديث",
+   "book_tokens": 18831,
+   "start_token": 6358,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00037.txt",
+   "genre": "hadith",
+   "book": "0726CallamaHilli.IdahIshtibah",
+   "version": "0726CallamaHilli.IdahIshtibah.Shia002939-ara1",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 72856,
+   "start_token": 21128,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00038.txt",
+   "genre": "hadith",
+   "book": "0726CallamaHilli.KhulasatAqwal",
+   "version": "0726CallamaHilli.KhulasatAqwal.Shia002940-ara1.completed",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 61490,
+   "start_token": 25118,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "hadith/00039.txt",
+   "genre": "hadith",
+   "book": "0733IbnJamacaBadrDinHamawi.ManhalRawi",
+   "version": "0733IbnJamacaBadrDinHamawi.ManhalRawi.JK000745-ara1",
+   "subject": "الكتب الجامعة لمصطلحات الحديث كتب مصطح الحديث مصطلح الحديث",
+   "book_tokens": 22891,
+   "start_token": 18999,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00040.txt",
+   "genre": "hadith",
+   "book": "0748Dhahabi.MuqizaFiCilmMustalahHadith",
+   "version": "0748Dhahabi.MuqizaFiCilmMustalahHadith.Shamela0008195-ara1",
+   "subject": "علوم الحديث",
+   "book_tokens": 5116,
+   "start_token": 2406,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "hadith/00041.txt",
+   "genre": "hadith",
+   "book": "0748Dhahabi.Radd",
+   "version": "0748Dhahabi.Radd.JK009387-ara1",
+   "subject": "كتب الحديث النبوي الشريف وتراجم الرواة كتب العلل ومشكل الحديث",
+   "book_tokens": 6840,
+   "start_token": 5224,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "hadith/00042.txt",
+   "genre": "hadith",
+   "book": "0756TaqiDinSubki.SayfSaqil",
+   "version": "0756TaqiDinSubki.SayfSaqil.Shia002214-ara1",
+   "subject": "مصادر الحديث السنية القسم العام",
+   "book_tokens": 15080,
+   "start_token": 2587,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "hadith/00043.txt",
+   "genre": "hadith",
+   "book": "0774IbnKathir.MusnadCumarIbnKhattab",
+   "version": "0774IbnKathir.MusnadCumarIbnKhattab.Shamela0026039-ara1",
+   "subject": "متون الحديث",
+   "book_tokens": 111337,
+   "start_token": 81881,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "hadith/00044.txt",
+   "genre": "hadith",
+   "book": "0806IbnHusaynZaynDinCiraqi.MustakhrajCalaMustadrak",
+   "version": "0806IbnHusaynZaynDinCiraqi.MustakhrajCalaMustadrak.JK000628-ara1",
+   "subject": "أجزاء حديثية الأمالي والمجالس كتب الحديث النبوي الشريف وتراجم الرواة",
+   "book_tokens": 5756,
+   "start_token": 618,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "hadith/00045.txt",
+   "genre": "hadith",
+   "book": "0828IbnCinaba.CumdatTalib",
+   "version": "0828IbnCinaba.CumdatTalib.Shia001388-ara1.completed",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 88755,
+   "start_token": 47052,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "hadith/00046.txt",
+   "genre": "hadith",
+   "book": "0830IbnSulaymanHilli.MukhtasarBasair",
+   "version": "0830IbnSulaymanHilli.MukhtasarBasair.Shia001389-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 33847,
+   "start_token": 9521,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "hadith/00047.txt",
+   "genre": "hadith",
+   "book": "0877CaliNabatiCamili.SiratMustaqim",
+   "version": "0877CaliNabatiCamili.SiratMustaqim.Shia001392Vols-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 231797,
+   "start_token": 34282,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00048.txt",
+   "genre": "hadith",
+   "book": "0885BurhanDinBiqaci.NukatWafiyya",
+   "version": "0885BurhanDinBiqaci.NukatWafiyya.Shamela0023798-ara1",
+   "subject": "علوم الحديث",
+   "book_tokens": 165943,
+   "start_token": 131458,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "hadith/00049.txt",
+   "genre": "hadith",
+   "book": "0902Sakhawi.GhayaFiSharh",
+   "version": "0902Sakhawi.GhayaFiSharh.JK007014-ara1",
+   "subject": "الكتب الجامعة لمصطلحات الحديث كتب مصطح الحديث",
+   "book_tokens": 52380,
+   "start_token": 29618,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "hadith/00050.txt",
+   "genre": "hadith",
+   "book": "0911Suyuti.AsmaMudallisin",
+   "version": "0911Suyuti.AsmaMudallisin.JK010005-ara1",
+   "subject": "كتب مصطح الحديث مسائل في المصطلح",
+   "book_tokens": 305740,
+   "start_token": 61444,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "hadith/00051.txt",
+   "genre": "hadith",
+   "book": "0911Suyuti.MimmaRawahuAsatin",
+   "version": "0911Suyuti.MimmaRawahuAsatin.JK010191-ara1",
+   "subject": "كتب الحديث النبوي الشريف وتراجم الرواة مجموعات ومنتخبات حديثية",
+   "book_tokens": 7175,
+   "start_token": 5941,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "hadith/00052.txt",
+   "genre": "hadith",
+   "book": "0974IbnHajarHaytami.Inafa",
+   "version": "0974IbnHajarHaytami.Inafa.JK009318-ara1",
+   "subject": "كتب الحديث النبوي الشريف وتراجم الرواة مجموعات ومنتخبات حديثية",
+   "book_tokens": 29900,
+   "start_token": 25554,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00053.txt",
+   "genre": "hadith",
+   "book": "1011IbnShahidThani.TahrirTawusi",
+   "version": "1011IbnShahidThani.TahrirTawusi.Shia002944-ara1.completed",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 41955,
+   "start_token": 20465,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00054.txt",
+   "genre": "hadith",
+   "book": "1014MullaCaliQari.MirqatMafatih",
+   "version": "1014MullaCaliQari.MirqatMafatih.JK007044-ara1",
+   "subject": "كتب الحديث النبوي الشريف وتراجم الرواة كتب الشروح",
+   "book_tokens": 2057385,
+   "start_token": 1417235,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00055.txt",
+   "genre": "hadith",
+   "book": "1041MirDamad.RawashihSamawiyya",
+   "version": "1041MirDamad.RawashihSamawiyya.Shia001414-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 54768,
+   "start_token": 42849,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "hadith/00056.txt",
+   "genre": "hadith",
+   "book": "1107HashimBahrani.YanabicMacajiz",
+   "version": "1107HashimBahrani.YanabicMacajiz.Shia001431-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 39072,
+   "start_token": 7498,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "hadith/00057.txt",
+   "genre": "hadith",
+   "book": "1111Majlisi.IjazatHadith",
+   "version": "1111Majlisi.IjazatHadith.Shia002957-ara1",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 32885,
+   "start_token": 29396,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00058.txt",
+   "genre": "hadith",
+   "book": "1205WahidBihbahani.FawaidRijaliyya",
+   "version": "1205WahidBihbahani.FawaidRijaliyya.Shia002961-ara1.completed",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 14630,
+   "start_token": 10362,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00059.txt",
+   "genre": "hadith",
+   "book": "1220CabdAllahShubbar.AnwarLamica",
+   "version": "1220CabdAllahShubbar.AnwarLamica.Shia001554-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 5130,
+   "start_token": 2205,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "hadith/00060.txt",
+   "genre": "hadith",
+   "book": "1293MahdiKujuriShirazi.FawaidRijaliyya",
+   "version": "1293MahdiKujuriShirazi.FawaidRijaliyya.Shia002968-ara1.completed",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 41015,
+   "start_token": 26720,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00061.txt",
+   "genre": "hadith",
+   "book": "1306MullaCaliKanni.TawdihMaqal",
+   "version": "1306MullaCaliKanni.TawdihMaqal.Shia002969-ara1.completed",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 60152,
+   "start_token": 50601,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00062.txt",
+   "genre": "hadith",
+   "book": "1354HasanSadr.Takmila",
+   "version": "1354HasanSadr.Takmila.Shia002979-ara1.completed",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 66543,
+   "start_token": 8765,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00063.txt",
+   "genre": "hadith",
+   "book": "1356AbuHudaKalbasi.SamaMaqal",
+   "version": "1356AbuHudaKalbasi.SamaMaqal.Shia002980Vols-ara1.completed",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 136776,
+   "start_token": 68627,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "hadith/00064.txt",
+   "genre": "hadith",
+   "book": "1405CaliShahrudi.MustadrakSafinatBihar",
+   "version": "1405CaliShahrudi.MustadrakSafinatBihar.Shia001615Vols-ara1",
+   "subject": "مصادر الحديث الشيعية القسم العام",
+   "book_tokens": 1365330,
+   "start_token": 1003831,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "hadith/00065.txt",
+   "genre": "hadith",
+   "book": "1405CaliShahrudi.Mustadrakat",
+   "version": "1405CaliShahrudi.Mustadrakat.Shia002984Vols-ara1.completed",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 904686,
+   "start_token": 405566,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "hadith/00066.txt",
+   "genre": "hadith",
+   "book": "1424MuhammadCaliAbtahi.TahdhibMaqal",
+   "version": "1424MuhammadCaliAbtahi.TahdhibMaqal.Shia003026VolsBK2-ara1",
+   "subject": "أهم مصادر رجال الحديث عند الشيعة",
+   "book_tokens": 335267,
+   "start_token": 276284,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "hadith/00067.txt",
+   "genre": "hadith",
+   "book": "1450CabdKarimKhudayr.SharhMuqaddimatSunanIbnMaja",
+   "version": "1450CabdKarimKhudayr.SharhMuqaddimatSunanIbnMaja.Shamela0027247-ara1",
+   "subject": "شروح الحديث مرقم آليا",
+   "book_tokens": 80071,
+   "start_token": 47654,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00000.txt",
+   "genre": "history",
+   "book": "0240IbnKhayyatCusfuri.Tabaqat",
+   "version": "0240IbnKhayyatCusfuri.Tabaqat.Shamela0008682-ara1",
+   "subject": "التراجم والطبقات",
+   "book_tokens": 87834,
+   "start_token": 75325,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00001.txt",
+   "genre": "history",
+   "book": "0282AbuHanifaDinawari.AkhbarTiwal",
+   "version": "0282AbuHanifaDinawari.AkhbarTiwal.JK009300-ara1",
+   "subject": "التواريخ العامة كتب التاريخ",
+   "book_tokens": 92353,
+   "start_token": 68873,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "history/00002.txt",
+   "genre": "history",
+   "book": "0292Yacqubi.Tarikh",
+   "version": "0292Yacqubi.Tarikh.JK001493-ara1.mARkdown",
+   "subject": "التاريخ العام التواريخ العامة كتب التاريخ",
+   "book_tokens": 190340,
+   "start_token": 50461,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00003.txt",
+   "genre": "history",
+   "book": "0300IbnKhurdadhbih.MasalikWaMamalik",
+   "version": "0300IbnKhurdadhbih.MasalikWaMamalik.JK009210-ara1",
+   "subject": "الرحلات والمذكرات كتب التاريخ",
+   "book_tokens": 31311,
+   "start_token": 13426,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "history/00004.txt",
+   "genre": "history",
+   "book": "0314IbnActhamKufi.Futuh",
+   "version": "0314IbnActhamKufi.Futuh.Shia003675Vols-ara1.completed",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 436092,
+   "start_token": 376156,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "history/00005.txt",
+   "genre": "history",
+   "book": "0352IbnAhmadKufi.Istighatha",
+   "version": "0352IbnAhmadKufi.Istighatha.Shia003684Vols-ara1",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 39083,
+   "start_token": 25673,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "history/00006.txt",
+   "genre": "history",
+   "book": "0353AbuCabbasHasani.Masabih",
+   "version": "0353AbuCabbasHasani.Masabih.Shamela0117366BK2-ara1",
+   "subject": "التاريخ",
+   "book_tokens": 8704,
+   "start_token": 3574,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "history/00007.txt",
+   "genre": "history",
+   "book": "0370CaribQurtubi.SilaTarikhTabari",
+   "version": "0370CaribQurtubi.SilaTarikhTabari.JK011178-ara1.completed",
+   "subject": "التواريخ العامة كتب التاريخ",
+   "book_tokens": 39360,
+   "start_token": 19505,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "history/00008.txt",
+   "genre": "history",
+   "book": "0388Shabushti.Diyarat",
+   "version": "0388Shabushti.Diyarat.JK010589-ara1",
+   "subject": "كتب التاريخ موضوعات تاريخية",
+   "book_tokens": 38757,
+   "start_token": 4068,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00009.txt",
+   "genre": "history",
+   "book": "0390Muqaddasi.AhsanTaqasim",
+   "version": "0390Muqaddasi.AhsanTaqasim.JK000413-ara2",
+   "subject": "الرحلات والمذكرات كتب التاريخ",
+   "book_tokens": 26128,
+   "start_token": 15391,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00010.txt",
+   "genre": "history",
+   "book": "0436SharifMurtada.MuqnicFiGhayba",
+   "version": "0436SharifMurtada.MuqnicFiGhayba.Shia003688-ara1",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 12877,
+   "start_token": 8721,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00011.txt",
+   "genre": "history",
+   "book": "0436SharifMurtada.TanzihAnbiya",
+   "version": "0436SharifMurtada.TanzihAnbiya.Shia003689-ara1",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 56790,
+   "start_token": 20787,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "history/00012.txt",
+   "genre": "history",
+   "book": "0445IbnCaliShajari.FadlZiyaratHusayn",
+   "version": "0445IbnCaliShajari.FadlZiyaratHusayn.Shia003690-ara1",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 11008,
+   "start_token": 5594,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "history/00013.txt",
+   "genre": "history",
+   "book": "0448HilalSabi.TuhfatUmara",
+   "version": "0448HilalSabi.TuhfatUmara.JK009368-ara1",
+   "subject": "كتب التراجم التاريخية",
+   "book_tokens": 94604,
+   "start_token": 73800,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "history/00014.txt",
+   "genre": "history",
+   "book": "0488ZahirDin.DhaylTajaribUmam",
+   "version": "0488ZahirDin.DhaylTajaribUmam.Shamela0012396BK2-ara1.completed",
+   "subject": "التاريخ",
+   "book_tokens": 73693,
+   "start_token": 36338,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00015.txt",
+   "genre": "history",
+   "book": "0538JarAllahZamakhshari.JibalWaAmkinaWaMiyah",
+   "version": "0538JarAllahZamakhshari.JibalWaAmkinaWaMiyah.Shamela0007287-ara1",
+   "subject": "البلدان والجغرافيا والرحلات",
+   "book_tokens": 15184,
+   "start_token": 12391,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00016.txt",
+   "genre": "history",
+   "book": "0560SharifIdrisi.NuzhatMushtaq",
+   "version": "0560SharifIdrisi.NuzhatMushtaq.JK001331-ara1",
+   "subject": "الرحلات والمذكرات كتب التاريخ",
+   "book_tokens": 174165,
+   "start_token": 43222,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00017.txt",
+   "genre": "history",
+   "book": "0573IbnHibatAllahQutbDinRawandi.QisasAnbiya",
+   "version": "0573IbnHibatAllahQutbDinRawandi.QisasAnbiya.Shia003700-ara1",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 82468,
+   "start_token": 9477,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "history/00018.txt",
+   "genre": "history",
+   "book": "0597IbnJawzi.FadailQuds",
+   "version": "0597IbnJawzi.FadailQuds.JK010192-ara1",
+   "subject": "تواريخ البلدان والعوائل كتب التاريخ",
+   "book_tokens": 7958,
+   "start_token": 3783,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00019.txt",
+   "genre": "history",
+   "book": "0600KatibMarrakushi.Istibsar",
+   "version": "0600KatibMarrakushi.Istibsar.Shamela0011684-ara1.completed",
+   "subject": "البلدان والجغرافيا والرحلات",
+   "book_tokens": 50974,
+   "start_token": 20420,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00020.txt",
+   "genre": "history",
+   "book": "0600PseudoMascudi.AkhbarZaman",
+   "version": "0600PseudoMascudi.AkhbarZaman.JK011221-ara1",
+   "subject": "التواريخ العامة كتب التاريخ",
+   "book_tokens": 58964,
+   "start_token": 36794,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "history/00021.txt",
+   "genre": "history",
+   "book": "0615MuwaffaqDinShafici.MurshidZuwwar",
+   "version": "0615MuwaffaqDinShafici.MurshidZuwwar.Shamela0011789-ara1.completed",
+   "subject": "البلدان والجغرافيا والرحلات",
+   "book_tokens": 103257,
+   "start_token": 23064,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00022.txt",
+   "genre": "history",
+   "book": "0628IbnCaliSanhaji.AkhbarMuluk",
+   "version": "0628IbnCaliSanhaji.AkhbarMuluk.JK000405-ara1",
+   "subject": "تواريخ البلدان تواريخ البلدان والعوائل كتب التاريخ",
+   "book_tokens": 10104,
+   "start_token": 5470,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00023.txt",
+   "genre": "history",
+   "book": "0630IbnAthirCizzDin.Kamil",
+   "version": "0630IbnAthirCizzDin.Kamil.JK000911-ara1.mARkdown",
+   "subject": "التاريخ العام التواريخ العامة كتب التاريخ",
+   "book_tokens": 1349710,
+   "start_token": 969930,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "history/00024.txt",
+   "genre": "history",
+   "book": "0656IbnAbiHadid.RawdaMukhtara",
+   "version": "0656IbnAbiHadid.RawdaMukhtara.Shia003703-ara1",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 18750,
+   "start_token": 8859,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00025.txt",
+   "genre": "history",
+   "book": "0658IbnAbbar.HullaSiyara",
+   "version": "0658IbnAbbar.HullaSiyara.JK001300-ara1",
+   "subject": "تواريخ البلدان تواريخ البلدان والعوائل كتب التاريخ",
+   "book_tokens": 97429,
+   "start_token": 29184,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "history/00026.txt",
+   "genre": "history",
+   "book": "0664IbnTawus.FalahSail",
+   "version": "0664IbnTawus.FalahSail.Shia003706-ara1",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 70735,
+   "start_token": 21164,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "history/00027.txt",
+   "genre": "history",
+   "book": "0664IbnTawus.LuhufFiQatlaTufuf",
+   "version": "0664IbnTawus.LuhufFiQatlaTufuf.Shia003705-ara1",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 35984,
+   "start_token": 30710,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00028.txt",
+   "genre": "history",
+   "book": "0665AbuShama.Rawdatayn",
+   "version": "0665AbuShama.Rawdatayn.JK001290-ara1",
+   "subject": "تواريخ البلدان تواريخ البلدان والعوائل كتب التاريخ",
+   "book_tokens": 315496,
+   "start_token": 281527,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "history/00029.txt",
+   "genre": "history",
+   "book": "0684IbnShaddad.AclaqKhatira",
+   "version": "0684IbnShaddad.AclaqKhatira.JK010758-ara1",
+   "subject": "كتب التراجم التاريخية",
+   "book_tokens": 116047,
+   "start_token": 93094,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00030.txt",
+   "genre": "history",
+   "book": "0685IbnSacidMaghribi.Jughrafiya",
+   "version": "0685IbnSacidMaghribi.Jughrafiya.Shamela0000463-ara1.mARkdown",
+   "subject": "البلدان والجغرافيا والرحلات مرقم آليا",
+   "book_tokens": 35042,
+   "start_token": 12458,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "history/00031.txt",
+   "genre": "history",
+   "book": "0690IbnMujawirDimashqi.TarikhMustabsir",
+   "version": "0690IbnMujawirDimashqi.TarikhMustabsir.Shamela0000471-ara1.completed",
+   "subject": "البلدان والجغرافيا والرحلات مرقم آليا",
+   "book_tokens": 57228,
+   "start_token": 11735,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00032.txt",
+   "genre": "history",
+   "book": "0693IbnAbiFathIrbili.KashfGhumma",
+   "version": "0693IbnAbiFathIrbili.KashfGhumma.Shia003707Vols-ara1.completed",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 305887,
+   "start_token": 129205,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "history/00033.txt",
+   "genre": "history",
+   "book": "0732AbuFida.MukhtasarFiAkhbar",
+   "version": "0732AbuFida.MukhtasarFiAkhbar.JK010358-ara1",
+   "subject": "التواريخ العامة كتب التاريخ",
+   "book_tokens": 315331,
+   "start_token": 118844,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "history/00034.txt",
+   "genre": "history",
+   "book": "0748Dhahabi.DhaylCibar",
+   "version": "0748Dhahabi.DhaylCibar.JK001291BK1-ara1.mARkdown",
+   "subject": "التاريخ العام التواريخ العامة كتب التاريخ",
+   "book_tokens": 20768,
+   "start_token": 11076,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "history/00035.txt",
+   "genre": "history",
+   "book": "0749ZaynDinIbnWardi.Tarikh",
+   "version": "0749ZaynDinIbnWardi.Tarikh.JK009147-ara1",
+   "subject": "التواريخ العامة كتب التاريخ",
+   "book_tokens": 249969,
+   "start_token": 183594,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00036.txt",
+   "genre": "history",
+   "book": "0764IbnShakirKutubi.FawatWafayat",
+   "version": "0764IbnShakirKutubi.FawatWafayat.JK004700-ara1",
+   "subject": "الطبقات والتراجم الطبقات والوفيات كتب التاريخ",
+   "book_tokens": 276632,
+   "start_token": 183649,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00037.txt",
+   "genre": "history",
+   "book": "0765AbuMahasinHusayni.DhaylCibar",
+   "version": "0765AbuMahasinHusayni.DhaylCibar.JK001291BK2-ara1.mARkdown",
+   "subject": "التاريخ العام التواريخ العامة كتب التاريخ",
+   "book_tokens": 16044,
+   "start_token": 12583,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00038.txt",
+   "genre": "history",
+   "book": "0767IbnCisaBalawi.TajMafriq",
+   "version": "0767IbnCisaBalawi.TajMafriq.JK010478-ara1",
+   "subject": "كتب التراجم التاريخية",
+   "book_tokens": 73542,
+   "start_token": 49691,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00039.txt",
+   "genre": "history",
+   "book": "0779IbnHabibHalabi.MuqtafaMinSiratMustafa",
+   "version": "0779IbnHabibHalabi.MuqtafaMinSiratMustafa.JK001164-ara1",
+   "subject": "سيرة النبي صلى الله عليه وسلم كتب سيرة النبي صلى الله عليه وسلم وأصحابه",
+   "book_tokens": 25275,
+   "start_token": 10194,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "history/00040.txt",
+   "genre": "history",
+   "book": "0808IbnKhaldun.Tarikh",
+   "version": "0808IbnKhaldun.Tarikh.JK000420-ara2",
+   "subject": "أخرى كتب التاريخ موضوعات تاريخية",
+   "book_tokens": 187555,
+   "start_token": 157107,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00041.txt",
+   "genre": "history",
+   "book": "0812CaliKhazraji.CuqudLuluiyya",
+   "version": "0812CaliKhazraji.CuqudLuluiyya.Shamela0009233-ara1.completed",
+   "subject": "التاريخ",
+   "book_tokens": 166861,
+   "start_token": 78981,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00042.txt",
+   "genre": "history",
+   "book": "0825IbnQasimSabti.IkhtisarAkhbar",
+   "version": "0825IbnQasimSabti.IkhtisarAkhbar.Shamela0036150-ara1.completed",
+   "subject": "البلدان والجغرافيا والرحلات",
+   "book_tokens": 5606,
+   "start_token": 4781,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00043.txt",
+   "genre": "history",
+   "book": "0832TaqiFasi.DhaylTaqyid",
+   "version": "0832TaqiFasi.DhaylTaqyid.Shamela0008884-ara1.completed",
+   "subject": "التراجم والطبقات",
+   "book_tokens": 174369,
+   "start_token": 39879,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "history/00044.txt",
+   "genre": "history",
+   "book": "0833IbnJazari.ZahrFaih",
+   "version": "0833IbnJazari.ZahrFaih.JK010408-ara1",
+   "subject": "كتب التراجم التاريخية",
+   "book_tokens": 23283,
+   "start_token": 15122,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00045.txt",
+   "genre": "history",
+   "book": "0845Maqrizi.Bayan",
+   "version": "0845Maqrizi.Bayan.JK010319-ara1",
+   "subject": "تواريخ البلدان والعوائل كتب التاريخ",
+   "book_tokens": 31522,
+   "start_token": 21043,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "history/00046.txt",
+   "genre": "history",
+   "book": "0851IbnQadiShuhba.TabaqatShaficiyya",
+   "version": "0851IbnQadiShuhba.TabaqatShaficiyya.Shamela0006736-ara1",
+   "subject": "التراجم والطبقات",
+   "book_tokens": 117601,
+   "start_token": 17501,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "history/00047.txt",
+   "genre": "history",
+   "book": "0852SirajDinIbnWardi.KharidatCajaib",
+   "version": "0852SirajDinIbnWardi.KharidatCajaib.Shamela0003298-ara1",
+   "subject": "البلدان والجغرافيا والرحلات",
+   "book_tokens": 74799,
+   "start_token": 52834,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00048.txt",
+   "genre": "history",
+   "book": "0874IbnTaghribirdi.NujumZahira",
+   "version": "0874IbnTaghribirdi.NujumZahira.JK001330-ara1.mARkdown",
+   "subject": "تواريخ البلدان تواريخ البلدان والعوائل كتب التاريخ",
+   "book_tokens": 1122581,
+   "start_token": 581107,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00049.txt",
+   "genre": "history",
+   "book": "0893CamiriHaradi.BahjatMahafil",
+   "version": "0893CamiriHaradi.BahjatMahafil.Shamela0009780-ara1",
+   "subject": "السيرة والشمائل",
+   "book_tokens": 400360,
+   "start_token": 232097,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "history/00050.txt",
+   "genre": "history",
+   "book": "0905Basrawi.Tarikh",
+   "version": "0905Basrawi.Tarikh.JK000400-ara1",
+   "subject": "تواريخ البلدان تواريخ البلدان والعوائل كتب التاريخ",
+   "book_tokens": 39273,
+   "start_token": 8438,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00051.txt",
+   "genre": "history",
+   "book": "1016MuhibbDinHamawi.HadiAzcan",
+   "version": "1016MuhibbDinHamawi.HadiAzcan.Shamela0000476-ara1",
+   "subject": "البلدان والجغرافيا والرحلات مرقم آليا",
+   "book_tokens": 17345,
+   "start_token": 9905,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00052.txt",
+   "genre": "history",
+   "book": "1070MuhammadKibrit.RihlatShita",
+   "version": "1070MuhammadKibrit.RihlatShita.Shamela0037345-ara1.completed",
+   "subject": "البلدان والجغرافيا والرحلات",
+   "book_tokens": 50208,
+   "start_token": 27242,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "history/00053.txt",
+   "genre": "history",
+   "book": "1111CabdMalikCasimi.SamtNujum",
+   "version": "1111CabdMalikCasimi.SamtNujum.JK003503-ara1",
+   "subject": "التاريخ العام التواريخ العامة كتب التاريخ",
+   "book_tokens": 590916,
+   "start_token": 365119,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "history/00054.txt",
+   "genre": "history",
+   "book": "1126MuhammadHanbali.Mashyakha",
+   "version": "1126MuhammadHanbali.Mashyakha.Shamela0000202-ara1.completed",
+   "subject": "التراجم والطبقات مرقم آليا",
+   "book_tokens": 14553,
+   "start_token": 6594,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00055.txt",
+   "genre": "history",
+   "book": "1175AhmadBudayri.HawadithDimashq",
+   "version": "1175AhmadBudayri.HawadithDimashq.JK010404-ara1.completed",
+   "subject": "تواريخ البلدان والعوائل كتب التاريخ",
+   "book_tokens": 32587,
+   "start_token": 8932,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00056.txt",
+   "genre": "history",
+   "book": "1206Muradi.SilkDurar",
+   "version": "1206Muradi.SilkDurar.Shamela0009607-ara1.mARkdown",
+   "subject": "التراجم والطبقات",
+   "book_tokens": 356774,
+   "start_token": 161129,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00057.txt",
+   "genre": "history",
+   "book": "1232IbnKhatibCumari.RawdaFayha",
+   "version": "1232IbnKhatibCumari.RawdaFayha.Shamela0005455-ara1.completed",
+   "subject": "التراجم والطبقات مرقم آليا",
+   "book_tokens": 62932,
+   "start_token": 53683,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "history/00058.txt",
+   "genre": "history",
+   "book": "1246IbnHamadBassam.DurarMafakhir",
+   "version": "1246IbnHamadBassam.DurarMafakhir.JK010410-ara1",
+   "subject": "كتب التراجم التاريخية",
+   "book_tokens": 9883,
+   "start_token": 3432,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00059.txt",
+   "genre": "history",
+   "book": "1320MuhammadHusaynIsbahani.AnwarQudsiyya",
+   "version": "1320MuhammadHusaynIsbahani.AnwarQudsiyya.Shia003758-ara1",
+   "subject": "مصادر سيرة النبي والائمة",
+   "book_tokens": 18570,
+   "start_token": 3346,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00060.txt",
+   "genre": "history",
+   "book": "1346CabdQadirBadran.Munadama",
+   "version": "1346CabdQadirBadran.Munadama.JK000964-ara1",
+   "subject": "أخرى كتب التاريخ موضوعات تاريخية",
+   "book_tokens": 110084,
+   "start_token": 71694,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00061.txt",
+   "genre": "history",
+   "book": "1346LuisShikhuYasuci.ShucaraNasraniyya",
+   "version": "1346LuisShikhuYasuci.ShucaraNasraniyya.Shamela0021525-ara1.completed",
+   "subject": "التراجم والطبقات",
+   "book_tokens": 258683,
+   "start_token": 202421,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "history/00062.txt",
+   "genre": "history",
+   "book": "1351IbnHusaynGhazzi.NahrDhahab",
+   "version": "1351IbnHusaynGhazzi.NahrDhahab.Shamela0011788-ara1.completed",
+   "subject": "البلدان والجغرافيا والرحلات",
+   "book_tokens": 401181,
+   "start_token": 184637,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00063.txt",
+   "genre": "history",
+   "book": "1373AbuYaclaZuwawi.TarikhZuwawa",
+   "version": "1373AbuYaclaZuwawi.TarikhZuwawa.Shamela0115130-ara1",
+   "subject": "التاريخ",
+   "book_tokens": 18208,
+   "start_token": 10663,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "history/00064.txt",
+   "genre": "history",
+   "book": "1389AghaBuzurgTihrani.TASHNawabighRuwat",
+   "version": "1389AghaBuzurgTihrani.TASHNawabighRuwat.JK001204-ara1.completed",
+   "subject": "الطبقات والتراجم الطبقات والوفيات كتب التاريخ",
+   "book_tokens": 81735,
+   "start_token": 61636,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "history/00065.txt",
+   "genre": "history",
+   "book": "1408CumarKahhala.MucjamMuallifin",
+   "version": "1408CumarKahhala.MucjamMuallifin.Shamela0003901-ara1",
+   "subject": "التراجم والطبقات",
+   "book_tokens": 850285,
+   "start_token": 148946,
+   "overlap_8gram_share": 0.0156
+  },
+  {
+   "file": "history/00066.txt",
+   "genre": "history",
+   "book": "1432YahyaKhashshab.SafarNamah",
+   "version": "1432YahyaKhashshab.SafarNamah.JK000392-ara1",
+   "subject": "أخرى كتب التاريخ موضوعات تاريخية",
+   "book_tokens": 27400,
+   "start_token": 20106,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "history/00067.txt",
+   "genre": "history",
+   "book": "1450Multiple.MawsucaMujazaFiTarikhIslami",
+   "version": "1450Multiple.MawsucaMujazaFiTarikhIslami.Shamela0036578-ara1",
+   "subject": "التاريخ مرقم آليا",
+   "book_tokens": 657049,
+   "start_token": 554603,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00000.txt",
+   "genre": "tafsir",
+   "book": "0104MujahidIbnJabr.Tafsir",
+   "version": "0104MujahidIbnJabr.Tafsir.JK000459-ara1",
+   "subject": "التفاسير كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 76236,
+   "start_token": 44404,
+   "overlap_8gram_share": 0.0455
+  },
+  {
+   "file": "tafsir/00001.txt",
+   "genre": "tafsir",
+   "book": "0209AbuCubayda.MajazQuran",
+   "version": "0209AbuCubayda.MajazQuran.JK010146-ara1",
+   "subject": "علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 63288,
+   "start_token": 43498,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "tafsir/00002.txt",
+   "genre": "tafsir",
+   "book": "0211CabdRazzaqSancani.Tafsir",
+   "version": "0211CabdRazzaqSancani.Tafsir.JK000435-ara1",
+   "subject": "التفاسير التفسير بالمأثور كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 127171,
+   "start_token": 64573,
+   "overlap_8gram_share": 0.0437
+  },
+  {
+   "file": "tafsir/00003.txt",
+   "genre": "tafsir",
+   "book": "0320IbnMascudCayyashi.Tafsir",
+   "version": "0320IbnMascudCayyashi.Tafsir.Shia002335Vols-ara1",
+   "subject": "مصادر التفسير عند الشيعة",
+   "book_tokens": 213121,
+   "start_token": 164335,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "tafsir/00004.txt",
+   "genre": "tafsir",
+   "book": "0324IbnMujahid.SabcaFiQiraat",
+   "version": "0324IbnMujahid.SabcaFiQiraat.JK000912-ara1",
+   "subject": "القراءات علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 78970,
+   "start_token": 31075,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00005.txt",
+   "genre": "tafsir",
+   "book": "0327IbnAbiHatimRazi.Tafsir",
+   "version": "0327IbnAbiHatimRazi.Tafsir.JK006474-ara1",
+   "subject": "التفاسير التفسير بالمأثور كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 791335,
+   "start_token": 510845,
+   "overlap_8gram_share": 0.0053
+  },
+  {
+   "file": "tafsir/00006.txt",
+   "genre": "tafsir",
+   "book": "0338AbuJacfarNahhas.IcrabQuran",
+   "version": "0338AbuJacfarNahhas.IcrabQuran.JK001417-ara1",
+   "subject": "إعراب القرآن الإعراب التطبيقي علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 318422,
+   "start_token": 60259,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "tafsir/00007.txt",
+   "genre": "tafsir",
+   "book": "0352IbnIbrahimKufi.Tafsir",
+   "version": "0352IbnIbrahimKufi.Tafsir.Shia002339-ara1",
+   "subject": "مصادر التفسير عند الشيعة",
+   "book_tokens": 163826,
+   "start_token": 137069,
+   "overlap_8gram_share": 0.0415
+  },
+  {
+   "file": "tafsir/00008.txt",
+   "genre": "tafsir",
+   "book": "0370AbuMansurAzhari.MacaniQiraat",
+   "version": "0370AbuMansurAzhari.MacaniQiraat.Shamela0008229-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 93417,
+   "start_token": 12542,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "tafsir/00009.txt",
+   "genre": "tafsir",
+   "book": "0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca",
+   "version": "0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.JK000461-ara1",
+   "subject": "القراءات علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 64118,
+   "start_token": 46471,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "tafsir/00010.txt",
+   "genre": "tafsir",
+   "book": "0370IbnCaliJassas.AhkamQuran",
+   "version": "0370IbnCaliJassas.AhkamQuran.JK000871-ara1",
+   "subject": "أحكام القرآن أحكام القرآن وغريبه التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 743410,
+   "start_token": 150706,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00011.txt",
+   "genre": "tafsir",
+   "book": "0373AbuLaythSamarqandi.BahrCulum",
+   "version": "0373AbuLaythSamarqandi.BahrCulum.JK001471-ara1",
+   "subject": "التفاسير كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 584587,
+   "start_token": 160398,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "tafsir/00012.txt",
+   "genre": "tafsir",
+   "book": "0377IbnAhmadFarisi.HujjaLiQurraSabca",
+   "version": "0377IbnAhmadFarisi.HujjaLiQurraSabca.Shamela0035101-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 380764,
+   "start_token": 165994,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "tafsir/00013.txt",
+   "genre": "tafsir",
+   "book": "0392IbnJinniMawsili.MuhtasabFiTabyin",
+   "version": "0392IbnJinniMawsili.MuhtasabFiTabyin.Shamela0008660-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 142116,
+   "start_token": 42971,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00014.txt",
+   "genre": "tafsir",
+   "book": "0395AbuHilalCaskari.WujuhWaNazair",
+   "version": "0395AbuHilalCaskari.WujuhWaNazair.Shamela0037586-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 67085,
+   "start_token": 51216,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "tafsir/00015.txt",
+   "genre": "tafsir",
+   "book": "0403AbuBakrBaqillani.IntisarQuran",
+   "version": "0403AbuBakrBaqillani.IntisarQuran.Shamela0001397-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 169100,
+   "start_token": 83041,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "tafsir/00016.txt",
+   "genre": "tafsir",
+   "book": "0403IbnZanjala.HujjatQiraat",
+   "version": "0403IbnZanjala.HujjatQiraat.JK000875-ara1",
+   "subject": "القراءات علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 105864,
+   "start_token": 13126,
+   "overlap_8gram_share": 0.026
+  },
+  {
+   "file": "tafsir/00017.txt",
+   "genre": "tafsir",
+   "book": "0406SharifRadi.HaqaiqTawil",
+   "version": "0406SharifRadi.HaqaiqTawil.Shia002340-ara1",
+   "subject": "مصادر التفسير عند الشيعة",
+   "book_tokens": 65236,
+   "start_token": 16509,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "tafsir/00018.txt",
+   "genre": "tafsir",
+   "book": "0412Sulami.Tafsir",
+   "version": "0412Sulami.Tafsir.JK007094-ara1",
+   "subject": "التفاسير كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 200490,
+   "start_token": 50073,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "tafsir/00019.txt",
+   "genre": "tafsir",
+   "book": "0437MakkiIbnHammushQaysi.MushkilIcrabQuran",
+   "version": "0437MakkiIbnHammushQaysi.MushkilIcrabQuran.JK000445-ara1",
+   "subject": "إعراب القرآن علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 116014,
+   "start_token": 36843,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00020.txt",
+   "genre": "tafsir",
+   "book": "0444AbuCamrDani.BayanFiCaddAyyQuran",
+   "version": "0444AbuCamrDani.BayanFiCaddAyyQuran.JK001013-ara1",
+   "subject": "علوم القرآن كتب التفاسير وعلوم القرآن مواضيع في علوم القرآن",
+   "book_tokens": 43953,
+   "start_token": 10983,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00021.txt",
+   "genre": "tafsir",
+   "book": "0444AbuCamrDani.MuhkamFiNaqtMasahif",
+   "version": "0444AbuCamrDani.MuhkamFiNaqtMasahif.JK000438-ara1",
+   "subject": "علوم القرآن كتب التفاسير وعلوم القرآن مواضيع في علوم القرآن",
+   "book_tokens": 34134,
+   "start_token": 13120,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00022.txt",
+   "genre": "tafsir",
+   "book": "0444AbuCamrDani.MuktafiFiWaqf",
+   "version": "0444AbuCamrDani.MuktafiFiWaqf.Shamela0026461-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 44262,
+   "start_token": 19334,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "tafsir/00023.txt",
+   "genre": "tafsir",
+   "book": "0455IbnKhalafSaraqusti.CunwanFiQiraatSabca",
+   "version": "0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.JK009227-ara1",
+   "subject": "علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 18890,
+   "start_token": 5955,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "tafsir/00024.txt",
+   "genre": "tafsir",
+   "book": "0465IbnCaliMaghribi.KamilFiQiraat",
+   "version": "0465IbnCaliMaghribi.KamilFiQiraat.Shamela0036957-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 145950,
+   "start_token": 114833,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00025.txt",
+   "genre": "tafsir",
+   "book": "0468IbnAhmadWahidiNaysaburi.WajizFiTafsir",
+   "version": "0468IbnAhmadWahidiNaysaburi.WajizFiTafsir.JK000462-ara1",
+   "subject": "التفاسير كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 169109,
+   "start_token": 132837,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "tafsir/00026.txt",
+   "genre": "tafsir",
+   "book": "0479IbnFaddalQayruwani.NukatFiQuran",
+   "version": "0479IbnFaddalQayruwani.NukatFiQuran.Shamela0009066-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 88230,
+   "start_token": 13632,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "tafsir/00027.txt",
+   "genre": "tafsir",
+   "book": "0489IbnMuhammadSamcani.TafsirQuran",
+   "version": "0489IbnMuhammadSamcani.TafsirQuran.JK006476-ara1",
+   "subject": "التفاسير كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 601304,
+   "start_token": 200144,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "tafsir/00028.txt",
+   "genre": "tafsir",
+   "book": "0502RaghibIsbahani.Tafsir",
+   "version": "0502RaghibIsbahani.Tafsir.Shamela0009231-ara1",
+   "subject": "التفاسير",
+   "book_tokens": 251150,
+   "start_token": 194908,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "tafsir/00029.txt",
+   "genre": "tafsir",
+   "book": "0505IbnHamzaTajQurraKirmani.AsrarTikrar",
+   "version": "0505IbnHamzaTajQurraKirmani.AsrarTikrar.JK000463-ara1",
+   "subject": "علوم القرآن كتب التفاسير وعلوم القرآن مواضيع في علوم القرآن",
+   "book_tokens": 32602,
+   "start_token": 18733,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00030.txt",
+   "genre": "tafsir",
+   "book": "0535QawwamSunna.IcrabQuran",
+   "version": "0535QawwamSunna.IcrabQuran.Shamela0036506-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 86355,
+   "start_token": 62476,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "tafsir/00031.txt",
+   "genre": "tafsir",
+   "book": "0540IbnBadhish.IqnacFiQiraat",
+   "version": "0540IbnBadhish.IqnacFiQiraat.Shamela0010017-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 78299,
+   "start_token": 65119,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "tafsir/00032.txt",
+   "genre": "tafsir",
+   "book": "0543IbnHusaynBaquliIsbahani.IcrabQuran",
+   "version": "0543IbnHusaynBaquliIsbahani.IcrabQuran.Shamela0023585-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 151672,
+   "start_token": 76704,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "tafsir/00033.txt",
+   "genre": "tafsir",
+   "book": "0553BayanHaqqNaysaburi.BahirBurhan",
+   "version": "0553BayanHaqqNaysaburi.BahirBurhan.Shamela0037538-ara1",
+   "subject": "التفاسير",
+   "book_tokens": 82352,
+   "start_token": 12940,
+   "overlap_8gram_share": 0.0466
+  },
+  {
+   "file": "tafsir/00034.txt",
+   "genre": "tafsir",
+   "book": "0573IbnHibatAllahQutbDinRawandi.FiqhQuran",
+   "version": "0573IbnHibatAllahQutbDinRawandi.FiqhQuran.Shia002369Vols-ara1",
+   "subject": "مصادر التفسير عند الشيعة",
+   "book_tokens": 167569,
+   "start_token": 137229,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "tafsir/00035.txt",
+   "genre": "tafsir",
+   "book": "0597IbnJawzi.FununAfnan",
+   "version": "0597IbnJawzi.FununAfnan.Shamela0001402-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 24907,
+   "start_token": 6796,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00036.txt",
+   "genre": "tafsir",
+   "book": "0597IbnJawzi.TadhkiratArib",
+   "version": "0597IbnJawzi.TadhkiratArib.Shamela0010450-ara1",
+   "subject": "التفاسير",
+   "book_tokens": 47076,
+   "start_token": 37592,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "tafsir/00037.txt",
+   "genre": "tafsir",
+   "book": "0597IbnJawzi.ZadMasir",
+   "version": "0597IbnJawzi.ZadMasir.JK000791-ara1",
+   "subject": "أحكام القرآن التفاسير كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 737915,
+   "start_token": 579045,
+   "overlap_8gram_share": 0.0363
+  },
+  {
+   "file": "tafsir/00038.txt",
+   "genre": "tafsir",
+   "book": "0606FakhrDinRazi.MafatihGhayb",
+   "version": "0606FakhrDinRazi.MafatihGhayb.JK006478-ara1",
+   "subject": "التفاسير كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 2900962,
+   "start_token": 1218577,
+   "overlap_8gram_share": 0.0104
+  },
+  {
+   "file": "tafsir/00039.txt",
+   "genre": "tafsir",
+   "book": "0638IbnCarabi.Tafsir",
+   "version": "0638IbnCarabi.Tafsir.Shia002611Vols-ara1",
+   "subject": "مصادر التفسير عند السنة",
+   "book_tokens": 213994,
+   "start_token": 60079,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00040.txt",
+   "genre": "tafsir",
+   "book": "0708IbnIbrahimAbuJacfarGharnati.MalakTawilQatic",
+   "version": "0708IbnIbrahimAbuJacfarGharnati.MalakTawilQatic.Shamela0001419-ara1",
+   "subject": "التفاسير",
+   "book_tokens": 169437,
+   "start_token": 91194,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00041.txt",
+   "genre": "tafsir",
+   "book": "0710IbnAhmadHafizDinNasafi.Tafsir",
+   "version": "0710IbnAhmadHafizDinNasafi.Tafsir.JK000876-ara1",
+   "subject": "التفاسير كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 479624,
+   "start_token": 403543,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00042.txt",
+   "genre": "tafsir",
+   "book": "0741IbnAhmadGharnatiKalbi.TashilLiCulumTanzil",
+   "version": "0741IbnAhmadGharnatiKalbi.TashilLiCulumTanzil.JK001480-ara1",
+   "subject": "التفاسير كتب التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 316587,
+   "start_token": 77139,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "tafsir/00043.txt",
+   "genre": "tafsir",
+   "book": "0742IbnMuhammadBurhanDinSafaqsi.MajidFiIcrab",
+   "version": "0742IbnMuhammadBurhanDinSafaqsi.MajidFiIcrab.Shamela0095571-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 5892,
+   "start_token": 1206,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00044.txt",
+   "genre": "tafsir",
+   "book": "0756IbnYusufSaminHalabi.DurrMasun",
+   "version": "0756IbnYusufSaminHalabi.DurrMasun.JK012048-ara1",
+   "subject": "التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 5780,
+   "start_token": 1006,
+   "overlap_8gram_share": 0.0055
+  },
+  {
+   "file": "tafsir/00045.txt",
+   "genre": "tafsir",
+   "book": "0779IbnYusufAndalusiGharnati.TuhfatAqran",
+   "version": "0779IbnYusufAndalusiGharnati.TuhfatAqran.Shamela0001396-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 20887,
+   "start_token": 9925,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00046.txt",
+   "genre": "tafsir",
+   "book": "0794BadrDinZarkashi.BurhanFiCulumQuran",
+   "version": "0794BadrDinZarkashi.BurhanFiCulumQuran.JK000162-ara1",
+   "subject": "علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 318228,
+   "start_token": 260966,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "tafsir/00047.txt",
+   "genre": "tafsir",
+   "book": "0803IbnCarafaWarghami.Tafsir",
+   "version": "0803IbnCarafaWarghami.Tafsir.JK009258-ara1",
+   "subject": "التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 99777,
+   "start_token": 39407,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "tafsir/00048.txt",
+   "genre": "tafsir",
+   "book": "0816IbnMuhammadSharifJurjani.HashiyaCalaKashshaf",
+   "version": "0816IbnMuhammadSharifJurjani.HashiyaCalaKashshaf.Shia002351-ara1",
+   "subject": "مصادر التفسير عند الشيعة",
+   "book_tokens": 101535,
+   "start_token": 70067,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "tafsir/00049.txt",
+   "genre": "tafsir",
+   "book": "0830IbnMuhammadBasiliTunisi.TaqyidKabir",
+   "version": "0830IbnMuhammadBasiliTunisi.TaqyidKabir.Shamela0095565-ara1",
+   "subject": "التفاسير",
+   "book_tokens": 41287,
+   "start_token": 31428,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00050.txt",
+   "genre": "tafsir",
+   "book": "0833IbnJazari.MatnTayyibatNashr",
+   "version": "0833IbnJazari.MatnTayyibatNashr.Shamela0007795-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 10688,
+   "start_token": 9380,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "tafsir/00051.txt",
+   "genre": "tafsir",
+   "book": "0833IbnJazari.TamhidFiCulumTajwid",
+   "version": "0833IbnJazari.TamhidFiCulumTajwid.Shamela0008194-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 21952,
+   "start_token": 2861,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "tafsir/00052.txt",
+   "genre": "tafsir",
+   "book": "0880IbnCadilHanbali.LubabFiCulumKitab",
+   "version": "0880IbnCadilHanbali.LubabFiCulumKitab.JK009266-ara1",
+   "subject": "التفاسير كتب التفاسير وعلوم القرآن",
+   "book_tokens": 2900262,
+   "start_token": 1993795,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "tafsir/00053.txt",
+   "genre": "tafsir",
+   "book": "0911Suyuti.MuctarakAqran",
+   "version": "0911Suyuti.MuctarakAqran.Shamela0001417-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 350915,
+   "start_token": 301825,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00054.txt",
+   "genre": "tafsir",
+   "book": "0911Suyuti.MufhimatAqran",
+   "version": "0911Suyuti.MufhimatAqran.JK009252-ara1",
+   "subject": "علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 15982,
+   "start_token": 5271,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00055.txt",
+   "genre": "tafsir",
+   "book": "0920IbnMahmudNakhjawani.FawatihIlahiyya",
+   "version": "0920IbnMahmudNakhjawani.FawatihIlahiyya.Shamela0023624-ara1",
+   "subject": "التفاسير",
+   "book_tokens": 541913,
+   "start_token": 220404,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00056.txt",
+   "genre": "tafsir",
+   "book": "0926ZakariyyaAnsari.IcrabQuran",
+   "version": "0926ZakariyyaAnsari.IcrabQuran.Shamela0012753-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 59184,
+   "start_token": 34270,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "tafsir/00057.txt",
+   "genre": "tafsir",
+   "book": "0926ZakariyyaAnsari.MaqsidLiTalkhis",
+   "version": "0926ZakariyyaAnsari.MaqsidLiTalkhis.JK009295-ara1",
+   "subject": "علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 44963,
+   "start_token": 8127,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00058.txt",
+   "genre": "tafsir",
+   "book": "0977KhatibShirbini.SirajMunir",
+   "version": "0977KhatibShirbini.SirajMunir.Shamela0001466-ara1",
+   "subject": "التفاسير",
+   "book_tokens": 1266540,
+   "start_token": 483371,
+   "overlap_8gram_share": 0.0155
+  },
+  {
+   "file": "tafsir/00059.txt",
+   "genre": "tafsir",
+   "book": "1090IbnCabdWahidAndalusiFasi.TanbihKhillan",
+   "version": "1090IbnCabdWahidAndalusiFasi.TanbihKhillan.Shamela0010011-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 8021,
+   "start_token": 4682,
+   "overlap_8gram_share": 0.0259
+  },
+  {
+   "file": "tafsir/00060.txt",
+   "genre": "tafsir",
+   "book": "1091MuhammadMuhsinFaydKashani.TafsirSafi",
+   "version": "1091MuhammadMuhsinFaydKashani.TafsirSafi.Shia002382Vols-ara1",
+   "subject": "مصادر التفسير عند الشيعة",
+   "book_tokens": 768836,
+   "start_token": 617429,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "tafsir/00061.txt",
+   "genre": "tafsir",
+   "book": "1112IbnJumcaHuwayzi.TafsirNurThaqalayn",
+   "version": "1112IbnJumcaHuwayzi.TafsirNurThaqalayn.Shia002389Vols-ara1",
+   "subject": "مصادر التفسير عند الشيعة",
+   "book_tokens": 1004718,
+   "start_token": 726376,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00062.txt",
+   "genre": "tafsir",
+   "book": "1117IbnMuhammadSharafDinDimyatti.IthafFudalaBashar",
+   "version": "1117IbnMuhammadSharafDinDimyatti.IthafFudalaBashar.JK001080-ara1",
+   "subject": "القراءات علوم القرآن كتب التفاسير وعلوم القرآن",
+   "book_tokens": 186806,
+   "start_token": 78329,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "tafsir/00063.txt",
+   "genre": "tafsir",
+   "book": "1118IbnMuhammadNuriSafaqsi.TanbihGhafilin",
+   "version": "1118IbnMuhammadNuriSafaqsi.TanbihGhafilin.Shamela0010929-ara1",
+   "subject": "علوم القرآن",
+   "book_tokens": 33267,
+   "start_token": 5008,
+   "overlap_8gram_share": 0.0207
+  },
+  {
+   "file": "tafsir/00064.txt",
+   "genre": "tafsir",
+   "book": "1127IsmacilHaqqiBurusawi.RuhBayan",
+   "version": "1127IsmacilHaqqiBurusawi.RuhBayan.Shamela0023612-ara1",
+   "subject": "التفاسير",
+   "book_tokens": 2419313,
+   "start_token": 1120176,
+   "overlap_8gram_share": 0.0052
+  },
+  {
+   "file": "tafsir/00065.txt",
+   "genre": "tafsir",
+   "book": "1316IbnCumarBantaniJawi.MarahLabid",
+   "version": "1316IbnCumarBantaniJawi.MarahLabid.Shamela0022769-ara1",
+   "subject": "التفاسير",
+   "book_tokens": 537816,
+   "start_token": 326589,
+   "overlap_8gram_share": 0.0311
+  },
+  {
+   "file": "tafsir/00066.txt",
+   "genre": "tafsir",
+   "book": "1450CabdKarimKhudayr.SharhMuqaddimatTafsirSuyuti",
+   "version": "1450CabdKarimKhudayr.SharhMuqaddimatTafsirSuyuti.Shamela0025851-ara1",
+   "subject": "علوم القرآن مرقم آليا",
+   "book_tokens": 29749,
+   "start_token": 22730,
+   "overlap_8gram_share": 0.0
+  },
+  {
+   "file": "tafsir/00067.txt",
+   "genre": "tafsir",
+   "book": "1450CabdKarimKhudayr.TacliqCalaTafsirJalalayn",
+   "version": "1450CabdKarimKhudayr.TacliqCalaTafsirJalalayn.Shamela0023842-ara1",
+   "subject": "التفاسير مرقم آليا",
+   "book_tokens": 195827,
+   "start_token": 173613,
+   "overlap_8gram_share": 0.0
+  }
+ ]
+}

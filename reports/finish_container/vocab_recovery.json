@@ -1,0 +1,101 @@
+{
+  "reference": "models_c/retrained_from_scratch.model.kv",
+  "reference_vocabulary": 172927,
+  "pool": 50000,
+  "models": {
+    "per_increment": {
+      "top5000_jaccard@10": 0.42536775048137276,
+      "top5000_aligned_cosine": 0.8295410088569249,
+      "vocabulary": 135224,
+      "in_reference": 135224,
+      "recall": 0.782,
+      "missing": 37703,
+      "not_in_reference": 0,
+      "retained_words": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.10079043526133309,
+        "jaccard@10_p05": 0.0,
+        "jaccard@10_median": 0.05263157894736842
+      }
+    },
+    "cumulative": {
+      "top5000_jaccard@10": 0.41870214252551713,
+      "top5000_aligned_cosine": 0.8229250454375778,
+      "vocabulary": 172927,
+      "in_reference": 172927,
+      "recall": 1.0,
+      "missing": 0,
+      "not_in_reference": 0,
+      "retained_words": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.10108243469636657,
+        "jaccard@10_p05": 0.0,
+        "jaccard@10_median": 0.05263157894736842
+      },
+      "recovered_count": 37703,
+      "recovered_words": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.017173458722220328,
+        "jaccard@10_p05": 0.0,
+        "jaccard@10_median": 0.0
+      }
+    },
+    "cumulative_replay": {
+      "top5000_jaccard@10": 0.46032467336584976,
+      "top5000_aligned_cosine": 0.8424467841297825,
+      "vocabulary": 172927,
+      "in_reference": 172927,
+      "recall": 1.0,
+      "missing": 0,
+      "not_in_reference": 0,
+      "retained_words": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.1148657177188137,
+        "jaccard@10_p05": 0.0,
+        "jaccard@10_median": 0.05263157894736842
+      },
+      "recovered_count": 37703,
+      "recovered_words": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.0322275678741623,
+        "jaccard@10_p05": 0.0,
+        "jaccard@10_median": 0.0
+      }
+    },
+    "reference_other_seed": {
+      "top5000_jaccard@10": 0.7447567432567433,
+      "top5000_aligned_cosine": 0.9283343366261879,
+      "vocabulary": 172927,
+      "in_reference": 172927,
+      "recall": 1.0,
+      "missing": 0,
+      "not_in_reference": 0,
+      "retained_words": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.41889313924809285,
+        "jaccard@10_p05": 0.17647058823529413,
+        "jaccard@10_median": 0.42857142857142855
+      },
+      "recovered_count": 37703,
+      "recovered_words": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.3548996692677807,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    },
+    "no_update": {
+      "vocabulary": 114515,
+      "recall": 0.6622,
+      "top5000_jaccard@10": 0.26453355285924945,
+      "top5000_aligned_cosine": 0.7231827660454077
+    }
+  }
+}

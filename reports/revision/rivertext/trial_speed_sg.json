@@ -1,0 +1,52 @@
+{
+ "library": "rivertext 0.0.2",
+ "torch": "2.15.0+cu132",
+ "threads": 1,
+ "seed": 42,
+ "model": "ISG",
+ "dim": 300,
+ "batch": 32,
+ "passes": [
+  1
+ ],
+ "setup_seconds": 3.9,
+ "budget_seconds": 120.0,
+ "progress": [
+  {
+   "seconds": 30.0,
+   "lines": 31584,
+   "tokens": 312344,
+   "tokens_per_second": 10407.5,
+   "vocabulary": 63490
+  },
+  {
+   "seconds": 60.1,
+   "lines": 50656,
+   "tokens": 528507,
+   "tokens_per_second": 8799.6,
+   "vocabulary": 96165
+  },
+  {
+   "seconds": 90.1,
+   "lines": 65856,
+   "tokens": 709701,
+   "tokens_per_second": 7879.9,
+   "vocabulary": 117513
+  },
+  {
+   "seconds": 120.0,
+   "lines": 83264,
+   "tokens": 911592,
+   "tokens_per_second": 7594.1,
+   "vocabulary": 138852
+  }
+ ],
+ "stopped_in": "build/lexicon.noshakl.txt",
+ "train_seconds": 120.0,
+ "lines": 83264,
+ "tokens": 911592,
+ "tokens_per_second": 7594.1,
+ "vocabulary": 138852,
+ "finished_all_corpora": false,
+ "empty_batches": 2
+}

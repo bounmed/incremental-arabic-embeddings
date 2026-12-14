@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+.DS_Store
+
+# Payloads stay out: only manifests are versioned.
+logs/
+figures/
+build/*.txt
+build_rev/*.txt
+*.bin
+*.model
+*.kv
+*.npy
+*.gz
+*.zip
+eval/_raw/
+eval/classification_*/*/
+eval/*.txt
+eval/*.tsv

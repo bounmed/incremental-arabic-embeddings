@@ -1,0 +1,31 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "arabemb.train",
+    "--corpus",
+    "build/lexicon_plus_news.noshakl.txt",
+    "--out",
+    "models_rev/scratch/timing.retrain.r3.model",
+    "--architecture",
+    "cbow",
+    "--seed",
+    "42",
+    "--vector-size",
+    "300",
+    "--window",
+    "5",
+    "--min-count",
+    "10",
+    "--negative",
+    "10",
+    "--epochs",
+    "5",
+    "--workers",
+    "1"
+  ],
+  "meta": {},
+  "wall_seconds": 769.9,
+  "cpu_seconds": 792.64,
+  "peak_rss_mb": 597.9
+}

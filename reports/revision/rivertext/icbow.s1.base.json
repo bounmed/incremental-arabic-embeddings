@@ -1,0 +1,130 @@
+{
+ "library": "rivertext 0.0.2",
+ "torch": "2.15.0+cu132",
+ "threads": 1,
+ "seed": 1,
+ "model": "ICBOW",
+ "dim": 300,
+ "batch": 32,
+ "setup_seconds": 4.0,
+ "budget_seconds": 100000.0,
+ "progress": [
+  {
+   "seconds": 30.0,
+   "lines": 104416,
+   "tokens": 1159183,
+   "tokens_per_second": 38628.5,
+   "vocabulary": 163142
+  },
+  {
+   "seconds": 60.0,
+   "lines": 208064,
+   "tokens": 2355933,
+   "tokens_per_second": 39264.2,
+   "vocabulary": 262739
+  },
+  {
+   "seconds": 90.0,
+   "lines": 274752,
+   "tokens": 3316446,
+   "tokens_per_second": 36848.5,
+   "vocabulary": 311183
+  },
+  {
+   "seconds": 120.0,
+   "lines": 349216,
+   "tokens": 4339977,
+   "tokens_per_second": 36163.4,
+   "vocabulary": 343430
+  },
+  {
+   "seconds": 150.0,
+   "lines": 451648,
+   "tokens": 5489376,
+   "tokens_per_second": 36595.2,
+   "vocabulary": 385122
+  },
+  {
+   "seconds": 180.0,
+   "lines": 523552,
+   "tokens": 6502847,
+   "tokens_per_second": 36123.3,
+   "vocabulary": 422671
+  },
+  {
+   "seconds": 210.0,
+   "lines": 566400,
+   "tokens": 7338049,
+   "tokens_per_second": 34941.2,
+   "vocabulary": 451543
+  },
+  {
+   "seconds": 240.0,
+   "lines": 640224,
+   "tokens": 8324684,
+   "tokens_per_second": 34685.5,
+   "vocabulary": 486345
+  },
+  {
+   "seconds": 270.0,
+   "lines": 795648,
+   "tokens": 9671149,
+   "tokens_per_second": 35818.8,
+   "vocabulary": 529013
+  },
+  {
+   "seconds": 300.0,
+   "lines": 921568,
+   "tokens": 10912817,
+   "tokens_per_second": 36375.9,
+   "vocabulary": 547691
+  },
+  {
+   "seconds": 330.0,
+   "lines": 1063360,
+   "tokens": 12231489,
+   "tokens_per_second": 37061.1,
+   "vocabulary": 564649
+  },
+  {
+   "seconds": 360.0,
+   "lines": 1154400,
+   "tokens": 13327949,
+   "tokens_per_second": 37021.8,
+   "vocabulary": 585233
+  },
+  {
+   "seconds": 390.0,
+   "lines": 1274592,
+   "tokens": 14524206,
+   "tokens_per_second": 37240.7,
+   "vocabulary": 627269
+  },
+  {
+   "seconds": 420.0,
+   "lines": 1416096,
+   "tokens": 15817271,
+   "tokens_per_second": 37660.2,
+   "vocabulary": 653124
+  }
+ ],
+ "checkpoints": [
+  {
+   "after": "build/lexicon.noshakl.txt",
+   "prefix": "models_rev/rivertext/icbow.s1.base.v1",
+   "types_saved": 200000,
+   "vocabulary": 656494,
+   "types_with_count_10": 114515,
+   "seconds": 425.1,
+   "tokens": 16000007,
+   "lines": 1435791
+  }
+ ],
+ "train_seconds": 425.1,
+ "lines": 1435791,
+ "tokens": 16000007,
+ "tokens_per_second": 37640.4,
+ "vocabulary": 656494,
+ "finished_all_corpora": true,
+ "empty_batches": 904
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "arabemb/fixedset-report/1",
+  "reference": "models/retrained_from_scratch.model.kv",
+  "base_seed": 42,
+  "k": 10,
+  "fixed_set_size": 4656,
+  "fixed_set": "reference top-5000 types present in version 1; scored words and candidate neighbours",
+  "rows": {
+    "v1_base": {
+      "model": "models/lexicon.noshakl.cbow.model.kv",
+      "jaccard@10_fixed": 0.26784713394620513,
+      "jaccard@10_reference_top5000": null
+    },
+    "increment": {
+      "model": "models_rev/final/chain.cbow.s42.oA.increment.kv",
+      "jaccard@10_fixed": 0.4219270337746248,
+      "jaccard@10_reference_top5000": 0.42547866529755074,
+      "share_of_distance_closed_fixed": 0.32419579852183267
+    },
+    "cumulative": {
+      "model": "models_rev/final/chain.cbow.s42.oA.cumulative.kv",
+      "jaccard@10_fixed": 0.41452878842963736,
+      "jaccard@10_reference_top5000": 0.4187616016078864,
+      "share_of_distance_closed_fixed": 0.3086293290475564
+    },
+    "replay": {
+      "model": "models_rev/final/chain.cbow.s42.oA.replay.kv",
+      "jaccard@10_fixed": 0.4580314584503726,
+      "jaccard@10_reference_top5000": 0.4602870186229319,
+      "share_of_distance_closed_fixed": 0.4001622471044171
+    },
+    "retrained_seed1": {
+      "model": "models/seeds/retrained_from_scratch.seed1.model.kv",
+      "jaccard@10_fixed": 0.7431151680507351,
+      "jaccard@10_reference_top5000": 0.7448582251082252
+    }
+  }
+}

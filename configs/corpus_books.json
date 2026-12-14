@@ -1,0 +1,8 @@
+{
+  "_comment": "Classical book collection alone. Paths relative to `root`, resolved relative to THIS file.",
+  "root": "../..",
+  "sources": [
+    {"name": "books", "genre": "books", "license": "verify-before-release",
+     "paths": ["data/maktabatalfeker/*.txt"]}
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "models": [
+    "models/lexicon.noshakl.cbow.model",
+    "models_c/lexicon.noshakl.cbow.seed1.model.kv",
+    "models_c/lexicon.noshakl.cbow.seed2.model.kv",
+    "models_c/lexicon.noshakl.cbow.seed3.model.kv",
+    "models_c/lexicon.noshakl.cbow.seed4.model.kv"
+  ],
+  "pairs": [
+    {
+      "a": "models/lexicon.noshakl.cbow.model",
+      "b": "models_c/lexicon.noshakl.cbow.seed1.model.kv",
+      "top5000": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9546434117761717,
+        "aligned_cosine_p05": 0.925064669693555,
+        "neighbourhood_jaccard@10_mean": 0.7075690342337402,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      },
+      "whole_vocabulary": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.36540904448149025,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    },
+    {
+      "a": "models/lexicon.noshakl.cbow.model",
+      "b": "models_c/lexicon.noshakl.cbow.seed2.model.kv",
+      "top5000": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9555038261721948,
+        "aligned_cosine_p05": 0.926510442883774,
+        "neighbourhood_jaccard@10_mean": 0.7138638433461963,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      },
+      "whole_vocabulary": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.3700983580231258,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    },
+    {
+      "a": "models/lexicon.noshakl.cbow.model",
+      "b": "models_c/lexicon.noshakl.cbow.seed3.model.kv",
+      "top5000": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9547683372090785,
+        "aligned_cosine_p05": 0.9251259056583266,
+        "neighbourhood_jaccard@10_mean": 0.7088733149203738,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      },
+      "whole_vocabulary": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.3654016452931314,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    },
+    {
+      "a": "models/lexicon.noshakl.cbow.model",
+      "b": "models_c/lexicon.noshakl.cbow.seed4.model.kv",
+      "top5000": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9556204269916554,
+        "aligned_cosine_p05": 0.9265436758035058,
+        "neighbourhood_jaccard@10_mean": 0.7101645981469512,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      },
+      "whole_vocabulary": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.3668242246401689,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    },
+    {
+      "a": "models_c/lexicon.noshakl.cbow.seed1.model.kv",
+      "b": "models_c/lexicon.noshakl.cbow.seed2.model.kv",
+      "top5000": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9553478191525472,
+        "aligned_cosine_p05": 0.9256759129059663,
+        "neighbourhood_jaccard@10_mean": 0.7170381755499404,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      },
+      "whole_vocabulary": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.36580399373588224,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    },
+    {
+      "a": "models_c/lexicon.noshakl.cbow.seed1.model.kv",
+      "b": "models_c/lexicon.noshakl.cbow.seed3.model.kv",
+      "top5000": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9551387290029434,
+        "aligned_cosine_p05": 0.9264721867964488,
+        "neighbourhood_jaccard@10_mean": 0.7128016365986954,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      },
+      "whole_vocabulary": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.3648997826906496,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    },
+    {
+      "a": "models_c/lexicon.noshakl.cbow.seed1.model.kv",
+      "b": "models_c/lexicon.noshakl.cbow.seed4.model.kv",
+      "top5000": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.955168142288877,
+        "aligned_cosine_p05": 0.9255029802803312,
+        "neighbourhood_jaccard@10_mean": 0.7137921904892494,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      },
+      "whole_vocabulary": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.3637931661046212,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    },
+    {
+      "a": "models_c/lexicon.noshakl.cbow.seed2.model.kv",
+      "b": "models_c/lexicon.noshakl.cbow.seed3.model.kv",
+      "top5000": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9550274692691626,
+        "aligned_cosine_p05": 0.9261252203147005,
+        "neighbourhood_jaccard@10_mean": 0.710067354214413,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      },
+      "whole_vocabulary": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.367106890804414,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    },
+    {
+      "a": "models_c/lexicon.noshakl.cbow.seed2.model.kv",
+      "b": "models_c/lexicon.noshakl.cbow.seed4.model.kv",
+      "top5000": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.9555302830137261,
+        "aligned_cosine_p05": 0.9271639756552391,
+        "neighbourhood_jaccard@10_mean": 0.7128189486983605,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      },
+      "whole_vocabulary": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.36820553435212877,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    },
+    {
+      "a": "models_c/lexicon.noshakl.cbow.seed3.model.kv",
+      "b": "models_c/lexicon.noshakl.cbow.seed4.model.kv",
+      "top5000": {
+        "shared_vocabulary": 5000,
+        "new_words": 0,
+        "removed_words": 0,
+        "aligned_cosine_mean": 0.954909202587742,
+        "aligned_cosine_p05": 0.9266676186476513,
+        "neighbourhood_jaccard@10_mean": 0.7113527315821434,
+        "neighbourhood_jaccard@10_p05": 0.42857142857142855
+      },
+      "whole_vocabulary": {
+        "queries": 5000,
+        "pool": 50000,
+        "jaccard@10_mean": 0.363126819912114,
+        "jaccard@10_p05": 0.1111111111111111,
+        "jaccard@10_median": 0.3333333333333333
+      }
+    }
+  ],
+  "jaccard_top5000": {
+    "mean": 0.7118341827780063,
+    "min": 0.7075690342337402,
+    "max": 0.7170381755499404,
+    "std": 0.0027896596695087235,
+    "n": 10
+  },
+  "jaccard_top5000_p05": {
+    "mean": 0.42857142857142855,
+    "min": 0.42857142857142855,
+    "max": 0.42857142857142855,
+    "std": 0.0,
+    "n": 10
+  },
+  "aligned_cosine_top5000": {
+    "mean": 0.9551657647464099,
+    "min": 0.9546434117761717,
+    "max": 0.9556204269916554,
+    "std": 0.00033391753742883796,
+    "n": 10
+  },
+  "jaccard_whole_vocabulary": {
+    "mean": 0.3660669460037726,
+    "min": 0.363126819912114,
+    "max": 0.3700983580231258,
+    "std": 0.0020710193175492715,
+    "n": 10
+  }
+}

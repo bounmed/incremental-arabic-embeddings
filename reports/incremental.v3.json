@@ -1,0 +1,53 @@
+{
+  "model": "models/lexicon.noshakl.cbow.v3.model.kv",
+  "vocabulary_size": 133602,
+  "vector_size": 300,
+  "clitic_variants": {
+    "probes_evaluated": 5,
+    "mean_variant_rate@10": 0.24,
+    "per_probe": {
+      "العلم": {
+        "variants": [
+          "بالعلم",
+          "والعلم",
+          "علمه",
+          "للعلم"
+        ],
+        "rate": 0.4
+      },
+      "الشعر": {
+        "variants": [
+          "شعره",
+          "شعر",
+          "والشعر",
+          "شعرا"
+        ],
+        "rate": 0.4
+      },
+      "المعجم": {
+        "variants": [
+          "والمعجم",
+          "ومعجم",
+          "معجمه"
+        ],
+        "rate": 0.3
+      },
+      "الذكاء": {
+        "variants": [
+          "والذكاء"
+        ],
+        "rate": 0.1
+      },
+      "الحاسوب": {
+        "variants": [],
+        "rate": 0.0
+      }
+    },
+    "note": "conservative lower bound: only unambiguous clitics and the definite article are stripped, never inflectional affixes"
+  },
+  "vocabulary_variants": {
+    "types_examined": 133602,
+    "types_reducible_to_another_type": 70222,
+    "share": 0.5256
+  }
+}

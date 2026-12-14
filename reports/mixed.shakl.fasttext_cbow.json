@@ -1,0 +1,48 @@
+{
+  "model": "models/mixed.shakl.fasttext_cbow.model.kv",
+  "vocabulary_size": 108164,
+  "vector_size": 300,
+  "clitic_variants": {
+    "probes_evaluated": 5,
+    "mean_variant_rate@10": 0.16,
+    "per_probe": {
+      "العلم": {
+        "variants": [
+          "كالعلم",
+          "فالعلم",
+          "العلمي",
+          "وبالعلم",
+          "والعلم"
+        ],
+        "rate": 0.5
+      },
+      "الشعر": {
+        "variants": [
+          "الشعرة",
+          "الشعري"
+        ],
+        "rate": 0.2
+      },
+      "المعجم": {
+        "variants": [
+          "المعجمة"
+        ],
+        "rate": 0.1
+      },
+      "الذكاء": {
+        "variants": [],
+        "rate": 0.0
+      },
+      "الحاسوب": {
+        "variants": [],
+        "rate": 0.0
+      }
+    },
+    "note": "conservative lower bound: only unambiguous clitics and the definite article are stripped, never inflectional affixes"
+  },
+  "vocabulary_variants": {
+    "types_examined": 108164,
+    "types_reducible_to_another_type": 40256,
+    "share": 0.3722
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "output": "build_rev/news.noshakl.txt",
+  "output_sha256": "e8784a0d75c79dbf7ffd84ff29b6c2a26b91df9b0c031ddd1207ba3cc4514774",
+  "preset": "noshakl",
+  "normalizer": {
+    "nfkc": true,
+    "strip_tags": true,
+    "strip_controls": true,
+    "remove_tatweel": true,
+    "remove_diacritics": true,
+    "remove_punctuation": true,
+    "remove_digits": true,
+    "remove_latin": true,
+    "collapse_repeats": true,
+    "normalize_alef": false,
+    "normalize_yeh": false,
+    "normalize_teh_marbuta": false,
+    "min_arabic_ratio": 0.5
+  },
+  "deduplicate": true,
+  "token_budget": 16000000,
+  "budget_mode": "proportional",
+  "budget_seed": 42,
+  "sentences": 522606,
+  "built_by": "arabemb.paired",
+  "elapsed_seconds": 87.75,
+  "pairing": {
+    "decisions_taken_on": "noshakl",
+    "sentences": 522606,
+    "tokens": {
+      "noshakl": 15987479,
+      "shakl": 15989212
+    },
+    "sentences_secondary_filter_would_drop": 7,
+    "tokens_secondary_filter_would_drop": 39,
+    "duplicates_differing_only_in_secondary": 503,
+    "sentences_with_different_token_count": 1145,
+    "secondary_minus_primary_tokens": 1733,
+    "_note": "sentences_secondary_filter_would_drop: accepted sentences whose shakl form fails the Arabic-letter-ratio filter (an independent build drops them from that arm). duplicates_differing_only_in_secondary: sentences removed as duplicates whose shakl form was new (an independent build keeps them in that arm). secondary_minus_primary_tokens: tokens present only in the shakl form, e.g. a stand-alone diacritic."
+  },
+  "tokens": 15987479,
+  "paired_with": "build_rev/news.shakl.txt",
+  "sources": [
+    {
+      "name": "osac",
+      "genre": "news",
+      "license": "OSAC, research use",
+      "files": [
+        "data/corpora/osac-uft8.txt"
+      ],
+      "stats": {
+        "sentences": 410135,
+        "genre": "news",
+        "files_available": 1,
+        "files_used": 1,
+        "token_budget": 12763691,
+        "truncated_mid_file": true,
+        "tokens": 12763701
+      }
+    },
+    {
+      "name": "bbc_arabic",
+      "genre": "news",
+      "license": "OSAC, research use",
+      "files": [
+        "data/corpora/bbc-arabic-utf8.txt"
+      ],
+      "stats": {
+        "sentences": 50505,
+        "genre": "news",
+        "files_available": 1,
+        "files_used": 1,
+        "token_budget": 1509884,
+        "truncated_mid_file": false,
+        "tokens": 1497343
+      }
+    },
+    {
+      "name": "cnn_arabic",
+      "genre": "news",
+      "license": "OSAC, research use",
+      "files": [
+        "data/corpora/cnn-arabic-utf8.txt"
+      ],
+      "stats": {
+        "sentences": 61966,
+        "genre": "news",
+        "files_available": 1,
+        "files_used": 1,
+        "token_budget": 1726424,
+        "truncated_mid_file": true,
+        "tokens": 1726435
+      }
+    }
+  ]
+}

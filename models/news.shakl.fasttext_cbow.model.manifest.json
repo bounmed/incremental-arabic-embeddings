@@ -1,0 +1,43 @@
+{
+  "schema": "arabemb/model-manifest/1",
+  "version": 1,
+  "parent": null,
+  "model_file": "models/news.shakl.fasttext_cbow.model",
+  "train_config": {
+    "architecture": "fasttext_cbow",
+    "vector_size": 300,
+    "window": 5,
+    "min_count": 10,
+    "negative": 10,
+    "hs": 0,
+    "sample": 0.0001,
+    "ns_exponent": 0.75,
+    "alpha": 0.025,
+    "min_alpha": 0.0001,
+    "epochs": 5,
+    "min_n": 2,
+    "max_n": 5,
+    "workers": 1,
+    "seed": 42,
+    "max_final_vocab": null
+  },
+  "deterministic": true,
+  "corpus": {
+    "path": "build/news.shakl.txt",
+    "sha256": "bf03bf73735ab00ebdc68e9a14f0c107e4ef7b7246a4f493207794b351fc2f4c",
+    "limit_sentences": null
+  },
+  "vocabulary": {
+    "size": 88739,
+    "total_train_tokens": 15987567
+  },
+  "environment": {
+    "gensim": "4.4.0",
+    "numpy": "2.4.4",
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-30-generic-x86_64-with-glibc2.39"
+  },
+  "elapsed_seconds": 1110.03,
+  "resumed_from_checkpoint": false,
+  "epochs_completed_before_resume": 0
+}

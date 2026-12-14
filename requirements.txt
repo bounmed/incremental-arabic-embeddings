@@ -1,0 +1,28 @@
+# Pinned for reproducibility. Python >= 3.10.
+#
+# Fixes relative to the previous file:
+#   logging==0.4.9.6   -> removed. `logging` is in the standard library; that
+#                         PyPI package is an abandoned 2005 backport whose
+#                         install can shadow the stdlib module.
+#   sklearn==0.0       -> scikit-learn. The `sklearn` stub package errors out
+#                         on current pip.
+#   argparse==1.4.0    -> removed (standard library since Python 3.2).
+#   torchvision==0.12.0 with torch==1.8.0 -> incompatible pair; torch is no
+#                         longer required at all (see README: the hand-rolled
+#                         PyTorch CBOW is superseded by gensim).
+#   fasttext           -> was used by train.py but never declared.
+
+gensim==4.4.0
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.9
+
+# Optional: correct Arabic glyph shaping in figures. The code degrades
+# gracefully (unshaped labels) if these are absent.
+arabic-reshaper==3.0.0
+python-bidi==0.6.6
+
+# Optional: subword baseline via Facebook's reference implementation.
+# gensim's FastText is used by default and needs no extra dependency.
+# fasttext-wheel==0.9.2

@@ -1,0 +1,364 @@
+{
+  "schema": "arabemb/streams/1",
+  "news": "build/news.noshakl.txt",
+  "base_corpus": "build/lexicon.noshakl.txt",
+  "min_count": 10,
+  "base_vocabulary": 114515,
+  "base_pending_types": 541979,
+  "increments": {
+    "interleaved_1": {
+      "path": "build_rev/stream_interleaved_1.txt",
+      "sentences": 174202,
+      "tokens": 5468264,
+      "types": 267666,
+      "sha256": "0d3413763f440eeff4da9c872ad98d410585990a9816682161c680bd54911bb6"
+    },
+    "interleaved_2": {
+      "path": "build_rev/stream_interleaved_2.txt",
+      "sentences": 174202,
+      "tokens": 5263160,
+      "types": 264148,
+      "sha256": "872a517d7af4bcd8544264df55d8b4c5a3aa7a895e546d5a7f132d585f816ace"
+    },
+    "interleaved_3": {
+      "path": "build_rev/stream_interleaved_3.txt",
+      "sentences": 174202,
+      "tokens": 5256055,
+      "types": 264453,
+      "sha256": "78b3ac07952e23983efada2b774cac8b6a3e59c6ed83a204778c0b3fa74d3bb6"
+    },
+    "blocks_1": {
+      "path": "build_rev/stream_blocks_1.txt",
+      "sentences": 174202,
+      "tokens": 4473688,
+      "types": 224005,
+      "sha256": "c567cba231127b5a3320e771728c60a63e3a9c1d5aa4189ac2c990fdfb356760"
+    },
+    "blocks_2": {
+      "path": "build_rev/stream_blocks_2.txt",
+      "sentences": 174202,
+      "tokens": 5522429,
+      "types": 278052,
+      "sha256": "8eb49895c40b63d37852381aec1a37a66917fa40a8fdbe258248b840c57b514b"
+    },
+    "blocks_3": {
+      "path": "build_rev/stream_blocks_3.txt",
+      "sentences": 174202,
+      "tokens": 5991362,
+      "types": 220973,
+      "sha256": "50719065d0d2dbdf5a2cb87f1735fa4b84000ce6af317764a10e1f71915f7946"
+    }
+  },
+  "controls": {
+    "control_base_1": {
+      "path": "build_rev/control_base_1.txt",
+      "sentences": 478597,
+      "tokens": 5333373,
+      "types": 410845,
+      "sha256": "d23a8d8545dd8e5a83a30612322248eba4270ba741799a3105c22732bc17fffd"
+    },
+    "control_base_2": {
+      "path": "build_rev/control_base_2.txt",
+      "sentences": 478597,
+      "tokens": 5333818,
+      "types": 410262,
+      "sha256": "fe1a5851c856a9fba97e4a218d2fe891d2a7f99c8ea9d97cedca12d00cfbfc96"
+    },
+    "control_base_3": {
+      "path": "build_rev/control_base_3.txt",
+      "sentences": 478597,
+      "tokens": 5332816,
+      "types": 410603,
+      "sha256": "f943f914ff019daa0bec37d03597276bdbacdd0183abe5740c174ffc485579d6"
+    }
+  },
+  "interleaved_equals_submitted_increments": {
+    "increment_1": true,
+    "increment_2": true,
+    "increment_3": true
+  },
+  "difference_between_increments": {
+    "interleaved": {
+      "1_vs_2": {
+        "frequent_type_jaccard": 0.7625,
+        "jensen_shannon_bits": 0.0334
+      },
+      "1_vs_3": {
+        "frequent_type_jaccard": 0.7665,
+        "jensen_shannon_bits": 0.0332
+      },
+      "2_vs_3": {
+        "frequent_type_jaccard": 0.767,
+        "jensen_shannon_bits": 0.0328
+      }
+    },
+    "blocks": {
+      "1_vs_2": {
+        "frequent_type_jaccard": 0.5114,
+        "jensen_shannon_bits": 0.1678
+      },
+      "1_vs_3": {
+        "frequent_type_jaccard": 0.4872,
+        "jensen_shannon_bits": 0.2053
+      },
+      "2_vs_3": {
+        "frequent_type_jaccard": 0.4854,
+        "jensen_shannon_bits": 0.1998
+      }
+    }
+  },
+  "orders": {
+    "A": {
+      "stream": "interleaved",
+      "sequence": [
+        1,
+        2,
+        3
+      ],
+      "increments": [
+        "build_rev/stream_interleaved_1.txt",
+        "build_rev/stream_interleaved_2.txt",
+        "build_rev/stream_interleaved_3.txt"
+      ],
+      "admission": [
+        {
+          "update": 1,
+          "per_increment": {
+            "admitted": 16321,
+            "vocabulary": 130836
+          },
+          "cumulative": {
+            "admitted": 26463,
+            "vocabulary": 140978,
+            "admitted_by_increment_alone": 16321,
+            "admitted_only_by_cumulative_count": 10142,
+            "pending_types_after": 639193
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 0,
+          "gap_cumulative_minus_per_increment": 10142
+        },
+        {
+          "update": 2,
+          "per_increment": {
+            "admitted": 2766,
+            "vocabulary": 133602
+          },
+          "cumulative": {
+            "admitted": 17372,
+            "vocabulary": 158350,
+            "admitted_by_increment_alone": 1754,
+            "admitted_only_by_cumulative_count": 15618,
+            "pending_types_after": 687653
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 1012,
+          "gap_cumulative_minus_per_increment": 24748
+        },
+        {
+          "update": 3,
+          "per_increment": {
+            "admitted": 1622,
+            "vocabulary": 135224
+          },
+          "cumulative": {
+            "admitted": 14577,
+            "vocabulary": 172927,
+            "admitted_by_increment_alone": 219,
+            "admitted_only_by_cumulative_count": 14358,
+            "pending_types_after": 723689
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 1403,
+          "gap_cumulative_minus_per_increment": 37703
+        }
+      ]
+    },
+    "B": {
+      "stream": "interleaved",
+      "sequence": [
+        3,
+        1,
+        2
+      ],
+      "increments": [
+        "build_rev/stream_interleaved_3.txt",
+        "build_rev/stream_interleaved_1.txt",
+        "build_rev/stream_interleaved_2.txt"
+      ],
+      "admission": [
+        {
+          "update": 1,
+          "per_increment": {
+            "admitted": 15468,
+            "vocabulary": 129983
+          },
+          "cumulative": {
+            "admitted": 25656,
+            "vocabulary": 140171,
+            "admitted_by_increment_alone": 15468,
+            "admitted_only_by_cumulative_count": 10188,
+            "pending_types_after": 637097
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 0,
+          "gap_cumulative_minus_per_increment": 10188
+        },
+        {
+          "update": 2,
+          "per_increment": {
+            "admitted": 3464,
+            "vocabulary": 133447
+          },
+          "cumulative": {
+            "admitted": 18302,
+            "vocabulary": 158473,
+            "admitted_by_increment_alone": 2259,
+            "admitted_only_by_cumulative_count": 16043,
+            "pending_types_after": 687295
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 1205,
+          "gap_cumulative_minus_per_increment": 25026
+        },
+        {
+          "update": 3,
+          "per_increment": {
+            "admitted": 1777,
+            "vocabulary": 135224
+          },
+          "cumulative": {
+            "admitted": 14454,
+            "vocabulary": 172927,
+            "admitted_by_increment_alone": 256,
+            "admitted_only_by_cumulative_count": 14198,
+            "pending_types_after": 723689
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 1521,
+          "gap_cumulative_minus_per_increment": 37703
+        }
+      ]
+    },
+    "C": {
+      "stream": "blocks",
+      "sequence": [
+        1,
+        2,
+        3
+      ],
+      "increments": [
+        "build_rev/stream_blocks_1.txt",
+        "build_rev/stream_blocks_2.txt",
+        "build_rev/stream_blocks_3.txt"
+      ],
+      "admission": [
+        {
+          "update": 1,
+          "per_increment": {
+            "admitted": 12133,
+            "vocabulary": 126648
+          },
+          "cumulative": {
+            "admitted": 21139,
+            "vocabulary": 135654,
+            "admitted_by_increment_alone": 12133,
+            "admitted_only_by_cumulative_count": 9006,
+            "pending_types_after": 615851
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 0,
+          "gap_cumulative_minus_per_increment": 9006
+        },
+        {
+          "update": 2,
+          "per_increment": {
+            "admitted": 9118,
+            "vocabulary": 135766
+          },
+          "cumulative": {
+            "admitted": 21453,
+            "vocabulary": 157107,
+            "admitted_by_increment_alone": 7183,
+            "admitted_only_by_cumulative_count": 14270,
+            "pending_types_after": 685052
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 1935,
+          "gap_cumulative_minus_per_increment": 21341
+        },
+        {
+          "update": 3,
+          "per_increment": {
+            "admitted": 7629,
+            "vocabulary": 143395
+          },
+          "cumulative": {
+            "admitted": 15820,
+            "vocabulary": 172927,
+            "admitted_by_increment_alone": 5384,
+            "admitted_only_by_cumulative_count": 10436,
+            "pending_types_after": 723689
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 2245,
+          "gap_cumulative_minus_per_increment": 29532
+        }
+      ]
+    },
+    "D": {
+      "stream": "blocks",
+      "sequence": [
+        3,
+        2,
+        1
+      ],
+      "increments": [
+        "build_rev/stream_blocks_3.txt",
+        "build_rev/stream_blocks_2.txt",
+        "build_rev/stream_blocks_1.txt"
+      ],
+      "admission": [
+        {
+          "update": 1,
+          "per_increment": {
+            "admitted": 17774,
+            "vocabulary": 132289
+          },
+          "cumulative": {
+            "admitted": 25646,
+            "vocabulary": 140161,
+            "admitted_by_increment_alone": 17774,
+            "admitted_only_by_cumulative_count": 7872,
+            "pending_types_after": 618039
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 0,
+          "gap_cumulative_minus_per_increment": 7872
+        },
+        {
+          "update": 2,
+          "per_increment": {
+            "admitted": 7758,
+            "vocabulary": 140047
+          },
+          "cumulative": {
+            "admitted": 20166,
+            "vocabulary": 160327,
+            "admitted_by_increment_alone": 6091,
+            "admitted_only_by_cumulative_count": 14075,
+            "pending_types_after": 687387
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 1667,
+          "gap_cumulative_minus_per_increment": 20280
+        },
+        {
+          "update": 3,
+          "per_increment": {
+            "admitted": 3348,
+            "vocabulary": 143395
+          },
+          "cumulative": {
+            "admitted": 12600,
+            "vocabulary": 172927,
+            "admitted_by_increment_alone": 2050,
+            "admitted_only_by_cumulative_count": 10550,
+            "pending_types_after": 723689
+          },
+          "per_increment_catches_up_on_earlier_cumulative_only": 1298,
+          "gap_cumulative_minus_per_increment": 29532
+        }
+      ]
+    }
+  }
+}

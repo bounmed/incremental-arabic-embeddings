@@ -1,0 +1,27 @@
+{
+  "a": "build_rev/news.noshakl.txt",
+  "b": "build_rev/news.shakl.txt",
+  "lines": 522606,
+  "tokens_a": 15987479,
+  "tokens_b": 15989212,
+  "token_difference": 1733,
+  "lines_where_b_without_diacritics_differs_from_a": 0,
+  "strictly_paired": true,
+  "lines_with_different_token_count": 1145,
+  "tokens_of_b_made_only_of_diacritics": 1733,
+  "lines_carrying_any_diacritic": 157198,
+  "share_of_lines_carrying_any_diacritic": 0.3008,
+  "tokens_of_b_carrying_a_diacritic": 495347,
+  "share_of_tokens_of_b_carrying_a_diacritic": 0.031,
+  "mismatch_examples": [],
+  "independent_build_of_b": {
+    "path": "build/news.shakl.txt",
+    "lines": 522754,
+    "tokens": 15987567,
+    "lines_also_in_paired_b": 522246,
+    "lines_only_in_independent_build": 508,
+    "lines_only_in_paired_b": 360,
+    "share_of_independent_tokens_also_in_paired_b": 0.9994,
+    "share_of_paired_lines_also_in_independent_build": 0.9993
+  }
+}
