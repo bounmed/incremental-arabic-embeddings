@@ -32,7 +32,7 @@ Contact: Mohamed Bouzahir, bouzahir.m@ucd.ac.ma
 |---|---|
 | `reports/revision/summary.md`, `summary.json` | Collated results of the revision runs. Start here. |
 | `reports/revision/audit/` | Pairing of the two diacritization arms, the anchor list (`anchors.txt`), overlap of the sentiment test set with the training text. |
-| `reports/revision/timing/` | Timings of the three update rules and of retraining, three repeats on one machine. |
+| `reports/revision/timing_r3/` | All cost figures of the paper, from one timing session (26 Dec 2026): the three update rules, the six schedules and retraining, three repeats on one machine. `summary.md` and `summary.json` give the means with two clock boundaries; `state.tsv` records the power state, load and speed of every job. Written by `scripts/rev_timing_round3.sh` and `scripts/rev_timing_round3_collect.py`. It replaces the earlier session `reports/revision/timing/` (stage 1 of `scripts/revision.sh`), which is no longer in the tree. |
 | `reports/revision/chains/` | One file per update chain: base seed, stream order, vocabulary rule and schedule; includes the controls and the skip-gram chains. |
 | `reports/revision/grid_pass/`, `eval_grid/`, `grid_finish/` | Item-level evaluation of the grid of models on shared item sets, with the stored predictions and folds of the classification runs. |
 | `reports/revision/eval_draw1/`, `eval_draw2/` | The two additional corpus draws. |

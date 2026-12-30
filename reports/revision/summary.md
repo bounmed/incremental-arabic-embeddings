@@ -29,14 +29,21 @@ Every number is an aggregate of the per-job reports in this folder; `summary.jso
 
 ## Timings on one machine (R1.1)
 
-| protocol | bookkeeping s | training s | total s | relative to increment rule | retraining / this | peak memory MB |
-|---|---|---|---|---|---|---|
-| cumulative | 11.9 ± 0.1 | 226.6 ± 0.4 | 238.5 ± 0.5 | 1.04 | 3.22 | 862 ± 3 |
-| increment | 9.8 ± 0.5 | 219.3 ± 2.2 | 229.1 ± 2.7 | 1.0 | 3.35 | 628 ± 0 |
-| replay | 23.5 ± 0.2 | 361.9 ± 1.4 | 385.4 ± 1.2 | 1.68 | 1.99 | 862 ± 3 |
-| retraining | 13.9 ± 0.1 (scan) | 753.9 ± 0.4 | - | 3.35 | 1 | 598 ± 0 |
+Replaced on 26 Dec 2026 by one session for every cost figure of the paper: `timing_r3/summary.md` and `summary.json` (written by `scripts/rev_timing_round3_collect.py`). Its table:
 
-chain = three updates, bookkeeping (vocabulary scan, count table, replay retrieval) + training; retraining = vocabulary scan + training on the union. Loading and saving models, the one-off count table of the base, and all measurements are excluded from both.
+| rule | rate | epochs | core s | whole s | retraining / core | retraining / whole | peak MB |
+|---|---|---|---|---|---|---|---|
+| increment | 0.005 | 3 | 134.5 ± 6.6 | 137.0 ± 7.2 | 3.23 | 3.18 | 629 |
+| cumulative | 0.005 | 3 | 136.8 ± 0.1 | 159.2 ± 0.1 | 3.17 | 2.73 | 862 |
+| cumulative | 0.005 | 5 | 222.4 ± 0.3 | 244.8 ± 0.3 | 1.95 | 1.78 | 860 |
+| cumulative | 0.01 | 3 | 136.6 ± 0.3 | 159.1 ± 0.3 | 3.18 | 2.74 | 862 |
+| cumulative | 0.01 | 5 | 222.0 ± 0.1 | 244.4 ± 0.1 | 1.96 | 1.78 | 861 |
+| cumulative | 0.025 | 3 | 135.9 ± 0.2 | 158.2 ± 0.3 | 3.20 | 2.75 | 864 |
+| cumulative | 0.025 | 5 | 220.5 ± 0.5 | 242.8 ± 0.4 | 1.97 | 1.79 | 861 |
+| replay | 0.005 | 3 | 222.7 ± 3.6 | 245.0 ± 3.8 | 1.95 | 1.78 | 865 |
+| retraining | | | 434.3 ± 0.1 | 435.3 ± 0.1 | | | |
+
+core = three updates: reading the count table, scanning the increment, updating the vocabulary, retrieving replayed text, training; retraining: vocabulary scan + training. whole = wall time of the three update calls plus the single count of the base corpus; retraining: wall time of the whole process. The retraining time includes five epoch checkpoint writes (about 0.6 s); the updates write none.
 
 ## Chains across seeds and stream orders (R2.2)
 

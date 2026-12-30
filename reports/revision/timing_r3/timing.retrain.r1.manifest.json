@@ -2,7 +2,7 @@
   "schema": "arabemb/model-manifest/1",
   "version": 1,
   "parent": null,
-  "model_file": "models_rev/scratch/timing.retrain.r2.model",
+  "model_file": "models_rev/scratch/timing_r3.retrain.r1.model",
   "train_config": {
     "architecture": "cbow",
     "vector_size": 300,
@@ -37,8 +37,8 @@
     "python": "3.12.3",
     "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
   },
-  "elapsed_seconds": 753.76,
-  "vocab_scan_seconds": 13.84,
+  "elapsed_seconds": 425.72,
+  "vocab_scan_seconds": 8.65,
   "resumed_from_checkpoint": false,
   "epochs_completed_before_resume": 0
 }

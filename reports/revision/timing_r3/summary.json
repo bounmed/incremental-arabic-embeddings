@@ -1,0 +1,1114 @@
+{
+ "note": "Two clock boundaries are reported for every chain, both against the retraining\nof the same session:\n\ncore   updates:    reading the count table, scanning the increment, updating the\n                   vocabulary, retrieving replayed text, training (three updates)\n       retraining: vocabulary scan + training\nwhole  updates:    wall time of the three update calls (core + loading the\n                   previous model, saving the new model and its vectors, writing\n                   the count table, the manifest) + counting the base corpus once\n       retraining: wall time of the whole process (start, scan, training, saving)\n\nSeconds are averaged over repeats only if the repeats ran at one speed\n(retraining times within --tolerance of each other); otherwise the summary\nsays so and gives the ratios per repeat.",
+ "repeats_ran_at_one_speed": true,
+ "retraining": {
+  "core_seconds": {
+   "mean": 434.33,
+   "sd": 0.08,
+   "values": [
+    434.37,
+    434.24,
+    434.39
+   ]
+  },
+  "whole_seconds": {
+   "mean": 435.32,
+   "sd": 0.1,
+   "values": [
+    435.36,
+    435.21,
+    435.39
+   ]
+  }
+ },
+ "chains": [
+  {
+   "rule": "increment",
+   "start_alpha": 0.005,
+   "epochs": 3,
+   "repeats": [
+    1,
+    2,
+    3
+   ],
+   "core_seconds": {
+    "mean": 134.52,
+    "sd": 6.56,
+    "values": [
+     142.09,
+     130.79,
+     130.68
+    ]
+   },
+   "train_seconds": {
+    "mean": 128.01,
+    "sd": 5.46,
+    "values": [
+     134.32,
+     124.91,
+     124.81
+    ]
+   },
+   "bookkeeping_seconds": {
+    "mean": 6.51,
+    "sd": 1.09,
+    "values": [
+     7.77,
+     5.88,
+     5.87
+    ]
+   },
+   "count_table_load_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "vocabulary_scan_seconds": {
+    "mean": 6.51,
+    "sd": 1.09,
+    "values": [
+     7.77,
+     5.88,
+     5.87
+    ]
+   },
+   "vocabulary_update_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "replay_retrieval_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "count_table_save_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "base_count_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "model_load_save_seconds": {
+    "mean": 2.47,
+    "sd": 0.68,
+    "values": [
+     3.25,
+     2.09,
+     2.07
+    ]
+   },
+   "whole_seconds": {
+    "mean": 136.99,
+    "sd": 7.23,
+    "values": [
+     145.34,
+     132.88,
+     132.75
+    ]
+   },
+   "peak_rss_mb": {
+    "mean": 628.63,
+    "sd": 0.12,
+    "values": [
+     628.7,
+     628.5,
+     628.7
+    ]
+   },
+   "retraining_over_updates_core": {
+    "mean": 3.23,
+    "sd": 0.15,
+    "values": [
+     3.06,
+     3.32,
+     3.32
+    ]
+   },
+   "retraining_over_updates_whole": {
+    "mean": 3.18,
+    "sd": 0.16,
+    "values": [
+     3.0,
+     3.28,
+     3.28
+    ]
+   }
+  },
+  {
+   "rule": "cumulative",
+   "start_alpha": 0.005,
+   "epochs": 3,
+   "repeats": [
+    1,
+    2,
+    3
+   ],
+   "core_seconds": {
+    "mean": 136.85,
+    "sd": 0.12,
+    "values": [
+     136.92,
+     136.91,
+     136.71
+    ]
+   },
+   "train_seconds": {
+    "mean": 129.44,
+    "sd": 0.12,
+    "values": [
+     129.56,
+     129.42,
+     129.33
+    ]
+   },
+   "bookkeeping_seconds": {
+    "mean": 7.41,
+    "sd": 0.07,
+    "values": [
+     7.36,
+     7.49,
+     7.38
+    ]
+   },
+   "count_table_load_seconds": {
+    "mean": 0.76,
+    "sd": 0.01,
+    "values": [
+     0.76,
+     0.77,
+     0.75
+    ]
+   },
+   "vocabulary_scan_seconds": {
+    "mean": 2.84,
+    "sd": 0.03,
+    "values": [
+     2.83,
+     2.87,
+     2.81
+    ]
+   },
+   "vocabulary_update_seconds": {
+    "mean": 3.81,
+    "sd": 0.05,
+    "values": [
+     3.77,
+     3.86,
+     3.8
+    ]
+   },
+   "replay_retrieval_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "count_table_save_seconds": {
+    "mean": 12.84,
+    "sd": 0.05,
+    "values": [
+     12.83,
+     12.8,
+     12.89
+    ]
+   },
+   "base_count_seconds": {
+    "mean": 7.08,
+    "sd": 0.03,
+    "values": [
+     7.12,
+     7.06,
+     7.06
+    ]
+   },
+   "model_load_save_seconds": {
+    "mean": 2.46,
+    "sd": 0.01,
+    "values": [
+     2.47,
+     2.46,
+     2.45
+    ]
+   },
+   "whole_seconds": {
+    "mean": 159.23,
+    "sd": 0.12,
+    "values": [
+     159.34,
+     159.23,
+     159.11
+    ]
+   },
+   "peak_rss_mb": {
+    "mean": 862.23,
+    "sd": 1.56,
+    "values": [
+     863.9,
+     860.8,
+     862.0
+    ]
+   },
+   "retraining_over_updates_core": {
+    "mean": 3.17,
+    "sd": 0.0,
+    "values": [
+     3.17,
+     3.17,
+     3.18
+    ]
+   },
+   "retraining_over_updates_whole": {
+    "mean": 2.73,
+    "sd": 0.0,
+    "values": [
+     2.73,
+     2.73,
+     2.74
+    ]
+   }
+  },
+  {
+   "rule": "cumulative",
+   "start_alpha": 0.005,
+   "epochs": 5,
+   "repeats": [
+    1,
+    2,
+    3
+   ],
+   "core_seconds": {
+    "mean": 222.45,
+    "sd": 0.27,
+    "values": [
+     222.74,
+     222.21,
+     222.39
+    ]
+   },
+   "train_seconds": {
+    "mean": 215.02,
+    "sd": 0.27,
+    "values": [
+     215.32,
+     214.78,
+     214.97
+    ]
+   },
+   "bookkeeping_seconds": {
+    "mean": 7.42,
+    "sd": 0.01,
+    "values": [
+     7.42,
+     7.43,
+     7.42
+    ]
+   },
+   "count_table_load_seconds": {
+    "mean": 0.75,
+    "sd": 0.02,
+    "values": [
+     0.75,
+     0.74,
+     0.77
+    ]
+   },
+   "vocabulary_scan_seconds": {
+    "mean": 2.85,
+    "sd": 0.02,
+    "values": [
+     2.87,
+     2.84,
+     2.84
+    ]
+   },
+   "vocabulary_update_seconds": {
+    "mean": 3.82,
+    "sd": 0.03,
+    "values": [
+     3.8,
+     3.86,
+     3.81
+    ]
+   },
+   "replay_retrieval_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "count_table_save_seconds": {
+    "mean": 12.82,
+    "sd": 0.01,
+    "values": [
+     12.81,
+     12.82,
+     12.83
+    ]
+   },
+   "base_count_seconds": {
+    "mean": 7.06,
+    "sd": 0.05,
+    "values": [
+     7.09,
+     7.0,
+     7.08
+    ]
+   },
+   "model_load_save_seconds": {
+    "mean": 2.45,
+    "sd": 0.03,
+    "values": [
+     2.43,
+     2.48,
+     2.44
+    ]
+   },
+   "whole_seconds": {
+    "mean": 244.77,
+    "sd": 0.28,
+    "values": [
+     245.07,
+     244.51,
+     244.74
+    ]
+   },
+   "peak_rss_mb": {
+    "mean": 860.33,
+    "sd": 2.29,
+    "values": [
+     861.8,
+     857.7,
+     861.5
+    ]
+   },
+   "retraining_over_updates_core": {
+    "mean": 1.95,
+    "sd": 0.0,
+    "values": [
+     1.95,
+     1.95,
+     1.95
+    ]
+   },
+   "retraining_over_updates_whole": {
+    "mean": 1.78,
+    "sd": 0.0,
+    "values": [
+     1.78,
+     1.78,
+     1.78
+    ]
+   }
+  },
+  {
+   "rule": "cumulative",
+   "start_alpha": 0.01,
+   "epochs": 3,
+   "repeats": [
+    1,
+    2,
+    3
+   ],
+   "core_seconds": {
+    "mean": 136.63,
+    "sd": 0.29,
+    "values": [
+     136.84,
+     136.3,
+     136.75
+    ]
+   },
+   "train_seconds": {
+    "mean": 129.26,
+    "sd": 0.29,
+    "values": [
+     129.48,
+     128.94,
+     129.37
+    ]
+   },
+   "bookkeeping_seconds": {
+    "mean": 7.37,
+    "sd": 0.01,
+    "values": [
+     7.36,
+     7.36,
+     7.38
+    ]
+   },
+   "count_table_load_seconds": {
+    "mean": 0.77,
+    "sd": 0.01,
+    "values": [
+     0.77,
+     0.76,
+     0.78
+    ]
+   },
+   "vocabulary_scan_seconds": {
+    "mean": 2.82,
+    "sd": 0.02,
+    "values": [
+     2.83,
+     2.82,
+     2.8
+    ]
+   },
+   "vocabulary_update_seconds": {
+    "mean": 3.78,
+    "sd": 0.02,
+    "values": [
+     3.76,
+     3.79,
+     3.8
+    ]
+   },
+   "replay_retrieval_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "count_table_save_seconds": {
+    "mean": 12.84,
+    "sd": 0.05,
+    "values": [
+     12.79,
+     12.88,
+     12.85
+    ]
+   },
+   "base_count_seconds": {
+    "mean": 7.07,
+    "sd": 0.03,
+    "values": [
+     7.07,
+     7.1,
+     7.05
+    ]
+   },
+   "model_load_save_seconds": {
+    "mean": 2.53,
+    "sd": 0.13,
+    "values": [
+     2.44,
+     2.48,
+     2.68
+    ]
+   },
+   "whole_seconds": {
+    "mean": 159.08,
+    "sd": 0.29,
+    "values": [
+     159.14,
+     158.76,
+     159.33
+    ]
+   },
+   "peak_rss_mb": {
+    "mean": 862.2,
+    "sd": 1.51,
+    "values": [
+     862.0,
+     860.8,
+     863.8
+    ]
+   },
+   "retraining_over_updates_core": {
+    "mean": 3.18,
+    "sd": 0.01,
+    "values": [
+     3.17,
+     3.19,
+     3.18
+    ]
+   },
+   "retraining_over_updates_whole": {
+    "mean": 2.74,
+    "sd": 0.0,
+    "values": [
+     2.74,
+     2.74,
+     2.73
+    ]
+   }
+  },
+  {
+   "rule": "cumulative",
+   "start_alpha": 0.01,
+   "epochs": 5,
+   "repeats": [
+    1,
+    2,
+    3
+   ],
+   "core_seconds": {
+    "mean": 222.03,
+    "sd": 0.05,
+    "values": [
+     222.07,
+     222.04,
+     221.97
+    ]
+   },
+   "train_seconds": {
+    "mean": 214.61,
+    "sd": 0.07,
+    "values": [
+     214.64,
+     214.66,
+     214.53
+    ]
+   },
+   "bookkeeping_seconds": {
+    "mean": 7.42,
+    "sd": 0.03,
+    "values": [
+     7.43,
+     7.38,
+     7.44
+    ]
+   },
+   "count_table_load_seconds": {
+    "mean": 0.77,
+    "sd": 0.03,
+    "values": [
+     0.8,
+     0.76,
+     0.75
+    ]
+   },
+   "vocabulary_scan_seconds": {
+    "mean": 2.84,
+    "sd": 0.03,
+    "values": [
+     2.87,
+     2.84,
+     2.82
+    ]
+   },
+   "vocabulary_update_seconds": {
+    "mean": 3.81,
+    "sd": 0.05,
+    "values": [
+     3.77,
+     3.8,
+     3.86
+    ]
+   },
+   "replay_retrieval_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "count_table_save_seconds": {
+    "mean": 12.88,
+    "sd": 0.01,
+    "values": [
+     12.87,
+     12.89,
+     12.88
+    ]
+   },
+   "base_count_seconds": {
+    "mean": 7.11,
+    "sd": 0.02,
+    "values": [
+     7.1,
+     7.1,
+     7.13
+    ]
+   },
+   "model_load_save_seconds": {
+    "mean": 2.4,
+    "sd": 0.09,
+    "values": [
+     2.48,
+     2.42,
+     2.31
+    ]
+   },
+   "whole_seconds": {
+    "mean": 244.42,
+    "sd": 0.12,
+    "values": [
+     244.52,
+     244.45,
+     244.29
+    ]
+   },
+   "peak_rss_mb": {
+    "mean": 860.6,
+    "sd": 0.44,
+    "values": [
+     860.4,
+     861.1,
+     860.3
+    ]
+   },
+   "retraining_over_updates_core": {
+    "mean": 1.96,
+    "sd": 0.0,
+    "values": [
+     1.96,
+     1.96,
+     1.96
+    ]
+   },
+   "retraining_over_updates_whole": {
+    "mean": 1.78,
+    "sd": 0.0,
+    "values": [
+     1.78,
+     1.78,
+     1.78
+    ]
+   }
+  },
+  {
+   "rule": "cumulative",
+   "start_alpha": 0.025,
+   "epochs": 3,
+   "repeats": [
+    1,
+    2,
+    3
+   ],
+   "core_seconds": {
+    "mean": 135.88,
+    "sd": 0.25,
+    "values": [
+     135.8,
+     136.16,
+     135.69
+    ]
+   },
+   "train_seconds": {
+    "mean": 128.5,
+    "sd": 0.25,
+    "values": [
+     128.41,
+     128.79,
+     128.31
+    ]
+   },
+   "bookkeeping_seconds": {
+    "mean": 7.38,
+    "sd": 0.01,
+    "values": [
+     7.39,
+     7.37,
+     7.38
+    ]
+   },
+   "count_table_load_seconds": {
+    "mean": 0.76,
+    "sd": 0.02,
+    "values": [
+     0.77,
+     0.74,
+     0.77
+    ]
+   },
+   "vocabulary_scan_seconds": {
+    "mean": 2.82,
+    "sd": 0.01,
+    "values": [
+     2.83,
+     2.83,
+     2.81
+    ]
+   },
+   "vocabulary_update_seconds": {
+    "mean": 3.79,
+    "sd": 0.01,
+    "values": [
+     3.8,
+     3.78,
+     3.8
+    ]
+   },
+   "replay_retrieval_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "count_table_save_seconds": {
+    "mean": 12.84,
+    "sd": 0.03,
+    "values": [
+     12.84,
+     12.81,
+     12.86
+    ]
+   },
+   "base_count_seconds": {
+    "mean": 7.06,
+    "sd": 0.06,
+    "values": [
+     7.12,
+     7.07,
+     7.0
+    ]
+   },
+   "model_load_save_seconds": {
+    "mean": 2.38,
+    "sd": 0.09,
+    "values": [
+     2.48,
+     2.33,
+     2.32
+    ]
+   },
+   "whole_seconds": {
+    "mean": 158.16,
+    "sd": 0.26,
+    "values": [
+     158.24,
+     158.37,
+     157.87
+    ]
+   },
+   "peak_rss_mb": {
+    "mean": 863.67,
+    "sd": 1.53,
+    "values": [
+     861.9,
+     864.6,
+     864.5
+    ]
+   },
+   "retraining_over_updates_core": {
+    "mean": 3.2,
+    "sd": 0.01,
+    "values": [
+     3.2,
+     3.19,
+     3.2
+    ]
+   },
+   "retraining_over_updates_whole": {
+    "mean": 2.75,
+    "sd": 0.01,
+    "values": [
+     2.75,
+     2.75,
+     2.76
+    ]
+   }
+  },
+  {
+   "rule": "cumulative",
+   "start_alpha": 0.025,
+   "epochs": 5,
+   "repeats": [
+    1,
+    2,
+    3
+   ],
+   "core_seconds": {
+    "mean": 220.5,
+    "sd": 0.48,
+    "values": [
+     220.14,
+     220.31,
+     221.05
+    ]
+   },
+   "train_seconds": {
+    "mean": 213.09,
+    "sd": 0.45,
+    "values": [
+     212.79,
+     212.88,
+     213.61
+    ]
+   },
+   "bookkeeping_seconds": {
+    "mean": 7.41,
+    "sd": 0.05,
+    "values": [
+     7.35,
+     7.43,
+     7.44
+    ]
+   },
+   "count_table_load_seconds": {
+    "mean": 0.78,
+    "sd": 0.04,
+    "values": [
+     0.74,
+     0.81,
+     0.8
+    ]
+   },
+   "vocabulary_scan_seconds": {
+    "mean": 2.82,
+    "sd": 0.02,
+    "values": [
+     2.81,
+     2.82,
+     2.84
+    ]
+   },
+   "vocabulary_update_seconds": {
+    "mean": 3.8,
+    "sd": 0.01,
+    "values": [
+     3.8,
+     3.79,
+     3.81
+    ]
+   },
+   "replay_retrieval_seconds": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "count_table_save_seconds": {
+    "mean": 12.83,
+    "sd": 0.03,
+    "values": [
+     12.83,
+     12.8,
+     12.85
+    ]
+   },
+   "base_count_seconds": {
+    "mean": 7.1,
+    "sd": 0.05,
+    "values": [
+     7.16,
+     7.09,
+     7.06
+    ]
+   },
+   "model_load_save_seconds": {
+    "mean": 2.33,
+    "sd": 0.09,
+    "values": [
+     2.31,
+     2.43,
+     2.25
+    ]
+   },
+   "whole_seconds": {
+    "mean": 242.76,
+    "sd": 0.4,
+    "values": [
+     242.44,
+     242.63,
+     243.21
+    ]
+   },
+   "peak_rss_mb": {
+    "mean": 860.6,
+    "sd": 0.52,
+    "values": [
+     860.3,
+     861.2,
+     860.3
+    ]
+   },
+   "retraining_over_updates_core": {
+    "mean": 1.97,
+    "sd": 0.0,
+    "values": [
+     1.97,
+     1.97,
+     1.97
+    ]
+   },
+   "retraining_over_updates_whole": {
+    "mean": 1.79,
+    "sd": 0.0,
+    "values": [
+     1.8,
+     1.79,
+     1.79
+    ]
+   }
+  },
+  {
+   "rule": "replay",
+   "start_alpha": 0.005,
+   "epochs": 3,
+   "repeats": [
+    1,
+    2,
+    3
+   ],
+   "core_seconds": {
+    "mean": 222.7,
+    "sd": 3.57,
+    "values": [
+     226.82,
+     220.62,
+     220.67
+    ]
+   },
+   "train_seconds": {
+    "mean": 208.36,
+    "sd": 3.43,
+    "values": [
+     212.32,
+     206.49,
+     206.28
+    ]
+   },
+   "bookkeeping_seconds": {
+    "mean": 14.34,
+    "sd": 0.19,
+    "values": [
+     14.5,
+     14.13,
+     14.39
+    ]
+   },
+   "count_table_load_seconds": {
+    "mean": 0.79,
+    "sd": 0.02,
+    "values": [
+     0.82,
+     0.78,
+     0.78
+    ]
+   },
+   "vocabulary_scan_seconds": {
+    "mean": 2.85,
+    "sd": 0.05,
+    "values": [
+     2.83,
+     2.82,
+     2.91
+    ]
+   },
+   "vocabulary_update_seconds": {
+    "mean": 3.83,
+    "sd": 0.06,
+    "values": [
+     3.9,
+     3.79,
+     3.79
+    ]
+   },
+   "replay_retrieval_seconds": {
+    "mean": 6.86,
+    "sd": 0.11,
+    "values": [
+     6.94,
+     6.74,
+     6.91
+    ]
+   },
+   "count_table_save_seconds": {
+    "mean": 12.84,
+    "sd": 0.04,
+    "values": [
+     12.85,
+     12.87,
+     12.79
+    ]
+   },
+   "base_count_seconds": {
+    "mean": 7.09,
+    "sd": 0.03,
+    "values": [
+     7.13,
+     7.07,
+     7.07
+    ]
+   },
+   "model_load_save_seconds": {
+    "mean": 2.35,
+    "sd": 0.19,
+    "values": [
+     2.57,
+     2.23,
+     2.25
+    ]
+   },
+   "whole_seconds": {
+    "mean": 244.98,
+    "sd": 3.8,
+    "values": [
+     249.37,
+     242.79,
+     242.78
+    ]
+   },
+   "peak_rss_mb": {
+    "mean": 865.37,
+    "sd": 8.58,
+    "values": [
+     859.4,
+     861.5,
+     875.2
+    ]
+   },
+   "retraining_over_updates_core": {
+    "mean": 1.95,
+    "sd": 0.03,
+    "values": [
+     1.92,
+     1.97,
+     1.97
+    ]
+   },
+   "retraining_over_updates_whole": {
+    "mean": 1.78,
+    "sd": 0.03,
+    "values": [
+     1.75,
+     1.79,
+     1.79
+    ]
+   }
+  }
+ ]
+}

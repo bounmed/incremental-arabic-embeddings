@@ -1,12 +1,12 @@
 {
   "command": [
-    "python",
+    ".venv/bin/python",
     "-m",
     "arabemb.train",
     "--corpus",
     "build/lexicon_plus_news.noshakl.txt",
     "--out",
-    "models_rev/scratch/timing.retrain.r3.model",
+    "models_rev/scratch/timing_r3.retrain.r3.model",
     "--architecture",
     "cbow",
     "--seed",
@@ -25,7 +25,7 @@
     "1"
   ],
   "meta": {},
-  "wall_seconds": 769.9,
-  "cpu_seconds": 792.64,
-  "peak_rss_mb": 597.9
+  "wall_seconds": 435.39,
+  "cpu_seconds": 455.9,
+  "peak_rss_mb": 597.6
 }
